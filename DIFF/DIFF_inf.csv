@@ -1,4 +1,70 @@
 <ID|readonly|noverify>;<English>
+hotkeys/ID_HUMAN_UAV_NIGHT_VISION;Switch NVD mode
+hotkeys/ID_HUMAN_CHANGE_BIPOD_MOUNT_POINT;Change mount point
+hotkeys/ID_HUMAN_COOK_GRENADE;Cook grenade
+controls/help/human_aim;Aim / lean out of the vehicle window
+controls/help/human_control;Infantry Control
+controls/help/human_manpads;MANPADS Control
+controls/help/human_manpads_lock;Lock on target
+controls/help/human_manpads_launch;Launch missile
+controls/help/human_uav_up;Up
+controls/help/human_uav_down;Down
+exp_reasons/sector_capture;Sector captured
+exp_reasons/supplies_delivery;Supplies delivered
+exp_reasons/supplies_return;Transport returned
+exp_reasons/supplies_destroy;Enemy supplies destroyed
+exp_reasons/supplies_escort;Supplies escorted
+multiplayer/sector_captures;Sectors Captured
+multiplayer/supplies_deliveries;Supplies Delivered
+multiplayer/supplies_returns;Transports Returned
+multiplayer/supplies_destroyed;Enemy Supplies Destroyed
+multiplayer/supplies_escorts;Supplies Escorted
+multiplayer/notEnoughSuppliesForSpawn;Not enough supplies to respawn here.
+multiplayer/strongpointsNotHeldForSpawn;To respawn in a settlement, your team must hold all of its strongpoints.
+expEventScore/sectorCapture;Capture of sectors
+expEventScore/suppliesDelivery;Delivery of supplies
+expEventScore/suppliesReturn;Return of transport
+expEventScore/suppliesDestroy;Destruction of enemy supplies
+expEventScore/suppliesEscort;Escort of supplies
+hint/supplyBuyTransport;Buy a transport
+hint/supplyNotEnoughScore;Not enough spawn points
+hint/supplySpawnBlocked;The transport spawn point is busy
+hint/supplyLoaded;Supplies loaded
+hint/supplyUnloaded;Supplies unloaded
+hint/supplyUnderFight;Fighting in progress
+hint/supplyNodeFull;The depot is full, {points} left in the truck
+supply/buyTransportMenu;Vehicle purchase
+supply/transportOffer;{name} - {cost} SP
+supply/transport/jeep;Jeep
+supply/transport/truck;Truck
+hint/plantSitePlant;Plant the charge
+hint/plantSiteDefuse;Defuse the charge
+hints/change_bipod_mount_point;Change mount point
+ussr_ak_74m_standard_shop;AK-74M Standard
+ussr_ak_74m_standard_0;AK-74M Standard
+ussr_ak_74m_standard_1;AK-74 Standard
+ussr_ak_74m_standard_2;Assault rifle
+us_m16a4_standard_shop;M16A4 Standard
+us_m16a4_standard_0;M16A4 Standard
+us_m16a4_standard_1;M16 Standard
+us_m16a4_standard_2;Assault rifle
+weapons/standard_frag_grenade;Frag grenade x2
+weapons/standard_frag_grenade/desc;An explosive munition designed to destroy infantry.
+weapons/standard_smoke_grenade;Smoke grenade x2
+weapons/standard_smoke_grenade/desc;A pyrotechnic device designed to create smoke zones for camouflage purposes.
+66mm_m72a2_law;M72A2 LAW
+66mm_m72a4_law;M72A4 LAW
+66mm_m72a5_law;M72A5 LAW
+66mm_m72a6_law;M72A6 LAW
+66mm_m72a7_law;M72A7 LAW
+66mm_m72a8_law;M72A8 LAW
+66mm_m72a9_law;M72A9 LAW
+66mm_m72a10_law;M72A10 LAW
+66mm_m72a12_law;M72A12 LAW
+66mm_m74_tpa_law;M74 TPA LAW
+66mm_m72_asm_rc_law;M72 ASM RC LAW
+66mm_m72_ec_mk1_law;M72 EC Mk1 LAW
+66mm_m72_ec_mk2_law;M72 EC Mk2 LAW
 m16_shop;M16
 us_m16_ar_shop;M16
 us_m16_ar_0;M16
@@ -37,6 +103,7 @@ ussr_as_44_shop;AS-44
 ussr_as_44_0;AS-44
 ussr_as_44_1;AS-44
 ussr_as_44_2;Assault rifle
+avs_36_sniper_shop;AVS-36
 avs_36_shop;AVS-36
 ussr_avs_36_sniper_shop;AVS-36
 ussr_avs_36_sniper_0;AVS-36

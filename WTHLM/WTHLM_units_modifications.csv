@@ -7,6 +7,8 @@ modification/ship_sonar;Sonar
 modification/ship_sonar/desc;Sonar uses sound waves to detect underwater signatures such as submarines.
 modification/MAW_system_heli_false_thermal_targets_large_dircm;MAWS / DIRCM
 modification/MAW_system_heli_false_thermal_targets_large_dircm/desc;Installs a missile approach warning system to automatically deploy countermeasures and a directional infrared countermeasure system.
+modification/ship_main_degaussing;Degaussing coils
+modification/ship_main_degaussing/desc;Installs degaussing coils that weaken the magnetic field of the hull, shortening the distance at which the magnetic fuses of torpedoes trigger.
 
 //USA GUNS
 modification/a_26_gunpod;Gunpod

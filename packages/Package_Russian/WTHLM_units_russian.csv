@@ -309,12 +309,12 @@ mig_25pd_1;МиГ-25ПД
 mig_25pd_2;МиГ-25
 
 //USSR AIRCRAFT - VEHICLE/FAMILY START: RANK 8
-mig_29kr_9_41r_shop;МиГ-29КР
+mig_29kr_9_41r_shop;МиГ-29К
 mig_29kr_9_41r_0;"<color=#81c3fc>Московское авиационное производственное объединение им. П. В.
 Дементьева</color>
 <color=#5cae63>изд. 9-41Р</color>
-Самолёт МиГ-29КР"
-mig_29kr_9_41r_1;МиГ-29КР
+Самолёт МиГ-29К"
+mig_29kr_9_41r_1;МиГ-29К
 mig_29kr_9_41r_2;МиГ-29
 
 mig_29_9_12_shop;МиГ-29 (9-12)
@@ -406,11 +406,11 @@ su_30mkk_1;␗ Sū 30MKK
 su_30mkk_2;␗ Sū 30
 
 //USSR AIRCRAFT - VEHICLE/FAMILY START: RANK 9
-mig_35_shop;МиГ-35С
+mig_35_shop;МиГ-35
 mig_35_0;"<color=#81c3fc>Нижегородский авиастроительный завод «Сокол»</color>
 <color=#5cae63>изд. 9-41СР</color>
-Самолёт МиГ-35С"
-mig_35_1;МиГ-35С
+Самолёт МиГ-35"
+mig_35_1;МиГ-35
 mig_35_2;МиГ-35
 
 //USSR HELICOPTERS - VEHICLE/FAMILY START: RANK 5
@@ -543,7 +543,8 @@ ussr_t_34_85_zis_53_v80_1;Т-34-85
 ussr_t_34_85_zis_53_v80_2;Medium Tank
 
 ussr_t_34_85_stp_s53_shop;Т-34-85 (May 1945) (СТП-С-53)
-ussr_t_34_85_stp_s53_0;"<color=#81c3fc>Завод № 112</color>
+ussr_t_34_85_stp_s53_0;"<color=#81c3fc>Государственный союзный завод № 112 <color=@commonTextColor>+</color> Уральский танковый завод
+№ 183</color>
 <color=#5cae63>Обект 135</color>
 Танк Т-34-85 обр. 1945 г.
 <color=#adadad>(May 1945) (Стабилизатор СТП-С-53 «Таран»)</color>"
@@ -1145,6 +1146,15 @@ Chang <color=@commonTextColor>/</color> Central Technical Development Unit</colo
 <color=#adadad>(October 1976)</color>"
 f_6c_pakistan_1;☪ F6C
 f_6c_pakistan_2;☪ F6
+
+//CHINA GROUND VEHICLES - VEHICLE/FAMILY START: RANK 2
+cn_t_34_85_tpo_50_shop;␗ Tè 34 (ТПО-50)
+cn_t_34_85_tpo_50_0;"<color=#81c3fc>Государственный союзный завод № 112 <color=@commonTextColor>+</color> Уральский танковый завод
+№ 183</color>
+␗ Tè 34 Zhōngxíng Tankè
+<color=#adadad>(May 1945) (Тяжелый пехотный огнемет ТПО-50)</color>"
+cn_t_34_85_tpo_50_1;␗ Tè 34 (ТПО-50)
+cn_t_34_85_tpo_50_2;Medium Tank
 
 //CHINA GROUND VEHICLES - VEHICLE/FAMILY START: RANK 4
 cn_type_58_shop;␗ 特34 (1960)

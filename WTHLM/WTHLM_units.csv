@@ -8240,6 +8240,13 @@ germ_cruiser_emden_1944_EC_0;kleiner Kreuzer Emden (1944)
 germ_cruiser_emden_1944_EC_1;Emden
 germ_cruiser_emden_1944_EC_2;Small Cruiser
 
+germ_sub_type_21_shop;U 2540
+germ_sub_type_21_0;"<color=#81c3fc>Blohm & Voss, Bau-Nr. 2540</color>
+<color=#fffa62>Unterseeboot Typ XXI</color>
+U 2540"
+germ_sub_type_21_1;U 2540
+germ_sub_type_21_2;Submarine
+
 //GERMANY BLUEWATER FLEET - VEHICLE/FAMILY START: RANK 4
 germ_destroyer_lutjens_class_lutjens_shop;Lütjens (D 185)
 germ_destroyer_lutjens_class_lutjens_0;"<color=#81c3fc>Bath Iron Works</color>
@@ -9060,12 +9067,12 @@ Yak-141"
 yak_141_1;Yak-141
 yak_141_2;Yak-141
 
-mig_29kr_9_41r_shop;MiG-29KR
+mig_29kr_9_41r_shop;MiG-29K
 mig_29kr_9_41r_0;"<color=#81c3fc>Moskovskoye aviaczionnoye proizvodstvyennoye ob""yedinyeniye im. P. V.
 Dyemyent'yeva</color>
 <color=#5cae63>izd. 9-41R</color>
-Samolyot MiG-29KR"
-mig_29kr_9_41r_1;MiG-29KR
+Samolyot MiG-29K"
+mig_29kr_9_41r_1;MiG-29K
 mig_29kr_9_41r_2;MiG-29
 
 mig_29_9_12_shop;MiG-29 (9-12)
@@ -9145,11 +9152,11 @@ su_33_1;Su-33
 su_33_2;Su-33
 
 //USSR AIRCRAFT - VEHICLE/FAMILY START: RANK 9
-mig_35_shop;MiG-35S
+mig_35_shop;MiG-35
 mig_35_0;"<color=#81c3fc>Nizhyegorotsk'ij av'iastroit'el'nyj zavot «Sokol»</color>
 <color=#5cae63>izd. 9-41SR</color>
-Samolyot MiG-35S"
-mig_35_1;MiG-35S
+Samolyot MiG-35"
+mig_35_1;MiG-35
 mig_35_2;MiG-35
 
 //USSR HELICOPTERS - VEHICLE/FAMILY START: RANK 5
@@ -9448,7 +9455,7 @@ ussr_t_34_85_zis_53_v80_1;T-34-85
 ussr_t_34_85_zis_53_v80_2;Medium Tank
 
 ussr_t_34_85_stp_s53_shop;T-34-85 (May 1945) (STP-S-53)
-ussr_t_34_85_stp_s53_0;"<color=#81c3fc>Zavod № 112</color>
+ussr_t_34_85_stp_s53_0;"<color=#81c3fc>Gosudarzdv'ennyj soyuznyj zavot № 112 <color=@commonTextColor>+</color> Ural'sk'ij tankovyj zavot № 183</color>
 <color=#5cae63>Ob""yekt 135</color>
 Tank T-34-85 obr. 1945 g.
 <color=#adadad>(May 1945) (Stabilizator STP-S-53 ""Taran"")</color>"
@@ -17165,6 +17172,13 @@ cn_type_58_0;"<color=#81c3fc>Ural'sk'ij tankovyj zavot № 183 <color=@commonTex
 <color=#adadad>(1960)</color>"
 cn_type_58_1;␗ Tè 34 (1960)
 cn_type_58_2;Medium Tank
+
+cn_t_34_85_tpo_50_shop;␗ Tè 34 (TPO-50)
+cn_t_34_85_tpo_50_0;"<color=#81c3fc>Gosudarzdv'ennyj soyuznyj zavot № 112 <color=@commonTextColor>+</color> Ural'sk'ij tankovyj zavot № 183</color>
+␗ Tè 34 Zhōngxíng Tankè
+<color=#adadad>(May 1945) (T'azhyelyj p'ekhotnyj ognyemyet TPO-50)</color>"
+cn_t_34_85_tpo_50_1;␗ Tè 34 (TPO-50)
+cn_t_34_85_tpo_50_2;Medium Tank
 
 cn_t_34_85_zis_53_no215_shop;␗ Tè 34 (1944) (Tankè Dì 2 Shī)
 cn_t_34_85_zis_53_no215_0;"<color=#81c3fc>Ural'sk'ij tankovyj zavot № 183</color>

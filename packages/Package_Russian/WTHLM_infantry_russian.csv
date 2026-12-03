@@ -3,7 +3,7 @@
 ussr_sks_shop;СКС
 ussr_sks_0;"<color=#81c3fc>Завод № 314</color>
 <color=#5cae63>56-А-231</color>
-7,62-мм самозарядный карабин Симонова СКС
+7,62-мм самозарядный карабин Симонова
 <color=#adadad>(1950)</color>"
 ussr_sks_1;СКС
 ussr_sks_2;Carbine
@@ -15,12 +15,12 @@ ussr_svt_40_0;"<color=#81c3fc>Завод № 314</color>
 ussr_svt_40_1;СВТ-40
 ussr_svt_40_2;Rifle
 
-ussr_mosin_m91_shop;СнВМ обр. 1891/30 гг.
+ussr_mosin_m91_shop;СнВМ-91/30
 ussr_mosin_m91_0;"<color=#81c3fc>Государственный союзный завод № 74</color>
 <color=#5cae63>56-В-222А</color>
 7,62-мм снайперская винтовка Мосина обр. 1891/30 гг.
 <color=#adadad>(1942)</color>"
-ussr_mosin_m91_1;СнВМ обр. 1891/30 гг.
+ussr_mosin_m91_1;СнВМ-91/30
 ussr_mosin_m91_2;Sniper Rifle
 
 ussr_ppd_40_shop;ППД-40
@@ -57,19 +57,43 @@ ussr_as_44_0;"<color=#81c3fc>Завод № 536</color>
 ussr_as_44_1;АС-44
 ussr_as_44_2;Automatic Rifle
 
+ussr_ppsh_41_shop;ППШ-41
+ussr_ppsh_41_0;"<color=#81c3fc>Завод № 367</color>
+<color=#5cae63>56-А-134</color>
+7,62-мм пистолет-пулемет Шпагина обр. 1941 г.
+<color=#adadad>(1942)</color>"
+ussr_ppsh_41_1;ППШ-41
+ussr_ppsh_41_2;Submachine Gun
+
+ussr_ak_47_shop;АК
+ussr_ak_47_0;"<color=#81c3fc>Государственный союзный завод № 74</color>
+<color=#5cae63>56-А-212</color>
+7,62-мм автомат Калашникова
+<color=#adadad>(1951)</color>"
+ussr_ak_47_1;АК
+ussr_ak_47_2;Automatic Rifle
+
+ussr_akm_shop;АКМ
+ussr_akm_0;"<color=#81c3fc>Ижевский машиностроительный завод</color>
+<color=#5cae63>6П1</color>
+7,62-мм модернизированный автомат Калашникова
+<color=#adadad>(1965)</color>"
+ussr_akm_1;АКМ
+ussr_akm_2;Automatic Rifle
+
 //GUNS - GUN/FAMILY START: RANK 6
 mp_443_shop;ПЯ
 mp_443_0;"<color=#81c3fc>Ижмаш</color>
 <color=#ff8c80>Опытно-конструкторская работа «Грач»</color>
 <color=#5cae63>6П35</color>
-9-мм автоматический пистолет Ярыгина ПЯ"
+9-мм пистолет Ярыгина ПЯ"
 mp_443_1;ПЯ
 mp_443_2;Automatic Pistol
 
 svd_shop;СВД
 svd_0;"<color=#81c3fc>Ижевский машиностроительный завод</color>
 <color=#5cae63>6В1</color>
-7,62-мм снайперская винтовка Драгунова СВД"
+7,62-мм снайперская винтовка Драгунова"
 svd_1;СВД
 svd_2;Sniper Rifle
 
@@ -80,10 +104,10 @@ svd_m_0;"<color=#81c3fc>Концерн «Калашников»</color>
 svd_m_1;СВДМ
 svd_m_2;Sniper Rifle
 
-pp_19_bizon_shop;ПП-19
+pp_19_bizon_shop;ПП-19.Сб-01
 pp_19_bizon_0;"<color=#81c3fc>Ижмаш</color>
-9-мм пистолет-пулемёт ПП-19 «Бизон»"
-pp_19_bizon_1;ПП-19
+9-мм пистолет-пулемёт ПП-19.Сб-01 «Бизон»"
+pp_19_bizon_1;ПП-19.Сб-01
 pp_19_bizon_2;Submachine Gun
 
 pp_19_vityaz_shop;ПП-19-01
@@ -97,6 +121,13 @@ pp_2000_0;"<color=#81c3fc>Ижмаш</color>
 9-мм пистолет-пулемёт ПП-2000 «Витязь»"
 pp_2000_1;ПП-2000
 pp_2000_2;Submachine Gun
+
+ussr_rpk_shop;РПК
+ussr_rpk_0;"<color=#81c3fc>Завод № 367</color>
+<color=#5cae63>6П2</color>
+7,62-мм ручной пулемёт Калашникова"
+ussr_rpk_1;РПК
+ussr_rpk_2;Light Machine Gun
 
 ks_p_18_5_shop;КС-П
 ks_p_18_5_0;"<color=#81c3fc>Ижмаш</color>
@@ -121,31 +152,24 @@ vssm_vintorez_0;"<color=#81c3fc>Центральный научно-исслед
 vssm_vintorez_1;ВССМ
 vssm_vintorez_2;Special Sniper Rifle
 
-akm_47_shop;АКМ
-akm_47_0;"<color=#81c3fc>Ижевский машиностроительный завод</color>
-<color=#5cae63>6П1</color>
-7,62-мм автомат Калашникова АКМ"
-akm_47_1;АКМ
-akm_47_2;Automatic Rifle
-
 ak_74m_shop;АК-74М
 ak_74m_0;"<color=#81c3fc>Ижмаш</color>
 <color=#5cae63>6П34</color>
-5,45-мм автомат Калашникова АК-74М"
+5,45-мм автомат Калашникова обр. 1974 г."
 ak_74m_1;АК-74М
 ak_74m_2;Automatic Rifle
 
 aksu_74_shop;АКС-74У
 aksu_74_0;"<color=#81c3fc>Тульский оружейный завод</color>
 <color=#5cae63>6П26</color>
-5,45-мм автомат Калашникова АКС-74У"
+5,45-мм автомат Калашникова укороченный обр. 1974 г."
 aksu_74_1;АКС-74У
 aksu_74_2;Automatic Rifle
 
 rpk_74m_shop;РПК-74М
 rpk_74m_0;"<color=#81c3fc>Ижмаш</color>
 <color=#5cae63>6П39</color>
-5,45-мм Ручной пулемёт Калашникова РПК-74М"
+5,45-мм модернизированный ручной пулемёт Калашникова обр. 1974 г."
 rpk_74m_1;РПК-74М
 rpk_74m_2;Light Machine Gun
 
@@ -168,7 +192,7 @@ ak_15_2;Automatic Rifle
 rpk_16_shop;РПК-16
 rpk_16_0;"<color=#81c3fc>Концерн «Калашников»</color>
 <color=#ff8c80>Опытно-конструкторская работа «Кипчак»</color>
-5,45-мм Ручной пулемёт Калашникова РПК-16"
+5,45-мм ручной пулемёт Калашникова РПК-16"
 rpk_16_1;РПК-16
 rpk_16_2;Light Machine Gun
 

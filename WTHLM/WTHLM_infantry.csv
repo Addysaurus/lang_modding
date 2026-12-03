@@ -190,7 +190,7 @@ us_m24_dmr_2;Sniper Rifle
 ussr_sks_shop;SKS
 ussr_sks_0;"<color=#81c3fc>Zavot № 314</color>
 <color=#5cae63>56-A-231</color>
-7,62-mm samozaryadnyj karab'in S'imonova SKS
+7,62-mm samozaryadnyj karab'in S'imonova
 <color=#adadad>(1950)</color>"
 ussr_sks_1;SKS
 ussr_sks_2;Carbine
@@ -202,12 +202,12 @@ ussr_svt_40_0;"<color=#81c3fc>Zavot № 314</color>
 ussr_svt_40_1;SVT-40
 ussr_svt_40_2;Rifle
 
-ussr_mosin_m91_shop;SnVM obr. 1891/30 gg.
+ussr_mosin_m91_shop;SnVM-91/30
 ussr_mosin_m91_0;"<color=#81c3fc>Gosudarzdv'ennyj soyuznyj zavot № 74</color>
 <color=#5cae63>56-V-222A</color>
 7,62-mm snajp'erskaya v'intofka Mos'ina obr. 1891/30 gg.
 <color=#adadad>(1942)</color>"
-ussr_mosin_m91_1;SnVM obr. 1891/30 gg.
+ussr_mosin_m91_1;SnVM-91/30
 ussr_mosin_m91_2;Sniper Rifle
 
 ussr_ppd_40_shop;PPD-40
@@ -244,19 +244,43 @@ ussr_as_44_0;"<color=#81c3fc>Zavot № 536</color>
 ussr_as_44_1;AS-44
 ussr_as_44_2;Automatic Rifle
 
+ussr_ppsh_41_shop;PPSh-41
+ussr_ppsh_41_0;"<color=#81c3fc>Zavot № 367</color>
+<color=#5cae63>56-A-134</color>
+7,62-mm p'istolyet-pulyemyet Shpag'ina obr. 1941 g.
+<color=#adadad>(1942)</color>"
+ussr_ppsh_41_1;PPSh-41
+ussr_ppsh_41_2;Submachine Gun
+
+ussr_ak_47_shop;AK
+ussr_ak_47_0;"<color=#81c3fc>Gosudarzdv'ennyj soyuznyj zavot № 74</color>
+<color=#5cae63>56-A-212</color>
+7,62-mm aftomat Kalashnikova
+<color=#adadad>(1951)</color>"
+ussr_ak_47_1;AK
+ussr_ak_47_2;Automatic Rifle
+
+ussr_akm_shop;AKM
+ussr_akm_0;"<color=#81c3fc>Izhyefsk'ij mashinostroit'el'nyj zavot</color>
+<color=#5cae63>6P1</color>
+7,62-mm mod'erniz'irovannyj aftomat Kalashnikova
+<color=#adadad>(1965)</color>"
+ussr_akm_1;AKM
+ussr_akm_2;Automatic Rifle
+
 //USSR GUNS - GUN/FAMILY START: RANK 6
 mp_443_shop;PYa
 mp_443_0;"<color=#81c3fc>Izhmash</color>
 <color=#ff8c80>Opytno-konstruktorskaya rabota ""Grach""</color>
 <color=#5cae63>6P35</color>
-9-mm aftomat'ich'esk'ij p'istolyet Yaryg'ina PYa"
+9-mm p'istolyet Yaryg'ina PYa"
 mp_443_1;PYa
 mp_443_2;Automatic Pistol
 
 svd_shop;SVD
 svd_0;"<color=#81c3fc>Izhyefsk'ij mashinostroit'el'nyj zavot</color>
 <color=#5cae63>6V1</color>
-7,62-mm snajp'erskaya v'intofka Dragunova SVD"
+7,62-mm snajp'erskaya v'intofka Dragunova"
 svd_1;SVD
 svd_2;Sniper Rifle
 
@@ -267,10 +291,10 @@ svd_m_0;"<color=#81c3fc>Kontsyern «Kalashnikof»</color>
 svd_m_1;SVDM
 svd_m_2;Sniper Rifle
 
-pp_19_bizon_shop;PP-19
+pp_19_bizon_shop;PP-19.Sb-01
 pp_19_bizon_0;"<color=#81c3fc>Izhmash</color>
-9-mm p'istolyet-pulyemyot PP-19 ""B'izon"""
-pp_19_bizon_1;PP-19
+9-mm p'istolyet-pulyemyot PP-19.Sb-01 ""B'izon"""
+pp_19_bizon_1;PP-19.Sb-01
 pp_19_bizon_2;Submachine Gun
 
 pp_19_vityaz_shop;PP-19-01
@@ -284,6 +308,13 @@ pp_2000_0;"<color=#81c3fc>Izhmash</color>
 9-mm p'istolyet-pulyemyot PP-2000"
 pp_2000_1;PP-2000
 pp_2000_2;Submachine Gun
+
+ussr_rpk_shop;RPK
+ussr_rpk_0;"<color=#81c3fc>Zavot № 367</color>
+<color=#5cae63>6P2</color>
+7,62-mm ruchnoj pulyemyot Kalashnikova"
+ussr_rpk_1;RPK
+ussr_rpk_2;Light Machine Gun
 
 ks_p_18_5_shop;KS-P
 ks_p_18_5_0;"<color=#81c3fc>Izhmash</color>
@@ -308,31 +339,24 @@ mashinostroyeniya</color>
 vssm_vintorez_1;VSSM
 vssm_vintorez_2;Special Sniper Rifle
 
-akm_47_shop;AKM
-akm_47_0;"<color=#81c3fc>Izhyefsk'ij mashinostroit'el'nyj zavot</color>
-<color=#5cae63>6P1</color>
-7,62-mm aftomat Kalashnikova AKM"
-akm_47_1;AKM
-akm_47_2;Automatic Rifle
-
 ak_74m_shop;AK-74M
 ak_74m_0;"<color=#81c3fc>Izhmash</color>
 <color=#5cae63>6P34</color>
-5,45-mm aftomat Kalashnikova AK-74M"
+5,45-mm aftomat Kalashnikov obr. 1974 g."
 ak_74m_1;AK-74M
 ak_74m_2;Automatic Rifle
 
 aksu_74_shop;AKS-74U
 aksu_74_0;"<color=#81c3fc>Tul'sk'ij oruzhyejnyj zavot</color>
 <color=#5cae63>6P26</color>
-5,45-mm aftomat Kalashnikova AKS-74U"
+5,45-mm aftomat Kalashnikova ukoroch'ennyj obr. 1974 g."
 aksu_74_1;AKS-74U
 aksu_74_2;Automatic Rifle
 
 rpk_74m_shop;RPK-74M
 rpk_74m_0;"<color=#81c3fc>Izhmash</color>
 <color=#5cae63>6P39</color>
-5,45-mm Ruchnoj pulyemyot Kalashnikova RPK-74M"
+5,45-mm mod'erniz'irovannyj ruchnoj pulyemyot Kalashnikova obr. 1974 g."
 rpk_74m_1;RPK-74M
 rpk_74m_2;Light Machine Gun
 
@@ -355,7 +379,7 @@ ak_15_2;Automatic Rifle
 rpk_16_shop;RPK-16
 rpk_16_0;"<color=#81c3fc>Kontsyern «Kalashnikof»</color>
 <color=#ff8c80>Opytno-konstruktorskaya rabota ""K'ipchak""
-5,45-mm Ruchnoj pulyemyot Kalashnikova RPK-16"
+5,45-mm ruchnoj pulyemyot Kalashnikova RPK-16"
 rpk_16_1;RPK-16
 rpk_16_2;Light Machine Gun
 

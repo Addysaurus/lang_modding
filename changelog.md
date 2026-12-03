@@ -32,6 +32,7 @@ All dates are listed in DD-MM-YYYY format.
 
 ### Infantry:
 - Updated for the last infantry test (this is insanely late by over a month, but I did it).
+- Reworked the formats of a bunch of earlier Russian guns to align with an older format used during their service.
 
 ### Engines:
 - Updated the **DB 605 AM** engine.

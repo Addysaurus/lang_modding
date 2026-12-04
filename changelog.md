@@ -26,12 +26,13 @@ All dates are listed in DD-MM-YYYY format.
 - Added the missing pennant number to **Le Hardi**.
 - Corrected the **MiG-29KR** to the **MiG-29K**.
 - Corrected the **MiG-35S** to the **MiG-35**.
+- Specified more ahistorical modifications for vehicles.
 - Updated the class name of **Lyokh'k'ij** to also be **Lyokh'k'ij** instead of **V'ifor**.
 - Updated the manufacturer of the **T-34-85 (May 1945) (STP-S-53)** to reflect that it is a hybrid.
 - Corrected the spacing of the manufacturers of the **DB-LK**'s and **Ar-2**'s manufacturers to not go over the edge.
 
 ### Infantry:
-- Updated for the last infantry test (this is insanely late by over a month, but I did it).
+- Updated for the last infantry test (this is insanely late by over a month, but I did it, it adds a bunch of new guns anyway).
 - Reworked the formats of a bunch of earlier Russian guns to align with an older format used during their service.
 
 ### Engines:

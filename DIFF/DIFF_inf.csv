@@ -1,146 +1,31 @@
 <ID|readonly|noverify>;<English>
-hotkeys/ID_HUMAN_UAV_NIGHT_VISION;Switch NVD mode
-hotkeys/ID_HUMAN_CHANGE_BIPOD_MOUNT_POINT;Change mount point
-hotkeys/ID_HUMAN_COOK_GRENADE;Cook grenade
-controls/help/human_aim;Aim / lean out of the vehicle window
-controls/help/human_control;Infantry Control
-controls/help/human_manpads;MANPADS Control
-controls/help/human_manpads_lock;Lock on target
-controls/help/human_manpads_launch;Launch missile
-controls/help/human_uav_up;Up
-controls/help/human_uav_down;Down
-exp_reasons/sector_capture;Sector captured
-exp_reasons/supplies_delivery;Supplies delivered
-exp_reasons/supplies_return;Transport returned
-exp_reasons/supplies_destroy;Enemy supplies destroyed
-exp_reasons/supplies_escort;Supplies escorted
-multiplayer/sector_captures;Sectors Captured
-multiplayer/supplies_deliveries;Supplies Delivered
-multiplayer/supplies_returns;Transports Returned
-multiplayer/supplies_destroyed;Enemy Supplies Destroyed
-multiplayer/supplies_escorts;Supplies Escorted
-multiplayer/notEnoughSuppliesForSpawn;Not enough supplies to respawn here.
-multiplayer/strongpointsNotHeldForSpawn;To respawn in a settlement, your team must hold all of its strongpoints.
-expEventScore/sectorCapture;Capture of sectors
-expEventScore/suppliesDelivery;Delivery of supplies
-expEventScore/suppliesReturn;Return of transport
-expEventScore/suppliesDestroy;Destruction of enemy supplies
-expEventScore/suppliesEscort;Escort of supplies
-hint/supplyBuyTransport;Buy a transport
-hint/supplyNotEnoughScore;Not enough spawn points
-hint/supplySpawnBlocked;The transport spawn point is busy
-hint/supplyLoaded;Supplies loaded
-hint/supplyUnloaded;Supplies unloaded
-hint/supplyUnderFight;Fighting in progress
-hint/supplyNodeFull;The depot is full, {points} left in the truck
-supply/buyTransportMenu;Vehicle purchase
-supply/transportOffer;{name} - {cost} SP
-supply/transport/jeep;Jeep
-supply/transport/truck;Truck
-hint/plantSitePlant;Plant the charge
-hint/plantSiteDefuse;Defuse the charge
-hints/change_bipod_mount_point;Change mount point
-ussr_ak_74m_standard_shop;AK-74M Standard
-ussr_ak_74m_standard_0;AK-74M Standard
-ussr_ak_74m_standard_1;AK-74 Standard
-ussr_ak_74m_standard_2;Assault rifle
-us_m16a4_standard_shop;M16A4 Standard
-us_m16a4_standard_0;M16A4 Standard
-us_m16a4_standard_1;M16 Standard
-us_m16a4_standard_2;Assault rifle
-weapons/standard_frag_grenade;Frag grenade x2
-weapons/standard_frag_grenade/desc;An explosive munition designed to destroy infantry.
-weapons/standard_smoke_grenade;Smoke grenade x2
-weapons/standard_smoke_grenade/desc;A pyrotechnic device designed to create smoke zones for camouflage purposes.
-66mm_m72a2_law;M72A2 LAW
-66mm_m72a4_law;M72A4 LAW
-66mm_m72a5_law;M72A5 LAW
-66mm_m72a6_law;M72A6 LAW
-66mm_m72a7_law;M72A7 LAW
-66mm_m72a8_law;M72A8 LAW
-66mm_m72a9_law;M72A9 LAW
-66mm_m72a10_law;M72A10 LAW
-66mm_m72a12_law;M72A12 LAW
-66mm_m74_tpa_law;M74 TPA LAW
-66mm_m72_asm_rc_law;M72 ASM RC LAW
-66mm_m72_ec_mk1_law;M72 EC Mk1 LAW
-66mm_m72_ec_mk2_law;M72 EC Mk2 LAW
-m16_shop;M16
-us_m16_ar_shop;M16
-us_m16_ar_0;M16
-us_m16_ar_1;M16
-us_m16_ar_2;Assault rifle
-us_m1921_28_thompson_shop;M1921/28
-us_m1921_28_thompson_0;M1921/28
-us_m1921_28_thompson_1;M1921/28
-us_m1921_28_thompson_2;SMG
-m1921_28_thompson_shop;M1921/28
-modification/magazine_mod_thompson_50_round_drum;Drum magazine 50
-modification/magazine_mod_thompson_50_round_drum/desc;Installs a 50-round drum magazine on the main weapon.
-m21_sws_shop;M21 SWS
-us_m21_dmr_shop;M21 SWS
-us_m21_dmr_0;M21 SWS
-us_m21_dmr_1;M21 SWS
-us_m21_dmr_2;DMR
-modification/scope_art_variable;Scope 3-9x
-modification/scope_art_variable/desc;Installs a variable zoom scope on the main weapon.
-xm177e1_shop;XM177E1
-us_xm177e1_shop;XM177E1
-us_xm177e1_0;XM177E1
-us_xm177e1_1;XM177E1
-us_xm177e1_2;Assault rifle
-ak_47_shop;AK
-ussr_ak_47_shop;AK
-ussr_ak_47_0;AK
-ussr_ak_47_1;AK
-ussr_ak_47_2;Assault rifle
-ussr_akm_shop;AKM
-ussr_akm_0;AKM
-ussr_akm_1;AK
-ussr_akm_2;Assault rifle
-as_44_shop;AS-44
-ussr_as_44_shop;AS-44
-ussr_as_44_0;AS-44
-ussr_as_44_1;AS-44
-ussr_as_44_2;Assault rifle
-avs_36_sniper_shop;AVS-36
-avs_36_shop;AVS-36
-ussr_avs_36_sniper_shop;AVS-36
-ussr_avs_36_sniper_0;AVS-36
-ussr_avs_36_sniper_1;AVS-36
-ussr_avs_36_sniper_2;SR
-modification/scope_pe_avs_36;Scope 3.5x
-modification/scope_pe_avs_36/desc;Installs an optical sight on the main weapon.
-ussr_ppsh_41_shop;PPSh-41
-ussr_ppsh_41_0;PPSh-41
-ussr_ppsh_41_1;PPSh-41
-ussr_ppsh_41_2;SMG
-rpk_shop;RPK
-ussr_rpk_shop;RPK
-ussr_rpk_0;RPK
-ussr_rpk_1;RPK
-ussr_rpk_2;LMG
-us_m16a2_ar_shop;M16A2
-us_m16a2_ar_0;M16A2
-us_m16a2_ar_1;M16
-us_m16a2_ar_2;Assault rifle
-m16a2_shop;M16A2
-us_m1919a6_browning_mg_shop;M1919A6
-us_m1919a6_browning_mg_0;M1919A6
-us_m1919a6_browning_mg_1;M1919A6
-us_m1919a6_browning_mg_2;LMG
-us_m24_dmr_shop;M24 SWS
-us_m24_dmr_0;M24 SWS
-us_m24_dmr_1;M24
-us_m24_dmr_2;SR
-ussr_sv_98_shop;SV-98
-ussr_sv_98_0;SV-98
-ussr_sv_98_1;SV-98
-ussr_sv_98_2;SR
-modification/scope_leupold_mark_4_variable;Scope 4.5-14x
-modification/scope_leupold_mark_4_variable/desc;Installs a variable zoom scope on the main weapon.
-akm_47_shop;AKM
-ppsh_41_shop;PPSh-41
-modification/magazine_mod_ppsh_71_round_drum;Drum magazine 71
-modification/magazine_mod_ppsh_71_round_drum/desc;Installs a 71-round drum magazine on the main weapon.
-browning_m1919a6_shop;M1919A6
+hint/vehicle/lockUse;Vehicle is locked
+supply/transport/apc;APC
+supply/map/mainBase;Main base
+supply/map/hqLink;HQ link
+supply/map/hqLinkLost;HQ link lost
+supply/map/underAttack;{zone} is under attack
+supply/map/stock;In depot: {points} / {max}
+supply/map/perMinute;+{count}/min
+supply/map/respawnAvailable;Respawn: Available
+supply/map/respawnUnavailable;Respawn: Not available
+supply/map/spawnCost;Supplies per spawn
+supply/map/spawnFree;Free
+supply/map/activeDepot;Active depot
+supply/map/depotStock;{points} / {max}
+supply/map/depotNoLimit;no limit
+supply/map/respawnNotForUnit;No respawn point for the selected unit
+supply/map/respawnEnemyInside;Enemy in the zone
+supply/map/mobileSpawnsLeft;Respawns: {count}/{limit}
+supply/map/deliveryReward;The reward for a supply delivery depends on the distance between the loading and unloading points
+hud/squad_member_self;YOU
+hints/resupply/paid_explosive_box_refill;Refill explosives ({price} SP)
+hints/resupply/paid_ammo_box_refill;Refill ammo ({price} SP)
+hints/garrison/clear_garrison;Clear the enemy strongpoint to capture
+hints/garrison/garrison_cleared;Strongpoint cleared
+location/hvg_eastern_europe;Eastern Europe
+ussr_pkm_shop;PKM
+ussr_pkm_0;PKM
+ussr_pkm_1;PK
+ussr_pkm_2;LMG
+pkm_shop;PKM

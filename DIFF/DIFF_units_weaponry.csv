@@ -1,14 +1,74 @@
 <ID|readonly|noverify>;<English>
-weapons/de_sc250_ja;250 kg SC250 J/A depth charge bomb
-weapons/de_sc250_ja/short;SC250 J/A
-weapons/de_sc250_trialen_wasserbombe;250 kg SC250 J/A Trialen Wasserbombe depth charge bomb
-weapons/de_sc250_trialen_wasserbombe/short;SC250 J/A
-weapons/de_sc250_wasserbombe;250 kg SC250 J/A Wasserbombe depth charge bomb
-weapons/de_sc250_wasserbombe/short;SC250 J/A
-weapons/us_350lb_db_an_mk44;350 lb DB AN-MK44 depth charge
-weapons/us_350lb_db_an_mk44/short;AN-MK44
-weapons/us_300gal_a_7k_aero_1d_drop_tank_right;Drop tank (300 gal.)
-weapons/us_300gal_a_7k_aero_1d_drop_tank_right/short;Drop tank
-weapons/us_300gal_a_7k_aero_1d_drop_tank_left;Drop tank (300 gal.)
-weapons/us_300gal_a_7k_aero_1d_drop_tank_left/short;Drop tank
-weapons/tpo_50_flamethrower;TPO-50 Flamethrower
+weapons/420mm_3m24;3M24 anti-ship missile
+weapons/420mm_3m24/short;3M24
+weapons/gunFNBrowning13_2;13.2 mm Browning machine gun
+weapons/gunFNBrowning13_2/short;13.2 Browning
+weapons/de_aim2000_iris_t;AIM-2000 IRIS-T air-to-air missiles
+weapons/de_aim2000_iris_t/short;AIM-2000
+weapons/uk_aim132_asraam;AIM-132 ASRAAM air-to-air missiles
+weapons/uk_aim132_asraam/short;AIM-132
+weapons/su_kab_500l_k;500 kg KAB-500L-K guided cluster bomb
+weapons/su_kab_500l_k/short;KAB-500L-K
+weapons/su_umpk_rbk_500_shoab;500 kg RBK-500 UMPK guided cluster bomb
+weapons/su_umpk_rbk_500_shoab/short;RBK-500 UMPK
+weapons/us_agm_154a_jsow;AGM-154A JSOW guided cluster bomb
+weapons/us_agm_154a_jsow/short;AGM-154A
+weapons/rs_asvl_500_datalink_pod;ASVL-500 Data Link pod
+weapons/rs_asvl_500_datalink_pod/short;ASVL-500
+weapons/7_62mm_dt_aero_user_machinegun;7.62 mm DT machine gun
+7_62mm_DT_aero/name;Universal
+weapons/82mm_m8_launcher_nkl_26_user_cannon;82 mm M-8 rocket
+explosiveType/octogel;Oktogel
+weapons/140mm_red_arrow_12_rocket_launchr_user_cannon;Red Arrow 12 anti-tank guided missile
+weapons/140mm_red_arrow_12_rocket_launchr_user_cannon/short;Red Arrow 12
+weapons/140mm_hj_12/short;HJ-12
+140mm_hj_12;HJ-12
+weapons/cannonGAU_22A;25 mm GAU-22/A cannon
+weapons/cannonGAU_22A/short;GAU-22/A
+weapons/us_aim9p5_sidewinder;AIM-9P-5 Sidewinder air-to-air missiles
+weapons/us_aim9p5_sidewinder/short;AIM-9P-5
+weapons/us_aim9p5_sidewinder_default;AIM-9P-5 Sidewinder air-to-air missiles
+weapons/us_aim9p5_sidewinder_default/short;AIM-9P-5
+weapons/il_python_5;Python 5 air-to-air missiles
+weapons/il_python_5/short;Python 5
+us_aim9x_sidewinder;AIM-9X
+us_aim9x_block_2_sidewinder;AIM-9X Block II
+weapons/su_r_74m;R-74M air-to-air missiles
+weapons/su_r_74m/short;R-74M
+weapons/su_r_74m2;R-74M2 air-to-air missiles
+weapons/su_r_74m2/short;R-74M2
+weapons/su_rvv_md;RVV-MD air-to-air missiles
+weapons/su_rvv_md/short;RVV-MD
+weapons/us_aim9x_sidewinder;AIM-9X Sidewinder air-to-air missiles
+weapons/us_aim9x_sidewinder/short;AIM-9X
+weapons/us_aim9x_block_2_sidewinder;AIM-9X Block II Sidewinder air-to-air missiles
+weapons/us_aim9x_block_2_sidewinder/short;AIM-9X Block II
+weapons/ir_yasin;Yasin guided bomb
+weapons/ir_yasin/short;Yasin
+weapons/ir_qadr;Qadr guided bomb
+weapons/ir_qadr/short;Qadr
+weapons/ir_bina;Bina guided missile
+weapons/ir_bina/short;Bina
+weapons/swd_rb98;RB 98 air-to-air missiles
+weapons/swd_rb98/short;RB 98
+weapons/fr_mica_ir;MICA-IR air-to-air missiles
+weapons/fr_mica_ir/short;MICA-IR
+weapons/cn_pl10;PL-10 air-to-air missiles
+weapons/cn_pl10/short;PL-10
+weapons/cn_pl10_default;PL-10 air-to-air missiles
+weapons/cn_pl10_default/short;PL-10
+weapons/us_533mm_21in_mark16_mod1_torpedo;533 mm Mk.16 Mod.1 torpedo
+weapons/us_533mm_21in_mark16_mod1_torpedo/short;Mk.16 Mod.1
+weapons/us_483mm_19in_mk32_torpedo;483 mm Mk.32 torpedo
+weapons/us_483mm_19in_mk32_torpedo/short;Mk.32
+420mm_3m24;3M24
+760mm_4k40;4K40
+880mm_8k14;8K14
+weapons/343mm_rgm_84d;RGM-84D anti-ship missile
+weapons/343mm_rgm_84d/short;RGM-84D
+weapons/343mm_rgm_84d_rocket_launcher;RGM-84D anti-ship missile
+weapons/343mm_rgm_84d_rocket_launcher/short;RGM-84D
+weapons/420mm_3k60_bal_rocket_launcher;3M24 anti-ship missile
+weapons/420mm_3k60_bal_rocket_launcher/short;3M24
+weapons/760mm_4k40_rubezh_rocket_launcher;4K40 anti-ship missile
+weapons/760mm_4k40_rubezh_rocket_launcher/short;4K40

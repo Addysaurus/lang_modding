@@ -1,3 +1,47 @@
 <ID|readonly|noverify>;<English>
-modification/ship_main_degaussing;Degaussing Coils
-modification/ship_main_degaussing/desc;Degaussing coils weaken the magnetic field of the hull and shorten the distance at which the magnetic fuses of torpedoes trigger.
+sensors/su_spo-150-35;L-150-35
+sensors/su_mig_29_m_2_mlws;SOAR
+engine_model/10zf_22wt;10ZF 22WT
+engine_model/meteor_mk_1;Meteor 1
+engine_model/meteor_mk_3;Meteor 3
+engine_model/meteor_mk_4;Meteor 4
+engine_model/meteor_mk_4a;Meteor 4A
+engine_model/meteor_mk_4b;Meteor 4B
+engine_model/meteor_mk_5;Meteor V
+engine_model/spa_18_vt;18 VT
+transmission_model/type_41;Type H41
+transmission_model/type_z_51r;Type Z.51R
+transmission_model/type_h_51d;Type H51D
+transmission_model/type_z_5;Type Z5
+modification/swd_rb98/desc;Allows the installation of RB 98 air-to-air missiles.
+modification/swd_rb98;RB 98
+modification/ir_yasin;Yasin
+modification/ir_yasin/desc;Allows the installation of Yasin guided bombs.
+modification/ir_qadr;Qadr
+modification/ir_qadr/desc;Allows the installation of Qadr guided bombs.
+modification/ir_bina;Bina
+modification/ir_bina/desc;Allows the installation of Bina guided missiles.
+modification/us_aim_9x_block_2/desc;Allows the installation of AIM-9X Block II air-to-air missiles.
+modification/us_aim_9x_block_2;AIM-9X
+modification/us_aim_9p5/desc;Allows the installation of AIM-9P-5 air-to-air missiles.
+modification/us_aim_9p5;AIM-9P-5
+modification/fr_mica_ir/desc;Allows the installation of MICA-IR air-to-air missiles.
+modification/fr_mica_ir;MICA-IR
+modification/su_r_74m/desc;Allows the installation of R-74M air-to-air missiles.
+modification/su_r_74m;R-74M
+modification/su_r_74m2/desc;Allows the installation of R-74M2 air-to-air missiles.
+modification/su_r_74m2;R-74M2
+modification/su_rvv_md/desc;Allows the installation of RVV-MD air-to-air missiles.
+modification/su_rvv_md;RVV-MD
+modification/de_aim2000/desc;Allows the installation of AIM-2000 IRIS-T air-to-air missiles.
+modification/de_aim2000;AIM-2000
+modification/uk_aim132/desc;Allows the installation of AIM-132 air-to-air missiles.
+modification/uk_aim132;AIM-132
+modification/il_python_4/desc;Allows the installation of Python 4 air-to-air missiles.
+modification/il_python_4;Python 4
+modification/il_python_5/desc;Allows the installation of Python 5 air-to-air missiles.
+modification/il_python_5;Python 5
+modification/cn_pl10/desc;Allows the installation of PL-10 air-to-air missiles.
+modification/cn_pl10;PL-10
+engine_model/f135_pw_100;F135-PW-100
+engine_model/ws_21;WS-21

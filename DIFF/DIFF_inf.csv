@@ -1,6 +1,21 @@
 <ID|readonly|noverify>;<English>
+controls/hold_button_for_hold_breath;Hold for holding breath
+controls/hold_button_for_use_medkit;Hold for medkit use
+controls/hold_button_for_lean;Hold for leaning
+exp_reasons/passengers_delivery;Passenger delivered
+exp_reasons/resupply_box_placement;Resupply box placed
+exp_reasons/resupply_box_use;Ally resupplied from your box
+exp_reasons/garrison_kill;Garrison soldier killed
+multiplayer/passengers_deliveries;Passengers Delivered
+multiplayer/resupply_box_placements;Resupply Boxes Placed
+multiplayer/resupply_box_uses;Allies Resupplied
+multiplayer/garrison_kills;Garrison Soldiers Killed
+expEventScore/passengersDelivery;Delivery of passengers
+expEventScore/resupplyBoxPlacement;Placement of resupply boxes
+expEventScore/resupplyBoxUse;Resupply of allies
+expEventScore/garrisonKill;Neutralization of garrison soldiers
 hint/vehicle/lockUse;Vehicle is locked
-supply/transport/apc;APC
+supply/transport/apc;APC (mobile spawn point)
 supply/map/mainBase;Main base
 supply/map/hqLink;HQ link
 supply/map/hqLinkLost;HQ link lost
@@ -19,11 +34,20 @@ supply/map/respawnEnemyInside;Enemy in the zone
 supply/map/mobileSpawnsLeft;Respawns: {count}/{limit}
 supply/map/deliveryReward;The reward for a supply delivery depends on the distance between the loading and unloading points
 hud/squad_member_self;YOU
+hints/repair_vehicle_hold;hold to start repairing the vehicle
 hints/resupply/paid_explosive_box_refill;Refill explosives ({price} SP)
 hints/resupply/paid_ammo_box_refill;Refill ammo ({price} SP)
 hints/garrison/clear_garrison;Clear the enemy strongpoint to capture
 hints/garrison/garrison_cleared;Strongpoint cleared
+garrison_soldier;Garrison soldier
+garrison_soldier_0;Garrison soldier
+garrison_soldier_1;Garrison soldier
+garrison_soldier_2;Garrison soldier
 location/hvg_eastern_europe;Eastern Europe
+ussr_ural_4320_shop;Supply truck
+ussr_ural_4320_0;Supply truck
+ussr_ural_4320_1;Supply truck
+ussr_ural_4320_2;Supply truck
 ussr_pkm_shop;PKM
 ussr_pkm_0;PKM
 ussr_pkm_1;PK

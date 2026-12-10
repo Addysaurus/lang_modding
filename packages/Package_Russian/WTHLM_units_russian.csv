@@ -301,6 +301,13 @@ nt_su_24m_0;"<color=#81c3fc>Компания «Сухой»</color>
 nt_su_24m_1;Су-24М
 nt_su_24m_2;Су-24
 
+su_22m4_iriaf_shop;☫ Sukhu-22M4
+su_22m4_iriaf_0;"<color=#81c3fc>Комсомольский-на-Амуре авиационный завод им. Ю. А. Гагарина <color=@commonTextColor>/</color>
+Sharkat Khodamāt Havāyī Pārs</color>
+☫ Sukhu-22M4"
+su_22m4_iriaf_1;☫ Sukhu-22M
+su_22m4_iriaf_2;☫ Sukhu-22
+
 mig_25pd_shop;МиГ-25ПД
 mig_25pd_0;"<color=#81c3fc>Московский машиностроительный завод «Зенит»</color>
 <color=#5cae63>изд. 84Д</color>
@@ -337,6 +344,13 @@ mig_29m_9_15_0;"<color=#81c3fc>Нижегородский государстве
 <color=#ff546e>(Блоках выброса помех БВП-30-26)</color>"
 mig_29m_9_15_1;МиГ-29М
 mig_29m_9_15_2;МиГ-29
+
+mig_29m2_egypt_shop;☥ Myg-29M2
+mig_29m2_egypt_0;"<color=#81c3fc>Московское авиационное производственное объединение им. П. В.
+Дементьева</color>
+☥ Ṭā'ira Myg-29M2"
+mig_29m2_egypt_1;☥ Myg-29M
+mig_29m2_egypt_2;☥ Myg-29
 
 mig_29n_shop;☉ MiG-29N
 mig_29n_0;"<color=#81c3fc>Авиационный научно-промышленный комплекс «МиГ»</color>
@@ -393,6 +407,13 @@ su_30sm2_0;"<color=#81c3fc>Компания «Сухой»</color>
 <color=#adadad>(2025)</color>"
 su_30sm2_1;Су-30СМ2
 su_30sm2_2;Су-30
+
+su_35s_shop;Су-35С
+su_35s_0;"<color=#81c3fc>Комсомольский-на-Амуре авиационный завод им. Ю. А. Гагарина</color>
+<color=#5cae63>изд. Т-10БМ</color>
+Самолёт Су-35С"
+su_35s_1;Су-35С
+su_35s_2;Су-35
 
 su_30mkm_shop;☉ Su-30MKM
 su_30mkm_0;"<color=#81c3fc>Компания «Сухой»</color>
@@ -514,6 +535,19 @@ ussr_bt_7a_f32_0;"<color=#81c3fc>Харьковский танковый зав�
 <color=#adadad>(76-мм танковая пушка Ф-32 обр. 1939 г.)</color>"
 ussr_bt_7a_f32_1;БТ-7арт
 ussr_bt_7a_f32_2;Fast Tank
+
+ussr_aero_nkl_26_shop;НКЛ-26
+ussr_aero_nkl_26_0;"<color=#81c3fc>Завод № 41</color>
+Аэросани НКЛ-26 обр. 1941 г."
+ussr_aero_nkl_26_1;НКЛ-26
+ussr_aero_nkl_26_2;Aerosled
+
+ussr_aero_nkl_26_42_shop;НКЛ-26 (1942) (М-8)
+ussr_aero_nkl_26_42_0;"<color=#81c3fc>Завод № 41</color>
+Аэросани НКЛ-26 обр. 1942 г.
+<color=#adadad>(82-мм реактивных снарядов М-8)</color>"
+ussr_aero_nkl_26_42_1;НКЛ-26
+ussr_aero_nkl_26_42_2;Aerosled
 
 //USSR GROUND VEHICLES - VEHICLE/FAMILY START: RANK 2
 ussr_kv_8_shop;КВ-8
@@ -743,6 +777,13 @@ ussr_t_80um2_0;"<color=#81c3fc>Кировский завод</color>
 ussr_t_80um2_1;Т-80У
 ussr_t_80um2_2;MBT
 
+ussr_t_80bv_rm_shop;Об. 219М
+ussr_t_80bv_rm_0;"<color=#81c3fc>Кировский завод <color=@commonTextColor>/</color> Завод Спецмаш</color>
+<color=#ff8c80>Опытно-конструкторская работа «Мотобол»</color>
+Объект 219М"
+ussr_t_80bv_rm_1;Об. 219М
+ussr_t_80bv_rm_2;MBT
+
 ussr_btr_90_2004_shop;БТР-90 (Б05Я01)
 ussr_btr_90_2004_0;"<color=#81c3fc>Горьковский автомобильный завод ГАЗ-5923 <color=@commonTextColor>/</color> Арзамасский
 машиностроительный завод</color>
@@ -842,6 +883,13 @@ ussr_pr253l_0;"<color=#81c3fc>Судостроительный завод № 18
 Т-380"
 ussr_pr253l_1;Т-380
 ussr_pr253l_2;Raid Minesweeper
+
+ussr_tk_1003_shop;ТК-1003
+ussr_tk_1003_0;"<color=#81c3fc>Fr. Lürssen Werft</color>
+<color=#fffa62>Торпедный катер тип С 14</color>
+ТК-1003"
+ussr_tk_1003_1;ТК-1003
+ussr_tk_1003_2;Torpedo Boat
 
 //USSR COASTAL FLEET - VEHICLE/FAMILY START: RANK 3
 ussr_fugas_t1_strela_shop;Стрела
@@ -1065,6 +1113,14 @@ germ_pr_206_0;"<color=#81c3fc>Судостроительный завод № 34
 Artur Becker (841)"
 germ_pr_206_1;Artur Becker
 germ_pr_206_2;Torpedo Boat
+
+//UK AIRCRAFT - VEHICLE/FAMILY START: RANK 8
+mig_29k_india_shop;☸ Mig-29Kē
+mig_29k_india_0;"<color=#81c3fc>Московское авиационное производственное объединение им. П. В.
+Дементьева</color>
+☸ Mig-29Kē"
+mig_29k_india_1;☸ Mig-29Kē
+mig_29k_india_2;☸ Mig-29
 
 //UK GROUND VEHICLES - VEHICLE/FAMILY START: RANK 7
 uk_9a33bm2_shop;☸ Osā-Eke
@@ -1352,6 +1408,12 @@ Panssarikeskuskorjaamo</color></color>
 <color=#adadad>(1942)</color>"
 sw_t_50_fin_1;15 psv. T 50
 sw_t_50_fin_2;Light Tank
+
+sw_aero_mr_vp_shop;MR-VP
+sw_aero_mr_vp_0;"<color=#81c3fc>Завод № 41</color>
+Moottorireki, venäläinen, panssaroitu"
+sw_aero_mr_vp_1;MR-VP
+sw_aero_mr_vp_2;Motorized Sled
 
 //SWEDEN GROUND VEHICLES - VEHICLE/FAMILY START: RANK 3
 sw_t_34_1941_shop;26 psv. T 34 B

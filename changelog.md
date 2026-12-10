@@ -19,7 +19,7 @@ Some terminology for this changelog:
 All dates are listed in DD-MM-YYYY format.
 
 ## 1.20.01 - UNRELEASED
-- Updated for the "Dragon Tank" event.
+- Updated for the "Spectre 35" major update and the "Dragon Tank" event.
 
 ### Vehicles:
 - All American **F/A-18**s have been adjusted to **FA-18** to match the mission design series (MDS) in accordance with AF 16-401 and DoD 4120.15-L. Yes this is absolutely gross, but this is technically official, manuals just follow a different standard. We have introduced a new package to return the F/A-18 names for those who want them.
@@ -28,12 +28,16 @@ All dates are listed in DD-MM-YYYY format.
 - Corrected the **MiG-35S** to the **MiG-35**.
 - Specified more ahistorical modifications for vehicles.
 - Updated the class name of **Lyokh'k'ij** to also be **Lyokh'k'ij** instead of **V'ifor**.
-- Updated the manufacturer of the **T-34-85 (May 1945) (STP-S-53)** to reflect that it is a hybrid.
+- Another round of a lot of manufacturer updates.
 - Corrected the spacing of the manufacturers of the **DB-LK**'s and **Ar-2**'s manufacturers to not go over the edge.
+- Adjusted the **61TK (C) (13 Sen-3)** to use the Japanese comma in the Japanese package.
 
 ### Infantry:
 - Updated for the last infantry test (this is insanely late by over a month, but I did it, it adds a bunch of new guns anyway).
 - Reworked the formats of a bunch of earlier Russian guns to align with an older format used during their service.
+
+### Weaponry:
+- Updated the transliteration of the **Yāsir** rocket to **Yāser**.
 
 ### Engines:
 - Updated the **DB 605 AM** engine.

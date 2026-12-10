@@ -591,6 +591,18 @@ su_30mkk_0;"<color=#81c3fc>Komsomol'sk'ij-na-Amurye av'iatsionnyj zavot imyeni Y
 su_30mkk_1;␗ 苏30MKK
 su_30mkk_2;␗ 苏30
 
+j_15_shop;J15
+j_15_0;"<color=#81c3fc>沈阳飞机工业 (集团)</color>
+J15型飞机 ""飞鲨"""
+j_15_1;J15
+j_15_2;J15
+
+j_15t_shop;J15T
+j_15t_0;"<color=#81c3fc>沈阳飞机工业 (集团)</color>
+J15T型飞机 ""飞鲨"""
+j_15t_1;J15T
+j_15t_2;J15
+
 //CHINA AIRCRAFT - VEHICLE/FAMILY START: RANK 9
 j_16_shop;J16
 j_16_0;"<color=#81c3fc>沈阳飞机工业 (集团)</color>
@@ -598,11 +610,11 @@ J16型飞机 ""潜龙"""
 j_16_1;J16
 j_16_2;J16
 
-j_15t_shop;J15T
-j_15t_0;"<color=#81c3fc>沈阳飞机工业 (集团)</color>
-J15T型飞机 ""飞鲨"""
-j_15t_1;J15T
-j_15t_2;J15
+j_35_shop;J35
+j_35_0;"<color=#81c3fc>沈阳飞机工业 (集团)</color>
+J35型飞机 ""蓝鲨"""
+j_35_1;J35
+j_35_2;J35
 
 //CHINA HELICOPTERS - VEHICLE/FAMILY START: RANK 5
 z_11wa_shop;Z11WA
@@ -1292,6 +1304,13 @@ cn_ztl_11_0;"<color=#81c3fc>中国兵器工业集团有限公司</color>
 ZLT2011式轮式装甲突击车"
 cn_ztl_11_1;ZLT11
 cn_ztl_11_2;Light Tank
+
+
+cn_vn_20_shop;VN20
+cn_vn_20_0;"<color=#81c3fc>中国兵器工业集团有限公司</color>
+VN20重型步兵战车"
+cn_vn_20_1;VN20
+cn_vn_20_2;IFV
 
 cn_qn506_shop;QN506
 cn_qn506_0;"<color=#81c3fc>武汉高德红外</color>

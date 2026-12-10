@@ -1535,6 +1535,7 @@ shop/group/a_7_group;A-7D-8 / E-4
 shop/group/f_16_group;F-16A-15OCU / ADF
 shop/group/f_18_group;FA-18A-18 / C-52
 shop/group/f_14_group;F-14A-110 / B-150 / D-165
+shop/group/us_cruiser_atlanta_juneau_group;USS Atlanta / Juneau
 shop/group/us_cruiser_fargo_brooklyn_group;USS Fargo / USS Brooklyn
 shop/group/us_cruiser_northampton_pensacola_group;USS Northampton / Portland / Pensacola
 
@@ -1878,6 +1879,7 @@ shop/group/so_4050_vautour_group;Vautour II B / A
 shop/group/mirage_3_group;Mirage III C / E
 shop/group/tiger_group;☨ Tigre HAD/F / HAC
 shop/group/fr_vtb_group;VTB 8 / 11 / 14
+shop/group/fr_destroyer_kleber_duchaffault_group;Kléber / Duchaffault
 
 shop/group/sw_pvkv_ikv_group;pvkv m/43 / ikv 103
 shop/group/sw_udes_pbv_group;UDES 33 / pbv 302A
@@ -2522,7 +2524,7 @@ mig_29smt_9_19_killstreak_1;☢ MiG-29SMT
 mig_29smt_9_19_killstreak_2;☢ MiG-29
 
 f_2a_killstreak_shop;☢ F-2A (C10)
-f_2a_killstreak_0;"<color=#81c3fc>General Dynamics Corporation F-16 Agile Falcon <color=@commonTextColor>/</color> Mitsubishi Jū Kōgyō</color>
+f_2a_killstreak_0;"<color=#81c3fc>Mitsubishi Jū Kōgyō Nagoya Kōkūki Seisakusho, Komaki Minami Kōjō</color>
 ☢ F-2A
 <color=#adadad>(C10 Rotto)</color>"
 f_2a_killstreak_1;☢ F-2A
@@ -2884,6 +2886,12 @@ p-39n_shop;P-39N-0-BE
 p-39n_0;P-39N-0-BE Airacobra
 p-39n_1;P-39N
 p-39n_2;P-39
+
+p_35a_shop;P-35A
+p_35a_0;"<color=#81c3fc>Republic Aviation Corporation EP-1-106</color>
+P-35A"
+p_35a_1;P-35A
+p_35a_2;P-35
 
 p-40e_shop;P-40E-1-CU
 p-40e_0;P-40E-1-CU Warhawk
@@ -3849,6 +3857,15 @@ f_20a_0;F-20A-NO Tigershark
 f_20a_1;F-20A
 f_20a_2;F-20
 
+//USA AIRCRAFT - VEHICLE/FAMILY START: RANK 9
+f_35a_shop;F-35A-3F
+f_35a_0;"<color=#81c3fc>Air Force Plant 4</color>
+<color=#ff8c80>Joint Strike Fighter</color>
+F-35A-3F Lightning II
+<color=#adadad>(Lot 14) (TR-2)</color>"
+f_35a_1;F-35A
+f_35a_2;F-35
+
 //USA HELICOPTERS - VEHICLE/FAMILY START: RANK 5
 ah_1g_shop;AH-1G
 ah_1g_0;AH-1G Cobra
@@ -4705,7 +4722,7 @@ us_stingray_2_1;Stingray II
 us_stingray_2_2;Light Tank
 
 us_m1296_dragoon_shop;M1296 ICVD
-us_m1296_dragoon_0;"<color=#81c3fc>General Dynamics Land Systems</color>
+us_m1296_dragoon_0;"<color=#81c3fc>General Dynamics Land Systems - Canada</color>
 Combat Vehicle, Infantry, Dragoon, M1296"
 us_m1296_dragoon_1;M1296
 us_m1296_dragoon_2;ICV
@@ -4751,6 +4768,12 @@ us_m3a3_bradley_shop;M3A3 CFV
 us_m3a3_bradley_0;"Fighting Vehicle, Cavalry, Full Tracked, M3A3 Bradley"
 us_m3a3_bradley_1;M3A3 CFV
 us_m3a3_bradley_2;Light Tank
+
+us_m1134_shop;M1134
+us_m1134_0;"<color=#81c3fc>General Dynamics Land Systems - Canada</color>
+Vehicle, Antitank Guided Missile, M1134"
+us_m1134_1;M1134
+us_m1134_2;ATMC
 
 us_m901_itv_shop;M901
 us_m901_itv_0;"Combat Vehicle, Anti-tank, Improved TOW Vehicle, M901"
@@ -4960,6 +4983,13 @@ us_ags_teledyne_0;"<color=#81c3fc>Teledyne Continental Motors Armored Support Pl
 <color=#ff546e>(Gun, 105mm, EX 35 MOD 0)</color>"
 us_ags_teledyne_1;ASP
 us_ags_teledyne_2;Light Tank
+
+us_himag_shop;HIMAG-A
+us_himag_0;"<color=#81c3fc>National Waterlift Company</color>
+<color=#ff8c80>Armored Combat Vehicle Technology</color>
+High Mobility Agility Test Vehicle - A"
+us_himag_1;HIMAG-A
+us_himag_2;Light Tank
 
 //USA GROUND VEHICLES - VEHICLE/FAMILY START: RANK 8
 us_adats_bradley_shop;XM1069 (ADATS)
@@ -5183,6 +5213,13 @@ us_pt810_0;"<color=#fffa62>94 ft aluminum motor torpedo boat</color>
 USS PT 810"
 us_pt810_1;PT 810
 us_pt810_2;Motor Torpedo Boat
+
+us_mark6_shop;USS 78PB 1201
+us_mark6_0;"<color=#81c3fc>SAFE Boats International</color>
+<color=#fffa62>78-Foot Mk VI Patrol Boat</color>
+USS 78PB 1201"
+us_mark6_1;USS 78PB 1201
+us_mark6_2;Patrol Boat
 
 us_pce_842_class_shop;USS PCE 842
 us_pce_842_class_0;"<color=#81c3fc>Pullman Standard Car Manufacturing Co.</color>
@@ -5435,6 +5472,23 @@ USS Frank Knox (DD 742)"
 us_destroyer_gearing_frank_knox_1;USS Frank Knox
 us_destroyer_gearing_frank_knox_2;Destroyer
 
+us_sub_cachalot_shop;USS Cachalot (SS 170)
+us_sub_cachalot_0;"<color=#81c3fc>Portsmouth Naval Shipyard <color=@commonTextColor>/</color> New York Navy Yard</color>
+<color=#fffa62>Cachalot-Class Submarine</color>
+<color=#919191>V-8 (SC 4)</color>
+USS Cachalot (SS 170)
+<color=#adadad>(1938)</color>"
+us_sub_cachalot_1;USS Cachalot
+us_sub_cachalot_2;Submarine
+
+us_sub_porpoise_shop;USS Porpoise (SS 172)
+us_sub_porpoise_0;"<color=#81c3fc>Portsmouth Naval Shipyard <color=@commonTextColor>/</color> Mare Island Naval Shipyard</color>
+<color=#fffa62>Porpoise-Class Submarine</color>
+USS Porpoise (SS 172)
+<color=#adadad>(1942)</color>"
+us_sub_porpoise_1;USS Porpoise
+us_sub_porpoise_2;Submarine
+
 us_sub_tang_shop;USS Tang (SS 563)
 us_sub_tang_0;"<color=#81c3fc>Portsmouth Naval Shipyard <color=@commonTextColor>/</color> Pearl Harbor Naval Shipyard</color>
 <color=#fffa62>Tang-Class Submarine</color>
@@ -5468,6 +5522,15 @@ us_cruiser_atlanta_class_atlanta_0;"<color=#81c3fc>Federal Shipbuilding and Dryd
 USS Atlanta (CL 51)"
 us_cruiser_atlanta_class_atlanta_1;USS Atlanta
 us_cruiser_atlanta_class_atlanta_2;Light Cruiser
+
+us_cruiser_juneau_class_shop;USS Juneau (CLAA 119)
+us_cruiser_juneau_class_0;"<color=#81c3fc>Federal Shipbuilding and Drydock Company <color=@commonTextColor>/</color> Mare Island Naval Shipyard</color>
+<color=#fffa62>Juneau-Class Light Anti-Aircraft Cruiser</color>
+<color=#919191>USS Juneau (CL 119)</color>
+USS Juneau (CLAA 119)
+<color=#adadad>(1952)</color>"
+us_cruiser_juneau_class_1;USS Juneau
+us_cruiser_juneau_class_2;Light Anti-Aircraft Cruiser
 
 us_cruiser_cleveland_class_cleveland_shop;USS Cleveland (CL 55)
 us_cruiser_cleveland_class_cleveland_0;"<color=#81c3fc>New York Shipbuilding Corporation</color>
@@ -6686,6 +6749,13 @@ f-4f_kws_lv_0;"<color=#81c3fc>McDonnell Douglas Corporation Model 98NQ</color>
 f-4f_kws_lv_1;◄ F-4F
 f-4f_kws_lv_2;◄ F-4
 
+f_4f_kws_lv_wtd61_shop;◄ F-4F KWS-LV (WTD 61)
+f_4f_kws_lv_wtd61_0;"<color=#81c3fc>McDonnell Douglas Corporation Model 98NQ</color>
+◄ F-4F Kampfwertsteigerung Luftverteidigung
+<color=@currencyGoldColor>Wehrtechnische Dienststelle 61</color>"
+f_4f_kws_lv_wtd61_1;◄ F-4F
+f_4f_kws_lv_wtd61_2;◄ F-4
+
 mig-21_mf_shop;◊ MiG-21MF
 mig-21_mf_0;"<color=#5cae63>izd. 96F</color>
 ◊ MiG-21MF"
@@ -6814,6 +6884,14 @@ ef_2000_aesa_0;"<color=#81c3fc>Eurofighter Jagdflugzeug EF2000 Typhoon (Tranche 
 <color=#adadad>(Phase 3 Enhancement C Step 1)</color>"
 ef_2000_aesa_1;◄ Eurofighter
 ef_2000_aesa_2;◄ Eurofighter
+
+f_35a_germany_shop;◄ F-35A-3F
+f_35a_germany_0;"<color=#81c3fc>Air Force Plant 4</color>
+<color=#ff8c80>Joint Strike Fighter</color>
+◄ F-35A-3F Lightning II
+<color=#adadad>(Lot 17) (TR-3)</color>"
+f_35a_germany_1;◄ F-35A
+f_35a_germany_2;◄ F-35
 
 //GERMANY HELICOPTERS - VEHICLE/FAMILY START: RANK 5
 sa_313b_shop;◄ SE 313 B
@@ -7491,6 +7569,13 @@ germ_marder_df_105_0;<color=#81c3fc>◄ Thyssen Henschel DF 105</color>
 germ_marder_df_105_1;◄ DF 105
 germ_marder_df_105_2;Light Tank
 
+germ_leopard_1a3_shop;KPz Leopard 1 A3 A1
+germ_leopard_1a3_0;"<color=#81c3fc>Krauss-Maffei</color>
+<color=#919191>Kampfpanzer Leopard A3 A1</color>
+Kampfpanzer Leopard 1 A3 A1"
+germ_leopard_1a3_1;KPz Leopard 1 A3
+germ_leopard_1a3_2;MBT
+
 germ_sppz2_luchs_a2_shop;SpPz 2 A2 Luchs
 germ_sppz2_luchs_a2_0;"<color=#81c3fc>Thyssen Henschel</color>
 Spähpanzer 2 A2 Luchs"
@@ -7498,7 +7583,7 @@ germ_sppz2_luchs_a2_1;SpPz 2 A2 Luchs
 germ_sppz2_luchs_a2_2;Scout Tank
 
 germ_leopard_a1a1_120_shop;Leopard 1 (MPI)
-germ_leopard_a1a1_120_0;"<color=#81c3fc>Krauss-Maffei Wegmann <color=@commonTextColor>/</color> Rheinmetall Defense Engineering
+germ_leopard_a1a1_120_0;"<color=#81c3fc>Krauss-Maffei <color=@commonTextColor>/</color> Rheinmetall Defense Engineering
 Main Battle Tank Leopard 1</color>
 <color=#adadad>(Maximum Product Improvement)</color>"
 germ_leopard_a1a1_120_1;Leopard 1
@@ -7966,6 +8051,13 @@ germ_skr_pr50_karl_marx_1;Karl Marx
 germ_skr_pr50_karl_marx_2;Coastal Defense Ship
 
 //GERMANY COASTAL FLEET - VEHICLE/FAMILY START: RANK 5
+germ_type148_marder_shop;Marder (S 44)
+germ_type148_marder_0;"<color=#81c3fc>Constructions Mécaniques de Normandie</color>
+<color=#fffa62>Flugkörper-Schnellboot Klasse 148 <color=@commonTextColor>|</color> Flugkörper-Schnellboot Tiger-Klasse</color>
+Marder (S 44)"
+germ_type148_marder_1;Marder
+germ_type148_marder_2;Missile Torpedo Boat
+
 germ_type143_albatros_shop;Albatros (S 61)
 germ_type143_albatros_0;"<color=#81c3fc>Lürssen-Werft</color>
 <color=#fffa62>Flugkörper-Schnellboot Klasse 143 <color=@commonTextColor>|</color> Flugkörper-Schnellboot
@@ -8198,13 +8290,6 @@ Z 4 (D 178)"
 germ_destroyer_fletcher_zerstorer4_1;Z 4
 germ_destroyer_fletcher_zerstorer4_2;Destroyer
 
-germ_sub_type_7_shop;U 995
-germ_sub_type_7_0;"<color=#81c3fc>Blohm & Voss, Bau-Nr. 195</color>
-<color=#fffa62>Unterseeboot Typ VII C/41</color>
-U 995"
-germ_sub_type_7_1;U 995
-germ_sub_type_7_2;Submarine
-
 //GERMANY BLUEWATER FLEET - VEHICLE/FAMILY START: RANK 3
 germ_destroyer_class1942_z51_shop;Z 51
 germ_destroyer_class1942_z51_0;"<color=#81c3fc>Deutsche Schiff- und Maschinenbau Werk ""Weser"", Bau-Nr. 1109</color>
@@ -8240,12 +8325,12 @@ germ_cruiser_emden_1944_EC_0;kleiner Kreuzer Emden (1944)
 germ_cruiser_emden_1944_EC_1;Emden
 germ_cruiser_emden_1944_EC_2;Small Cruiser
 
-germ_sub_type_21_shop;U 2540
-germ_sub_type_21_0;"<color=#81c3fc>Blohm & Voss, Bau-Nr. 2540</color>
-<color=#fffa62>Unterseeboot Typ XXI</color>
-U 2540"
-germ_sub_type_21_1;U 2540
-germ_sub_type_21_2;Submarine
+germ_sub_type_7_shop;U 27
+germ_sub_type_7_0;"<color=#81c3fc>Deutsche Schiff- und Maschinenbau Werk ""Weser"", Bau-Nr. 908</color>
+<color=#fffa62>Unterseeboot Typ VII</color>
+U 27"
+germ_sub_type_7_1;U 27
+germ_sub_type_7_2;Submarine
 
 //GERMANY BLUEWATER FLEET - VEHICLE/FAMILY START: RANK 4
 germ_destroyer_lutjens_class_lutjens_shop;Lütjens (D 185)
@@ -8335,6 +8420,27 @@ Admiral Scheer
 germ_cruiser_admiral_scheer_1;Admiral Scheer
 germ_cruiser_admiral_scheer_2;Heavy Cruiser
 
+germ_sub_type_7c_41_shop;U 292
+germ_sub_type_7c_41_0;"<color=#81c3fc>Vegesacker Werft, Bau-Nr. 57</color>
+<color=#fffa62>Unterseeboot Typ VII C/41</color>
+U 292"
+germ_sub_type_7c_41_1;U 292
+germ_sub_type_7c_41_2;Submarine
+
+germ_sub_type_7b_shop;U 45
+germ_sub_type_7b_0;"<color=#81c3fc>Friedrich Krupp Germaniawerft, Bau-Nr. 580</color>
+<color=#fffa62>Unterseeboot Typ VII B</color>
+U 45"
+germ_sub_type_7b_1;U 45
+germ_sub_type_7b_2;Submarine
+
+germ_sub_type_21_shop;U 2540
+germ_sub_type_21_0;"<color=#81c3fc>Blohm & Voss, Bau-Nr. 2540</color>
+<color=#fffa62>Unterseeboot Typ XXI</color>
+U 2540"
+germ_sub_type_21_1;U 2540
+germ_sub_type_21_2;Submarine
+
 //GERMANY BLUEWATER FLEET - VEHICLE/FAMILY START: RANK 5
 germ_battleship_westfalen_shop;S.M.S. Westfalen
 germ_battleship_westfalen_0;"<color=#81c3fc>Aktien-Gesellschaft ""Weser"" Bau-Nr. 163 <color=@commonTextColor>/</color> Kaiserliche Werft
@@ -8404,6 +8510,13 @@ S.M.S. großer Kreuzer Derfflinger
 <color=#adadad>(1916)</color>"
 germ_battlecruiser_derfflinger_1;S.M.S. Derfflinger
 germ_battlecruiser_derfflinger_2;Large Cruiser
+
+germ_sub_type_9c_40_shop;U 167
+germ_sub_type_9c_40_0;"<color=#81c3fc>Deutsche Schiff- und Maschinenbau Werk ""Seebeck"", Bau-Nr. 706</color>
+<color=#fffa62>Unterseeboot Typ IX C/40</color>
+U 167"
+germ_sub_type_9c_40_1;U 167
+germ_sub_type_9c_40_2;Submarine
 
 //GERMANY BLUEWATER FLEET - VEHICLE/FAMILY START: RANK 6
 germ_battleship_bayern_shop;S.M.S. Bayern
@@ -9053,6 +9166,13 @@ su_22m3_0;"<color=#5cae63>izd. S-52M3</color>
 su_22m3_1;▄ Su-22M3
 su_22m3_2;▄ Su-22
 
+su_22m4_iriaf_shop;☫ Sukhu-22M4
+su_22m4_iriaf_0;"<color=#81c3fc>Komsomol'sk'ij-na-Amurye av'iatsionnyj zavot im. Yu. A. Gagarina <color=@commonTextColor>/</color>
+Sharkat Khodamāt Havāyī Pārs</color>
+☫ Sukhu-22M4"
+su_22m4_iriaf_1;☫ Sukhu-22M
+su_22m4_iriaf_2;☫ Sukhu-22
+
 mig_25pd_shop;MiG-25PD
 mig_25pd_0;"<color=#81c3fc>Moskovskij mašinostroityel'nyj zavod «Zyenit»</color>
 <color=#5cae63>izd. 84D</color>
@@ -9102,6 +9222,13 @@ Samolyot MiG-29M
 mig_29m_9_15_1;MiG-29M
 mig_29m_9_15_2;MiG-29
 
+mig_29m2_egypt_shop;☥ Myg-29M2
+mig_29m2_egypt_0;"<color=#81c3fc>Moskovskoye aviaczionnoye proizvodstvyennoye ob""yedinyeniye im. P. V.
+Dyemyent'yeva</color>
+☥ Ṭā'ira Myg-29M2"
+mig_29m2_egypt_1;☥ Myg-29M
+mig_29m2_egypt_2;☥ Myg-29
+
 su_27_shop;Su-27
 su_27_0;"<color=#81c3fc>Kompaniâ «Sukhoj»</color>
 <color=#5cae63>izd. T-10S</color>
@@ -9130,6 +9257,13 @@ Samolyot Su-30SM2
 <color=#adadad>(2025)</color>"
 su_30sm2_1;Su-30SM2
 su_30sm2_2;Su-30
+
+su_35s_shop;Su-35S
+su_35s_0;"<color=#81c3fc>Komsomol'sk'ij-na-Amurye av'iatsionnyj zavot im. Yu. A. Gagarina</color>
+<color=#5cae63>izd. T-10BM</color>
+Samolyot Su-35S"
+su_35s_1;Su-35S
+su_35s_2;Su-35
 
 su_30mk2v_venezuela_shop;▄ Su-30MK2
 su_30mk2v_venezuela_0;"<color=#81c3fc>Kompaniâ «Sukhoj»</color>
@@ -9346,6 +9480,19 @@ ussr_su_76d_0;"<color=#7ce68f>GAZ-74</color>
 SU-76D"
 ussr_su_76d_1;SU-76D
 ussr_su_76d_2;SPG
+
+ussr_aero_nkl_26_shop;NKL-26
+ussr_aero_nkl_26_0;"<color=#81c3fc>Zavot № 41</color>
+Aerosani NKL-26 obr. 1941 g."
+ussr_aero_nkl_26_1;NKL-26
+ussr_aero_nkl_26_2;Aerosled
+
+ussr_aero_nkl_26_42_shop;NKL-26 (1942) (M-8)
+ussr_aero_nkl_26_42_0;"<color=#81c3fc>Zavot № 41</color>
+Aerosani NKL-26 obr. 1942 g.
+<color=#adadad>(82-mm ryeakt'ivnykh snaryadof M-8)</color>"
+ussr_aero_nkl_26_42_1;NKL-26
+ussr_aero_nkl_26_42_2;Aerosled
 
 //USSR GROUND VEHICLES - VEHICLE/FAMILY START: RANK 2
 ussr_t_34_1941_l_11_shop;T-34 (Dec 1940)
@@ -10226,6 +10373,13 @@ T-80BVM obr. 2017 g."
 ussr_t_80bvm_1;T-80BVM
 ussr_t_80bvm_2;MBT
 
+ussr_t_80bv_rm_shop;Ob. 219M
+ussr_t_80bv_rm_0;"<color=#81c3fc>Gor'K'irofsk'ij zavot <color=@commonTextColor>/</color> Zavot Sp'etsmash</color>
+<color=#ff8c80>Opytno-konstruktorskaya rabota ""Motobol""</color>
+Ob""yekt 219M"
+ussr_t_80bv_rm_1;Ob. 219M
+ussr_t_80bv_rm_2;MBT
+
 ussr_9p157_shop;9P157-2
 ussr_9p157_0;"<color=#5cae63>Ob""yekt 699 sb.2</color>
 BM 9P157-2 ""Khrizantema-S"""
@@ -10445,6 +10599,13 @@ ussr_pr_1204_late_0;"<color=#fffa62>Artillyerijskiye Katyer Proyekt 1204 Shmel'<
 AK-508"
 ussr_pr_1204_late_1;AK-508
 ussr_pr_1204_late_2;Gunboat
+
+ussr_tk_1003_shop;TK-1003
+ussr_tk_1003_0;"<color=#81c3fc>Fr. Lürssen Werft</color>
+<color=#fffa62>Torp'ednyj kat'er t'ip S 14</color>
+TK-1003"
+ussr_tk_1003_1;TK-1003
+ussr_tk_1003_2;Torpedo Boat
 
 //USSR COASTAL FLEET - VEHICLE/FAMILY START: RANK 3
 ussr_pr_183_egypt_bm_21_shop;TK-20 (A-215)
@@ -12025,6 +12186,13 @@ mig-21_bison_0;"<color=#81c3fc>Hindustān Ēyronōṭiks Limiṭeḍ</color>
 mig-21_bison_1;☸ Mig-21 Bāisan
 mig-21_bison_2;☸ Mig-21
 
+mig_29k_india_shop;☸ Mig-29Kē
+mig_29k_india_0;"<color=#81c3fc>Moskovskoye aviaczionnoye proizvodstvyennoye ob""yedinyeniye im. P. V.
+Dyemyent'yeva</color>
+☸ Mig-29Kē"
+mig_29k_india_1;☸ Mig-29Kē
+mig_29k_india_2;☸ Mig-29
+
 //UK AIRCRAFT - VEHICLE/FAMILY START: RANK 9
 ef_2000_fgr4_shop;▄ Typhoon F.G.R. Mk. 4 (Centurion)
 ef_2000_fgr4_0;"<color=#81c3fc>Eurofighter Jagdflugzeug EF2000 Typhoon (Tranche 3)</color>
@@ -12039,6 +12207,14 @@ ef_2000_typhoon_aesa_0;"<color=#81c3fc>Eurofighter Jagdflugzeug EF2000 Typhoon (
 <color=@currencyGoldColor>ZK355</color>"
 ef_2000_typhoon_aesa_1;▄ Typhoon F.G.R. Mk. 4
 ef_2000_typhoon_aesa_2;▄ Typhoon
+
+f_35a_raaf_shop;▄ F-35A-3F
+f_35a_raaf_0;"<color=#81c3fc>Air Force Plant 4</color>
+<color=#ff8c80>Joint Strike Fighter</color>
+▄ F-35A-3F Lightning II
+<color=#adadad>(Lot 10) (TR-2)</color>"
+f_35a_raaf_1;▄ F-35A
+f_35a_raaf_2;▄ F-35
 
 //UK HELICOPTERS - VEHICLE/FAMILY START: RANK 5
 scout_ah_mk1_shop;Scout A.H. Mk. 1
@@ -13847,6 +14023,14 @@ HMS Prince of Wales (53)
 uk_battleship_prince_of_wales_1;HMS Prince of Wales
 uk_battleship_prince_of_wales_2;Battleship
 
+uk_battleship_king_georg_v_shop;HMS King George V (41)
+uk_battleship_king_georg_v_0;"<color=#81c3fc>Vickers-Armstrongs <color=@commonTextColor>/</color> Gladstone Dock</color>
+<color=#fffa62>King George V-class</color>
+HMS King George V (41)
+<color=#adadad>(1944)</color>"
+uk_battleship_king_georg_v_1;HMS King George V
+uk_battleship_king_georg_v_2;Battleship
+
 uk_battleship_duke_of_york_shop;HMS Duke of York (17)
 uk_battleship_duke_of_york_0;"<color=#81c3fc>John Brown & Co. <color=@commonTextColor>/</color> Rosyth Dockyard</color>
 <color=#fffa62>King George V-class</color>
@@ -14890,14 +15074,14 @@ f_16aj_1;▅ F-16AJ
 f_16aj_2;▅ F-16
 
 f_2a_shop;F-2A (C10)
-f_2a_0;"<color=#81c3fc>General Dynamics Corporation F-16 Agile Falcon <color=@commonTextColor>/</color> Mitsubishi Jū Kōgyō</color>
+f_2a_0;"<color=#81c3fc>Mitsubishi Jū Kōgyō Nagoya Kōkūki Seisakusho, Komaki Minami Kōjō</color>
 F-2A
 <color=#adadad>(C10 Rotto)</color>"
 f_2a_1;F-2A
 f_2a_2;F-2
 
 f_2a_adtw_shop;XF-2A (Hi Kai Ji Dan)
-f_2a_adtw_0;"<color=#81c3fc>General Dynamics Corporation F-16 Agile Falcon <color=@commonTextColor>/</color> Mitsubishi Jū Kōgyō</color>
+f_2a_adtw_0;"<color=#81c3fc>Mitsubishi Jū Kōgyō Nagoya Kōkūki Seisakusho, Komaki Minami Kōjō</color>
 XF-2A
 <color=@currencyGoldColor>Hikō Kaihatsu Jikken Dan</color>"
 f_2a_adtw_1;XF-2A
@@ -14926,6 +15110,22 @@ fa_18d_late_malaysia_0;"<color=#81c3fc>McDonnell Douglas Corporation Model 267</
 ☉ F/A-18D Hornet"
 fa_18d_late_malaysia_1;☉ F/A-18D
 fa_18d_late_malaysia_2;☉ F/A-18
+
+f_16bm_indonesia_shop;◥ F-16BM-20-CF
+f_16bm_indonesia_0;"<color=#81c3fc>Lockheed Martin Corporation <color=@commonTextColor>/</color> Dirgantara Indonesia</color>
+<color=#ff8c80>Peace Bima-Sena <color=@commonTextColor>|</color> Falcon STAR</color>
+◥ F-16BM-20-CF Fighting Falcon"
+f_16bm_indonesia_1;◥ F-16BM
+f_16bm_indonesia_2;◥ F-16
+
+//JAPAN AIRCRAFT - VEHICLE/FAMILY START: RANK 9
+f_35a_japan_shop;▅ F-35A-3F
+f_35a_japan_0;"<color=#81c3fc>Mitsubishi Jū Kōgyō Nagoya Kōkūki Seisakusho, Komaki Minami Kōjō</color>
+<color=#ff8c80>Joint Strike Fighter</color>
+▅ F-35A-3F
+<color=#adadad>(Lot 12) (TR-2)</color>"
+f_35a_japan_1;▅ F-35A
+f_35a_japan_2;▅ F-35
 
 su_30mkm_shop;☉ Su-30MKM
 su_30mkm_0;"<color=#81c3fc>Kompaniâ «Sukhoj»</color>
@@ -15484,6 +15684,12 @@ jp_icv_ifv_prototype_0;"<color=#81c3fc>Mitsubishi Jū Kōgyō</color>
 24 Shiki Sōwa Sōkō Sentō Sha"
 jp_icv_ifv_prototype_1;24WAFV
 jp_icv_ifv_prototype_2;WIFV
+
+jp_mmpm_shop;MPM-MR
+jp_mmpm_0;"<color=#81c3fc>Toyota Ji Dōsha Kabushikigaisha BXD 10 <color=@commonTextColor>/</color> Kawasaki Jū Kōgyō</color>
+Chūkyori Tamokuteki Yūdōdan"
+jp_mmpm_1;MPM-MR
+jp_mmpm_2;ATMC
 
 jp_type_10_prototype_shop;Shin TK 3 Gō (transport)
 jp_type_10_prototype_0;"<color=#81c3fc>Gijutsu Kenkyū Honbu <color=@commonTextColor>+</color> Mitsubishi Jū Kōgyō</color>
@@ -16150,6 +16356,14 @@ jp_cruiser_agano_2;Light Cruiser
 jp_cruiser_agano_EC_0;Nitō Junyōkan | Agano Gata Junyōkan (C-41-II) | Agano (1943)
 jp_cruiser_agano_EC_1;Agano
 jp_cruiser_agano_EC_2;Light Cruiser
+
+jp_destroyer_akizuki1959_shop;Akizuki (DD-161)
+jp_destroyer_akizuki1959_0;"<color=#81c3fc>Mitsubishi Jū Kōgyō Nagasaki Zōsenjo</color>
+<color=#5cae63>F-105</color>
+<color=#81c3fc>Kō Gata Goeikan <color=@commonTextColor>|</color> Akizuki Gata Goeikan</color>
+Akizuki (DD-161)"
+jp_destroyer_akizuki1959_1;Akizuki
+jp_destroyer_akizuki1959_2;Destroyer
 
 jp_cruiser_oyodo_shop;Ōyodo
 jp_cruiser_oyodo_0;"<color=#81c3fc>Kure Kaigun Kōshō <color=@commonTextColor>/</color> Dai 101 Kaigun Shisetsubu</color>
@@ -16922,6 +17136,18 @@ su_30mkk_0;"<color=#81c3fc>Komsomol'sk'ij-na-Amurye av'iatsionnyj zavot imyeni Y
 su_30mkk_1;␗ Sū 30MKK
 su_30mkk_2;␗ Sū 30
 
+j_15_shop;J15
+j_15_0;"<color=#81c3fc>Shěnyáng Fēijī Gōngyè (Jítuán)</color>
+J15 Xíng Fēijī ""Fēi Shā"""
+j_15_1;J15
+j_15_2;J15
+
+j_15t_shop;J15T
+j_15t_0;"<color=#81c3fc>Shěnyáng Fēijī Gōngyè (Jítuán)</color>
+J15T Xíng Fēijī ""Fēi Shā"""
+j_15t_1;J15T
+j_15t_2;J15
+
 //CHINA AIRCRAFT - VEHICLE/FAMILY START: RANK 9
 j_16_shop;J16
 j_16_0;"<color=#81c3fc>Shěnyáng Fēijī Gōngyè (Jítuán)</color>
@@ -16929,11 +17155,11 @@ J16 Xíng Fēijī ""Qián Lóng"""
 j_16_1;J16
 j_16_2;J16
 
-j_15t_shop;J15T
-j_15t_0;"<color=#81c3fc>Shěnyáng Fēijī Gōngyè (Jítuán)</color>
-J15T Xíng Fēijī ""Fēi Shā"""
-j_15t_1;J15T
-j_15t_2;J15
+j_35_shop;J35
+j_35_0;"<color=#81c3fc>Shěnyáng Fēijī Gōngyè (Jítuán)</color>
+J35 Xíng Fēijī ""Lán Shā"""
+j_35_1;J35
+j_35_2;J35
 
 //CHINA HELICOPTERS - VEHICLE/FAMILY START: RANK 5
 z_11wa_shop;Z11WA
@@ -17645,6 +17871,12 @@ ZLT2011 Shì Lún Shì Zhuāngjia Tújí Chē"
 cn_ztl_11_1;ZLT11
 cn_ztl_11_2;Light Tank
 
+cn_vn_20_shop;VN20
+cn_vn_20_0;"<color=#81c3fc>Zhōngguó Bīngqì Gōngyè Jítuán Youxiàn Gōngsī</color>
+VN20 Zhòngxíng Bùbīng Zhànchē"
+cn_vn_20_1;VN20
+cn_vn_20_2;IFV
+
 cn_qn506_shop;QN506
 cn_qn506_0;"<color=#81c3fc>Wuhàn Gāo Dé Hóngwài</color>
 QN506 Duō Wuqì Zhàn Dou Chēliàng"
@@ -18164,6 +18396,14 @@ ef_2000a_aesa_0;"<color=#81c3fc>Eurofighter Jagdflugzeug EF2000 Typhoon (Tranche
 <color=#ff546e>(ECRS Mk2)</color>"
 ef_2000a_aesa_1;⛨ F-2000A
 ef_2000a_aesa_2;⛨ F-2000
+
+f_35a_italy_shop;⛨ F-35A-3F
+f_35a_italy_0;"<color=#81c3fc>Cameri Final Assembly and Check Out</color>
+<color=#ff8c80>Joint Strike Fighter</color>
+⛨ Velivolo F-35A-3F Lightning II
+<color=#adadad>(Lot 15) (TR-2)</color>"
+f_35a_italy_1;⛨ F-35A
+f_35a_italy_2;⛨ F-35
 
 //ITALY HELICOPTERS - VEHICLE/FAMILY START: RANK 5
 ab_205a_1_shop;UH-205A
@@ -18853,6 +19093,13 @@ Carro armato C1 Ariete
 <color=@currencyGoldColor>20° Corso ""Certezza""</color>"
 it_c1_ariete_certezza_1;C1 Ariete (WAR)
 it_c1_ariete_certezza_2;MBT
+
+it_c1_ariete_hitfact_mk2_shop;C1 Ariete (HITFACT MkII)
+it_c1_ariete_hitfact_mk2_0;"<color=#81c3fc>Consorzio Iveco - Oto Melara</color>
+Carro armato C1 Ariete
+<color=#adadad>(HITFACT MkII)</color>"
+it_c1_ariete_hitfact_mk2_1;C1 Ariete (HITFACT MkII)
+it_c1_ariete_hitfact_mk2_2;MBT
 
 it_ariete_amv_pt1_shop;C1 Ariete (AMV PT 1)
 it_ariete_amv_pt1_0;"<color=#81c3fc>Consorzio Iveco - Oto Melara</color>
@@ -19569,6 +19816,11 @@ p-40f-5_france_ep_0;"☨ P-40F-5-CU
 p-40f-5_france_ep_1;☨ P-40F
 p-40f-5_france_ep_2;☨ P-40
 
+r_38_belgium_shop;R.38
+r_38_belgium_0;<color=#81c3fc>Constructions Aéronautiques G. Renard Avion R.38</color>
+r_38_belgium_1;R.38
+r_38_belgium_2;R.38
+
 //FRANCE AIRCRAFT - VEHICLE/FAMILY START: RANK 3
 vb_10_02_shop;VB 10-02
 vb_10_02_0;"<color=#81c3fc>Arsenal de l'Aéronautique</color>
@@ -19838,6 +20090,13 @@ Mirage 2000 C S4"
 mirage_2000c_s4_1;Mirage 2000 C
 mirage_2000c_s4_2;Mirage 2000
 
+mirage_2000_9ead_uae_shop;Mirage 2000-9 EAD
+mirage_2000_9ead_uae_0;"<color=#81c3fc>Dassault Aviation</color>
+<color=#ff8c80>Badr 21</color>
+Mirage 2000-9 EAD"
+mirage_2000_9ead_uae_1;Mirage 2000-9
+mirage_2000_9ead_uae_2;Mirage 2000
+
 mirage_4000_shop;Mirage 4000 (1986)
 mirage_4000_0;"<color=#81c3fc>Avions Marcel Dassault-Breguet Aviation</color>
 Mirage 4000
@@ -19896,6 +20155,14 @@ Rafale M
 <color=#adadad>(F3R)</color>"
 rafale_m_f3r_1;Rafale M
 rafale_m_f3r_2;Rafale
+
+f_35a_netherlands_shop;◘ F-35A-3F
+f_35a_netherlands_0;"<color=#81c3fc>Cameri Final Assembly and Check Out</color>
+<color=#ff8c80>Joint Strike Fighter</color>
+◘ F-35A-3F Lightning II
+<color=#adadad>(Lot 14) (TR-2)</color>"
+f_35a_netherlands_1;◘ F-35A
+f_35a_netherlands_2;◘ F-35
 
 //FRANCE HELICOPTERS - VEHICLE/FAMILY START: RANK 5
 h_34_france_shop;☨ H-34A
@@ -20518,6 +20785,12 @@ fr_vbci2_mct30_0;"<color=#81c3fc>KNDS France Véhicule blindé de combat d'infan
 fr_vbci2_mct30_1;VBCI MK2
 fr_vbci2_mct30_2;IFV
 
+fr_vbci_philoctetes_shop;VBCI MK2 (RCT40)
+fr_vbci_philoctetes_0;"<color=#81c3fc>KNDS France Véhicule blindé de combat d'infanterie MK2/color>
+<color=#adadad>(Remote-Controlled Turret RCT40)</color>"
+fr_vbci_philoctetes_1;VBCI MK2
+fr_vbci_philoctetes_2;IFV
+
 fr_leopard_1a5be_shop;▄ Leopard 1 A5 BE
 fr_leopard_1a5be_0;"<color=#81c3fc>Krauss-Maffei Wegmann</color>
 ▄ Leopard 1 A5 BE-tank"
@@ -20905,6 +21178,14 @@ Kléber (D 603)
 <color=#adadad>(1951)</color>"
 fr_destroyer_desaix_class_kleber_1;Kléber
 fr_destroyer_desaix_class_kleber_2;Destroyer
+
+fr_destroyer_jurien_de_la_graviere_class_duchaffault_shop;Duchaffault (T 14)
+fr_destroyer_jurien_de_la_graviere_class_duchaffault_0;"<color=#81c3fc>Odero-Terni-Orlando Cantiere di Livorno</color>
+<color=#fffa62>Contre-torpilleur de la classe Jurien de la Gravière</color>
+<color=#919191>L 6</color>
+Duchaffault (T 14)"
+fr_destroyer_jurien_de_la_graviere_class_duchaffault_1;Duchaffault
+fr_destroyer_jurien_de_la_graviere_class_duchaffault_2;Destroyer
 
 fr_destroyer_marceau_class_marceau_shop;Marceau (D 601)
 fr_destroyer_marceau_class_marceau_0;"Marceau (D 601)
@@ -21592,6 +21873,15 @@ HN ""Hornet""
 fa_18c_mlu_2_finland_1;HN
 fa_18c_mlu_2_finland_2;HN
 
+//SWEDEN AIRCRAFT - VEHICLE/FAMILY START: RANK 9
+f_35a_finland_shop;JF (Block 3F)
+f_35a_finland_0;"<color=#81c3fc>Air Force Plant 4</color>
+<color=#ff8c80>Joint Strike Fighter</color>
+JF Lightning II
+<color=#adadad>(Lot 17) (Block 3F) (TR-3)</color>"
+f_35a_finland_1;JF
+f_35a_finland_2;JF
+
 //SWEDEN HELICOPTERS - VEHICLE/FAMILY START: RANK 5
 hkp3c_shop;hkp 3C
 hkp3c_0;"<color=#81c3fc>Agusta 204B</color>
@@ -21727,6 +22017,12 @@ sw_pv_m39_0;"<color=#81c3fc>Landsverk Lynx</color>
 pansarbil m/39"
 sw_pv_m39_1;pbil m/39
 sw_pv_m39_2;Armored Car
+
+sw_aero_mr_vp_shop;MR-VP
+sw_aero_mr_vp_0;"<color=#81c3fc>Zavot № 41</color>
+Moottorireki, venäläinen, panssaroitu"
+sw_aero_mr_vp_1;MR-VP
+sw_aero_mr_vp_2;Motorized Sled
 
 //SWEDEN GROUND VEHICLES - VEHICLE/FAMILY START: RANK 2
 sw_strv_m41_s1_shop;strv m/41 S I
@@ -22651,6 +22947,14 @@ mirage_2000_5eg_mk2_greece_1;◐ M2000-5 EGM
 mirage_2000_5eg_mk2_greece_2;◐ M2000
 
 //ISRAEL AIRCRAFT - VEHICLE/FAMILY START: RANK 9
+f_35i_adir_shop; F-35I
+f_35i_adir_0;"<color=#81c3fc>Air Force Plant 4</color>
+<color=#ff8c80>Joint Strike Fighter</color>
+ F-35I Adir
+<color=#adadad>(Lot 9) (TR-2)</color>"
+f_35i_adir_1; F-35I
+f_35i_adir_2; F-35
+
 rafale_eg_greece_shop;◐ Rafale EG
 rafale_eg_greece_0;"<color=#81c3fc>Dassault Aviation</color>
 ◐ Machitikó Rafale EG"

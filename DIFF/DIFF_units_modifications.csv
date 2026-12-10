@@ -1,6 +1,25 @@
 <ID|readonly|noverify>;<English>
+modification/ch_gb6a/desc;Allows the installation of GB6A cluster missile.
+modification/ch_gb6a;GB6A
+modification/rcs_change;%s to RCS
 sensors/su_spo-150-35;L-150-35
+sensors/su_n_035e_ols_35;N035E
 sensors/su_mig_29_m_2_mlws;SOAR
+sensors/fr_thales_rdy_2;RDY-2
+sensors/fr_thales_rbe2;RBE2 AESA
+sensors/fr_spectra_rwr;SPECTRA DAR
+sensors/fr_spectra_lws;SPECTRA DAL
+sensors/fr_spectra_mlws;SPECTRA DDM-NG
+sensors/fr_thomson-csf_rdi;RDI
+sensors/uk_ferranti_blue_vixen;Blue Vixen
+sensors/uk_marconi_s_400;S-400
+sensors/uk_marconi_type_226;Type 226
+sensors/il_el_m_2001b;EL/M-2001B
+sensors/il_el_m_2032;EL/M-2032
+sensors/il_el_m_2052;EL/M-2052
+sensors/uk_esd_ra_20_s_search;RA-20 S
+sensors/de_polux_track;Pollux
+sensors/de_trs_3000_search;TRS 3030 Triton
 engine_model/10zf_22wt;10ZF 22WT
 engine_model/meteor_mk_1;Meteor 1
 engine_model/meteor_mk_3;Meteor 3
@@ -8,6 +27,7 @@ engine_model/meteor_mk_4;Meteor 4
 engine_model/meteor_mk_4a;Meteor 4A
 engine_model/meteor_mk_4b;Meteor 4B
 engine_model/meteor_mk_5;Meteor V
+engine_model/merlin-2;Merlin-II
 engine_model/spa_18_vt;18 VT
 transmission_model/type_41;Type H41
 transmission_model/type_z_51r;Type Z.51R
@@ -21,8 +41,14 @@ modification/ir_qadr;Qadr
 modification/ir_qadr/desc;Allows the installation of Qadr guided bombs.
 modification/ir_bina;Bina
 modification/ir_bina/desc;Allows the installation of Bina guided missiles.
+modification/ir_fadak_1;Fadak-1
+modification/ir_fadak_1/desc;Allows the installation of unguided Fadak-1 rockets.
+modification/ir_shafagh;Shafagh
+modification/ir_shafagh/desc;Allows the installation of unguided Shafagh rockets.
+modification/oghab_11;Oghab-11
+modification/oghab_11/desc;Allows the installation of the Oghab-11 targeting pod.
 modification/us_aim_9x_block_2/desc;Allows the installation of AIM-9X Block II air-to-air missiles.
-modification/us_aim_9x_block_2;AIM-9X
+modification/us_aim_9x_block_2;AIM-9X-2
 modification/us_aim_9p5/desc;Allows the installation of AIM-9P-5 air-to-air missiles.
 modification/us_aim_9p5;AIM-9P-5
 modification/fr_mica_ir/desc;Allows the installation of MICA-IR air-to-air missiles.
@@ -43,5 +69,8 @@ modification/il_python_5/desc;Allows the installation of Python 5 air-to-air mis
 modification/il_python_5;Python 5
 modification/cn_pl10/desc;Allows the installation of PL-10 air-to-air missiles.
 modification/cn_pl10;PL-10
+modification/us_mine_mk10_mod3/desc;Allows the installation of mines.
+modification/us_mine_mk10_mod3;Mk 10 Mod 3
+aps/arena;Arena
 engine_model/f135_pw_100;F135-PW-100
 engine_model/ws_21;WS-21

@@ -804,6 +804,10 @@ weapons/su_rds4_5kt_nt;"☢ izd. 244N | Takt'ich'eskaya atomnaya bomba 8U69 ""Ta
 weapons/su_rds4_5kt_nt/short;☢ 8U69 (RDS-4T) (5 kt)
 weapons/su_rds4_30kt_nt;"☢ izd. 244N | Takt'ich'eskaya atomnaya bomba 8U69 ""Tat'ana"" (Zaryat RDS-4T)"
 weapons/su_rds4_30kt_nt/short;☢ 8U69 (RDS-4T) (30 kt)
+weapons/ir_yasin;Yāsīn
+weapons/ir_yasin/short;Yāsīn
+weapons/ir_qadr;GBU-67/9A Qadr
+weapons/ir_qadr/short;GBU-67/9A
 
 //UK BOMBS
 weapons/uk_230lbs;Bomb, H.E., R.F.C., 230-lb, Mk. III
@@ -964,6 +968,12 @@ weapons/57mm_ub_16_user_cannon/short;UB-16-57UMP
 weapons/rs_br_vz_128_m15_rocket_heat;Balistički raketa vazduh-zemlja 128 mm M80 Munja
 weapons/rs_br_vz_128_m15_rocket_heat/short;BR-VZ-128 M80
 650mm_9m79;9M79
+weapons/ir_kosar;Kowsar
+weapons/ir_kosar/short;Kowsar
+weapons/ir_fadak_1;Fadak-1
+weapons/ir_fadak_1/short;Fadak-1
+weapons/ir_shafagh;Shafagh
+weapons/ir_shafagh/short;Shafagh
 
 //UK ROCKETS
 weapons/in_nasser_240;Naṣr 240
@@ -1303,6 +1313,10 @@ weapons/us_aim_120c_5_switzerland;Flugzeug Lenkwaffe Luft-Luft AMRAAM 120C-5
 weapons/us_aim_120c_5_switzerland/short;Flz.Lwf. LL AMRAAM 120C-5
 weapons/us_aim_120c_5_default_switzerland;Flugzeug Lenkwaffe Luft-Luft AMRAAM 120C-5
 weapons/us_aim_120c_5_default_switzerland/short;Flz.Lwf. LL AMRAAM 120C-5
+weapons/de_aim2000_iris_t;IRIS-T
+weapons/de_aim2000_iris_t/short;IRIS-T
+weapons/de_aim2000_iris_t_default;IRIS-T
+weapons/de_aim2000_iris_t_default/short;IRIS-T
 weapons/fr_as30_switzerland;"Flugzeug Lenkwaffe Luft-Boden 66 ""NORAS"""
 weapons/fr_as30_switzerland/short;Flz.Lwf. LB 66
 weapons/sws_flz_lwf_lb_82;"Flugzeug Lenkwaffe Luft-Boden 82 ""MAVERICK"""
@@ -1443,6 +1457,10 @@ weapons/300mm_9k58_rocket_launcher/short;9P614
 300mm_9m55f;9M55F
 920mm_9m723;9M723
 500mm_9m729;9M729
+weapons/ir_fatter;Fāṭer
+weapons/ir_fatter/short;Fāṭer
+weapons/ir_bina;Bīnā
+weapons/ir_bina/short;Bīnā
 
 //UK MISSILES
 weapons/uk_brimstone_dm;Brimstone
@@ -5559,8 +5577,8 @@ weapons/us_aim9l_i_1_sidewinder_default;AIM-9L/I-1 Sidewinder
 weapons/us_aim9l_i_1_sidewinder_default/short;AIM-9L/I-1
 weapons/it_aspide_1a;Aspide-1A
 weapons/it_aspide_1a/short;Aspide-1A
-weapons/ir_yasser;Yāsir
-weapons/ir_yasser/short;Yāsir
+weapons/ir_yasser;Yāser
+weapons/ir_yasser/short;Yāser
 weapons/ir_sedjil;AIM-23C Sajīl
 weapons/ir_sedjil/short;AIM-23C
 weapons/ir_fakour_90;AIM-F90 Fakūr-90

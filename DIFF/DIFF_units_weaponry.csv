@@ -1,16 +1,25 @@
 <ID|readonly|noverify>;<English>
 weapons/420mm_3m24;3M24 anti-ship missile
 weapons/420mm_3m24/short;3M24
+weapons/cn_ld10_ejection;LD-10 anti-radiation missiles
+weapons/cn_ld10_ejection/short;LD-10
 weapons/gunFNBrowning13_2;13.2 mm Browning machine gun
 weapons/gunFNBrowning13_2/short;13.2 Browning
 weapons/de_aim2000_iris_t;AIM-2000 IRIS-T air-to-air missiles
 weapons/de_aim2000_iris_t/short;AIM-2000
+weapons/de_aim2000_iris_t_default;AIM-2000 IRIS-T air-to-air missiles
+weapons/de_aim2000_iris_t_default/short;AIM-2000
 weapons/uk_aim132_asraam;AIM-132 ASRAAM air-to-air missiles
 weapons/uk_aim132_asraam/short;AIM-132
+weapons/uk_aim132_asraam_default;AIM-132 ASRAAM air-to-air missiles
+weapons/uk_aim132_asraam_default/short;AIM-132
+weapons/us_mk20_rockeye;Mk 20 Rockeye cluster bomb
+weapons/us_mk20_rockeye/short;Mk 20 Rockeye
 weapons/su_kab_500l_k;500 kg KAB-500L-K guided cluster bomb
 weapons/su_kab_500l_k/short;KAB-500L-K
 weapons/su_umpk_rbk_500_shoab;500 kg RBK-500 UMPK guided cluster bomb
 weapons/su_umpk_rbk_500_shoab/short;RBK-500 UMPK
+weapons/bru_61_bomb_pylon_gbu_39_x4/short;GBU-39 (internal)
 weapons/us_agm_154a_jsow;AGM-154A JSOW guided cluster bomb
 weapons/us_agm_154a_jsow/short;AGM-154A
 weapons/rs_asvl_500_datalink_pod;ASVL-500 Data Link pod
@@ -19,48 +28,100 @@ weapons/7_62mm_dt_aero_user_machinegun;7.62 mm DT machine gun
 7_62mm_DT_aero/name;Universal
 weapons/82mm_m8_launcher_nkl_26_user_cannon;82 mm M-8 rocket
 explosiveType/octogel;Oktogel
+explosiveType/pbxp_31;PBXP-31
 weapons/140mm_red_arrow_12_rocket_launchr_user_cannon;Red Arrow 12 anti-tank guided missile
 weapons/140mm_red_arrow_12_rocket_launchr_user_cannon/short;Red Arrow 12
 weapons/140mm_hj_12/short;HJ-12
 140mm_hj_12;HJ-12
+140mm_mpm_mr;MPM-MR
+weapons/140mm_mpm_mr_rocket_launchr_user_cannon;MPM-MR anti-tank guided missile
 weapons/cannonGAU_22A;25 mm GAU-22/A cannon
 weapons/cannonGAU_22A/short;GAU-22/A
 weapons/us_aim9p5_sidewinder;AIM-9P-5 Sidewinder air-to-air missiles
 weapons/us_aim9p5_sidewinder/short;AIM-9P-5
 weapons/us_aim9p5_sidewinder_default;AIM-9P-5 Sidewinder air-to-air missiles
 weapons/us_aim9p5_sidewinder_default/short;AIM-9P-5
+weapons/us_aim_120a_ejection;AIM-120A AMRAAM air-to-air missiles
+weapons/us_aim_120a_ejection/short;AIM-120A
+weapons/us_aim_120a_default_ejection;AIM-120A AMRAAM air-to-air missiles
+weapons/us_aim_120a_default_ejection/short;AIM-120A
+weapons/us_aim_120c_5_ejection;AIM-120C-5 AMRAAM air-to-air missiles
+weapons/us_aim_120c_5_ejection/short;AIM-120C-5
+weapons/us_aim_120d_ejection;AIM-120D AMRAAM air-to-air missiles
+weapons/us_aim_120d_ejection/short;AIM-120D
+weapons/us_aim_120d_default_ejection;AIM-120D AMRAAM air-to-air missiles
+weapons/us_aim_120d_default_ejection/short;AIM-120D
+weapons/il_python_3;Python 3 air-to-air missiles
+weapons/il_python_3/short;Python 3
+weapons/il_python_3_default;Python 3 air-to-air missiles
+weapons/il_python_3_default/short;Python 3
+weapons/il_python_4;Python 4 air-to-air missiles
+weapons/il_python_4/short;Python 4
 weapons/il_python_5;Python 5 air-to-air missiles
 weapons/il_python_5/short;Python 5
+weapons/il_python_5_default;Python 5 air-to-air missiles
+weapons/il_python_5_default/short;Python 5
 us_aim9x_sidewinder;AIM-9X
-us_aim9x_block_2_sidewinder;AIM-9X Block II
+us_aim9x_block_2_sidewinder;AIM-9X-2
 weapons/su_r_74m;R-74M air-to-air missiles
 weapons/su_r_74m/short;R-74M
 weapons/su_r_74m2;R-74M2 air-to-air missiles
 weapons/su_r_74m2/short;R-74M2
+weapons/su_r_74m2_default;R-74M2 air-to-air missiles
+weapons/su_r_74m2_default/short;R-74M2
 weapons/su_rvv_md;RVV-MD air-to-air missiles
 weapons/su_rvv_md/short;RVV-MD
 weapons/us_aim9x_sidewinder;AIM-9X Sidewinder air-to-air missiles
 weapons/us_aim9x_sidewinder/short;AIM-9X
 weapons/us_aim9x_block_2_sidewinder;AIM-9X Block II Sidewinder air-to-air missiles
-weapons/us_aim9x_block_2_sidewinder/short;AIM-9X Block II
+weapons/us_aim9x_block_2_sidewinder/short;AIM-9X-2
+weapons/us_aim9x_block_2_sidewinder_default;AIM-9X Block II Sidewinder air-to-air missiles
+weapons/us_aim9x_block_2_sidewinder_default/short;AIM-9X-2
 weapons/ir_yasin;Yasin guided bomb
 weapons/ir_yasin/short;Yasin
 weapons/ir_qadr;Qadr guided bomb
 weapons/ir_qadr/short;Qadr
 weapons/ir_bina;Bina guided missile
 weapons/ir_bina/short;Bina
+weapons/ir_fadak_1;Fadak-1 rockets
+weapons/ir_fadak_1/short;Fadak-1
+weapons/ir_kosar;Kosar rockets
+weapons/ir_kosar/short;Kosar
+weapons/ir_shafagh;Shafagh rockets
+weapons/ir_shafagh/short;Shafagh
+weapons/ir_oghab_11_targeting_pod;Oghab-11 targeting pod
+weapons/ir_oghab_11_targeting_pod/short;Oghab-11
 weapons/swd_rb98;RB 98 air-to-air missiles
 weapons/swd_rb98/short;RB 98
+weapons/swd_rb98_default;RB 98 air-to-air missiles
+weapons/swd_rb98_default/short;RB 98
 weapons/fr_mica_ir;MICA-IR air-to-air missiles
 weapons/fr_mica_ir/short;MICA-IR
+weapons/fr_mica_ir_default;MICA-IR air-to-air missiles
+weapons/fr_mica_ir_default/short;MICA-IR
 weapons/cn_pl10;PL-10 air-to-air missiles
 weapons/cn_pl10/short;PL-10
 weapons/cn_pl10_default;PL-10 air-to-air missiles
 weapons/cn_pl10_default/short;PL-10
+weapons/cn_pl12_ejection;PL-12 air-to-air missiles
+weapons/cn_pl12_ejection/short;PL-12
+weapons/cn_pl12a_ejection;PL-12A air-to-air missiles
+weapons/cn_pl12a_ejection/short;PL-12A
+weapons/cn_pl12a_default_ejection;PL-12A air-to-air missiles
+weapons/cn_pl12a_default_ejection/short;PL-12A
+weapons/ch_gb6a_cluster;GB6A cluster missile
+weapons/ch_gb6a_cluster/short;GB6A
+weapons/75mm_admag_user_cannon;75 mm ADMAG cannon
+weapons/us_533mm_21in_mark14_mod3_torpedo;533 mm Mk.14 mod.3 torpedo
+weapons/us_533mm_21in_mark14_mod3_torpedo/short;Mk.14 mod.3
 weapons/us_533mm_21in_mark16_mod1_torpedo;533 mm Mk.16 Mod.1 torpedo
 weapons/us_533mm_21in_mark16_mod1_torpedo/short;Mk.16 Mod.1
 weapons/us_483mm_19in_mk32_torpedo;483 mm Mk.32 torpedo
 weapons/us_483mm_19in_mk32_torpedo/short;Mk.32
+weapons/us_mine_mk10_mod3;Mark 10 magnetic mine
+weapons/us_mine_mk10_mod3/short;Mk 10 Mod 3
+weapons/30mm_77_type730_naval_user_cannon;30 mm H/PJ-12 (Type 730)
+weapons/30mm_77_type730_naval_user_cannon/short;30 mm Type 730
 420mm_3m24;3M24
 760mm_4k40;4K40
 880mm_8k14;8K14

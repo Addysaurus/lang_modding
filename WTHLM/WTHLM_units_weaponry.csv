@@ -1137,10 +1137,22 @@ weapons/us_aim9p4_sidewinder;Air-Launched, Intercept-Aerial, Guided Missile, AIM
 weapons/us_aim9p4_sidewinder/short;AIM-9P-4
 weapons/us_aim9p4_sidewinder_default;Air-Launched, Intercept-Aerial, Guided Missile, AIM-9P-4 Sidewinder
 weapons/us_aim9p4_sidewinder_default/short;AIM-9P-4
-weapons/us_aim_9x;Air-Launched, Intercept-Aerial, Guided Missile, AIM-9X-1 Sidewinder (Operational Flight Software 8.212)
-weapons/us_aim_9x/short;AIM-9X-1 (OFS 8.212)
-us_aim_9x;AIM-9X-1 (OFS 8.212)
+weapons/us_aim9p5_sidewinder;Air-Launched, Intercept-Aerial, Guided Missile, AIM-9P-5 Sidewinder
+weapons/us_aim9p5_sidewinder/short;AIM-9P-5
+weapons/us_aim9p5_sidewinder_default;Air-Launched, Intercept-Aerial, Guided Missile, AIM-9P-5 Sidewinder
+weapons/us_aim9p5_sidewinder_default/short;AIM-9P-5
+weapons/us_aim_9x;Air-Launched, Intercept-Aerial, Guided Missile, AIM-9X-1 Sidewinder
+weapons/us_aim_9x/short;AIM-9X-1
+weapons/us_aim9x_sidewinder;Air-Launched, Intercept-Aerial, Guided Missile, AIM-9X-1 Sidewinder
+weapons/us_aim9x_sidewinder/short;AIM-9X-1
+us_aim_9x;AIM-9X-1
+us_aim9x_sidewinder;AIM-9X-1
+weapons/us_aim9x_block_2_sidewinder;Air-Launched, Intercept-Aerial, Guided Missile, AIM-9X-2 Sidewinder
+weapons/us_aim9x_block_2_sidewinder/short;AIM-9X-2
+weapons/us_aim9x_block_2_sidewinder_default;Air-Launched, Intercept-Aerial, Guided Missile, AIM-9X-2 Sidewinder
+weapons/us_aim9x_block_2_sidewinder_default/short;AIM-9X-2
 us_aim_9x_block_2;AIM-9X-2
+us_aim9x_block_2_sidewinder;AIM-9X-2
 weapons/us_aim_9x_block_2;Air-Launched, Intercept-Aerial, Guided Missile, AIM-9X-2 Sidewinder
 weapons/us_aim_9x_block_2/short;AIM-9X-2
 weapons/us_aim_26b;Air-Launched, Intercept-Aerial, Guided Missile, AIM-26B Falcon
@@ -1161,6 +1173,10 @@ weapons/us_aim_120a;Air-Launched, Intercept-Aerial, Guided Missile, AIM-120A AMR
 weapons/us_aim_120a/short;AIM-120A
 weapons/us_aim_120a_default;Air-Launched, Intercept-Aerial, Guided Missile, AIM-120A AMRAAM
 weapons/us_aim_120a_default/short;AIM-120A
+weapons/us_aim_120a_ejection;Air-Launched, Intercept-Aerial, Guided Missile, AIM-120A AMRAAM
+weapons/us_aim_120a_ejection/short;AIM-120A
+weapons/us_aim_120a_default_ejection;Air-Launched, Intercept-Aerial, Guided Missile, AIM-120A AMRAAM
+weapons/us_aim_120a_default_ejection/short;AIM-120A
 weapons/us_aim_120b_default;Air-Launched, Intercept-Aerial, Guided Missile, AIM-120B AMRAAM
 weapons/us_aim_120b_default/short;AIM-120B
 weapons/us_aim_120b;Air-Launched, Intercept-Aerial, Guided Missile, AIM-120B AMRAAM
@@ -1171,17 +1187,23 @@ weapons/us_aim_120c_5;Air-Launched, Intercept-Aerial, Guided Missile, AIM-120C-5
 weapons/us_aim_120c_5/short;AIM-120C-5
 weapons/us_aim_120c_5_default;Air-Launched, Intercept-Aerial, Guided Missile, AIM-120C-5 AMRAAM
 weapons/us_aim_120c_5_default/short;AIM-120C-5
+weapons/us_aim_120c_5_ejection;Air-Launched, Intercept-Aerial, Guided Missile, AIM-120C-5 AMRAAM
+weapons/us_aim_120c_5_ejection/short;AIM-120C-5
 weapons/us_aim_120c_7;Air-Launched, Intercept-Aerial, Guided Missile, AIM-120C-7 AMRAAM
 weapons/us_aim_120c_7/short;AIM-120C-7
 weapons/us_aim_120c_7_default;Air-Launched, Intercept-Aerial, Guided Missile, AIM-120C-7 AMRAAM
 weapons/us_aim_120c_7_default/short;AIM-120C-7
 weapons/us_aim_120c_7_sam;Air-Launched, Intercept-Aerial, Guided Missile, AIM-120C-7 AMRAAM
 weapons/us_aim_120c_7_sam/short;AIM-120C-7
+us_aim_120c_7_sam;AIM-120C-7
 weapons/us_aim_120d;Air-Launched, Intercept-Aerial, Guided Missile, AIM-120D AMRAAM
 weapons/us_aim_120d/short;AIM-120D
 weapons/us_aim_120d_default;Air-Launched, Intercept-Aerial, Guided Missile, AIM-120D AMRAAM
 weapons/us_aim_120d_default/short;AIM-120D
-us_aim_120c_7_sam;AIM-120C-7
+weapons/us_aim_120d_ejection;Air-Launched, Intercept-Aerial, Guided Missile, AIM-120D AMRAAM
+weapons/us_aim_120d_ejection/short;AIM-120D
+weapons/us_aim_120d_default_ejection;Air-Launched, Intercept-Aerial, Guided Missile, AIM-120D AMRAAM
+weapons/us_aim_120d_default_ejection/short;AIM-120D
 weapons/178mm_sl_amraam_user_cannon;Surface-Launched Advanced Medium-Range Air-to-Air Missile (AIM-120C-7)
 weapons/127mm_aim_9x_user_cannon;Surface-Launched Advanced Medium-Range Air-to-Air Missile (AIM-9X-2)
 weapons/178mm_nasams_user_cannon;Norwegian Advanced Surface-to-Air Missile System 3
@@ -1463,6 +1485,10 @@ weapons/ir_bina;Bīnā
 weapons/ir_bina/short;Bīnā
 
 //UK MISSILES
+weapons/uk_aim132_asraam;Advanced Short Range Air-to-Air Missile Block 2
+weapons/uk_aim132_asraam/short;ASRAAM Block 2
+weapons/uk_aim132_asraam_default;Advanced Short Range Air-to-Air Missile Block 2
+weapons/uk_aim132_asraam_default/short;ASRAAM Block 2
 weapons/uk_brimstone_dm;Brimstone
 weapons/uk_brimstone_dm/short;Brimstone
 weapons/uk_alarm;Air Launched Anti-Radiation Missile
@@ -2243,7 +2269,7 @@ weapons/80mm_brenus_smoke_grenade_launcher/short;GALIX 13
 //UNCATEGORIZED SMOKE GRENADES
 
 //EXPLOSIVE TYPES
-explosiveType/octogel;HMX
+explosiveType/octogel;Oktogel
 explosiveType/oktogel;Oktogel
 explosiveType/tg_50;TG-50
 explosiveType/hbx_3;HBX-3
@@ -2253,6 +2279,7 @@ explosiveType/pbxn_9;PBXN-9
 explosiveType/pbxn_104;PBXN-104
 explosiveType/pbxn_107;PBXN-107
 explosiveType/pbxn_af_108;PBX(AF)-108
+explosiveType/pbxp_31;PBXP-31
 explosiveType/xp3264;XP3264
 explosiveType/jhl_3;JHL3
 explosiveType/pax_48;PAX-48

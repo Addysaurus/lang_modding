@@ -114,6 +114,7 @@ weapons/cannonXM301/short;XM301
 weapons/30mm_Bushmaster_2_Mk_44_efv_p1_user_cannon;30 mm Bushmaster 2 Mk.44 Mod.1 cannon
 weapons/30mm_xm_813_user_cannon;Cannon, 30mm, XM813
 weapons/75mm_40_m3_naval_user_cannon;Gun, 75mm, M3
+weapons/;75mm Advanced Design Mobility and Agility Gun System
 weapons/75mm_XM274_Ares_user_cannon;75mm Advanced Design Mobility and Agility Gun System
 weapons/76mm_3_50_mk22_naval_user_cannon;"Gun, 3""/50, Hand Rammed, Mk 22 Mod 0"
 weapons/105mm_m35_user_cannon;Gun, 105mm, M35
@@ -1594,10 +1595,20 @@ weapons/cn_pl12;SD10A Kōng Kōng Daodàn
 weapons/cn_pl12/short;SD10A
 weapons/cn_pl12_default;SD10A Kōng Kōng Daodàn
 weapons/cn_pl12_default/short;SD10A
+weapons/cn_pl12_ejection;SD10A Kōng Kōng Daodàn
+weapons/cn_pl12_ejection/short;SD10A
 weapons/cn_pl12a;PL12AE Kōng Kōng Daodàn
 weapons/cn_pl12a/short;PL12AE
 weapons/cn_pl12a_default;PL12AE Kōng Kōng Daodàn
 weapons/cn_pl12a_default/short;PL12AE
+weapons/cn_pl12a_ejection;PL12AE Kōng Kōng Daodàn
+weapons/cn_pl12a_ejection/short;PL12AE
+weapons/cn_pl12a_ejection_default;PL12AE Kōng Kōng Daodàn
+weapons/cn_pl12a_ejection_default/short;PL12AE
+weapons/cn_pl12a_foldable_ejection;PL12AE Kōng Kōng Daodàn
+weapons/cn_pl12a_foldable_ejection/short;PL12AE
+weapons/cn_pl12a_foldable_ejection_default;PL12AE Kōng Kōng Daodàn
+weapons/cn_pl12a_foldable_ejection_default/short;PL12AE
 weapons/cn_pl15;PL15 | K/AKK15 Kōng Kōng Daodàn
 weapons/cn_pl15/short;K/AKK15
 weapons/cn_pl15_default;PL15 | K/AKK15 Kōng Kōng Daodàn
@@ -1716,6 +1727,14 @@ weapons/cn_hhq_16/short;H/AJK16
 //ITALY MISSILES
 
 //FRANCE MISSILES
+weapons/fr_mica_ir;MICA IR
+weapons/fr_mica_ir/short;MICA IR
+weapons/fr_mica_ir_default;MICA IR
+weapons/fr_mica_ir_default/short;MICA IR
+weapons/fr_mica_em;MICA EM
+weapons/fr_mica_em/short;MICA EM
+weapons/fr_mica_em_default;MICA EM
+weapons/fr_mica_em_default/short;MICA EM
 weapons/fr_as37_c_band;AS 37 Martel (C)
 weapons/fr_as37_c_band/short;AS 37 (C)
 weapons/fr_as37_l_band;AS 37 Martel (L)
@@ -5666,10 +5685,6 @@ weapons/fr_matra_super_530d;Matra Super 530D
 weapons/fr_matra_super_530d/short;Matra Super 530D
 weapons/fr_matra_super_530d_default;Matra Super 530D
 weapons/fr_matra_super_530d_default/short;Matra Super 530D
-weapons/fr_mica_em;MICA-EM
-weapons/fr_mica_em/short;MICA-EM
-weapons/fr_mica_em_default;MICA-EM
-weapons/fr_mica_em_default/short;MICA-EM
 weapons/su_r_3s;R-3S
 weapons/su_r_3s/short;R-3S
 weapons/su_r_3r;R-3R

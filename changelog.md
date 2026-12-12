@@ -28,6 +28,7 @@ All dates are listed in DD-MM-YYYY format.
 - Corrected the **MiG-35S** to the **MiG-35**.
 - Specified more ahistorical modifications for vehicles.
 - Updated the class name of **Lyokh'k'ij** to also be **Lyokh'k'ij** instead of **V'ifor**.
+- Updated the manufacturer name of the **VBCI MK2 (MCT30)**
 - Another round of a lot of manufacturer updates.
 - Corrected the spacing of the manufacturers of the **DB-LK**'s and **Ar-2**'s manufacturers to not go over the edge.
 - Adjusted the **61TK (C) (13 Sen-3)** to use the Japanese comma in the Japanese package.

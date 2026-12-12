@@ -11,6 +11,14 @@ xbox/mainmenu/UnlockAchievementsToFavorite/hint;Add the challenge to Favourites
 xbox/mainmenu/UnlockAchievementsRemoveFromFavorite/hint;Remove the challenge from Favourites
 xbox/mainmenu/noFavoriteAchievements;You have no favourite challenges. You can add challenges to Favourites on the Challenges page.
 shop/expandRankVehicles;Expand Rank {rank} vehicles
+shop/rcs;RCS:
+info/rcs/tooltip;"RCS (radar cross-section) is a measure of how well an object reflects radio waves.
+
+Shown is the RCS range (min–max) for aircraft and helicopters in level flight across viewing aspects; individual dips and peaks of the diagram are not reflected here, so the actual RCS at a specific aspect may go outside the shown limits or lie within them.
+
+The separate «+X m²» value is the RCS of the selected preset's carried weapons: it accounts for the RCS of both the weapons themselves and their pylons.
+
+Lock-on range depends on RCS non-linearly: it is proportional to the fourth root of RCS, so each additional RCS increment gives a smaller range increase — for example, a 16× increase in RCS doubles the range."
 bombProperties/submunitionCount;Number of submunitions
 bombProperties/submunitionType;Submunition type
 bombProperties/submunitionType/heat_frag;HEAT-FRAG
@@ -22,6 +30,9 @@ bombProperties/submunitionExplosiveMassInTNTEquivalent;Submunition TNT equivalen
 bombProperties/releaseHeight;Opening altitude
 bombProperties/coverageWidth;Coverage area width
 bombProperties/coverageLength;Coverage area length
+mainmenu/btnExplosionTest;Explosion test
+mainmenu/btnFieldTest;Field Test
+mainmenu/cantFieldTest;Field Test is temporarily unavailable for this soldier.
 xbox/msgbox/btn_onlineShop;Microsoft Store
 xbox/msgbox/btn_onlineShop_unlockEvent;Microsoft Store
 xbox/userlog/page/achivements;Challenges
@@ -42,6 +53,42 @@ mainmenu/freezingTooltip0;"""Freeze"" preserves your daily login streak even if 
 mainmenu/freezingTooltip1;{useCount}{{img=#ui/gameuiskin#icon_freezing.avif}} is automatically spent for each missed day.
 mainmenu/freezingTooltip2;Earn {addCount}{{img=#ui/gameuiskin#icon_freezing.avif}} for every {days} days of logging in. Maximum: {total}.
 xbox/mainmenu/decalNoAchievement;Not available until challenge.
+weaponry/ammoLoad/inRack;ammo
+weaponry/ammoLoad/outOfProtected;outside protected racks
+weaponry/ammoLoad/overRecommended;above recommended {count}
+weaponry/ammoLoad/shellsInSlots;{inSlots} of {total} shell types selected
+weaponry/ammoLoad/resetToRecommended;Load recommended ammo
+weaponry/ammoLoad/clickToChange;Click to change shell
+weaponry/ammoRole/badge/antiTank;Anti-tank
+weaponry/ammoRole/badge/recommended;recommended
+weaponry/ammoRole/badge/special;special
+weaponry/ammoRole/badge/guided;guided
+weaponry/ammoRole/badge/antiInfantry;Anti-infantry
+weaponry/ammoRole/badge/antiAir;Anti-air
+weaponry/ammoRole/badge/practice;Practice
+weaponry/ammoRole/detail/best;most effective anti-tank shell available
+weaponry/ammoRole/detail/specialPen;higher penetration, weaker post-penetration effect
+weaponry/ammoRole/detail/specialHeat;penetration does not drop with range, weaker post-penetration effect
+weaponry/ammoRole/detail/specialSap;stronger post-penetration effect, lower penetration
+weaponry/ammoRole/detail/specialHesh;against solid armor and lightly armored targets
+weaponry/ammoRole/detail/guided;for long-range targets, including hovering helicopters
+weaponry/ammoRole/detail/unguidedRocket;against lightly armored targets and infantry
+weaponry/ammoRole/detail/antiInfantry;against infantry, unarmored and open-top vehicles
+weaponry/ammoRole/detail/antiAirFuse;against air targets and infantry in trenches
+weaponry/ammoRole/detail/antiAirMissile;against air targets
+weaponry/ammoRole/detail/smoke;for laying smoke screens
+weaponry/ammoRole/detail/multipurposeVt;against helicopters and lightly armored targets
+weaponry/ammoRole/detail/obstacle;against lightly armored vehicles and fortifications
+weaponry/ammoRole/detail/practice;for gunnery training, not for combat
+weaponry/ammoRole/state/inferior;inferior to {name}
+weaponry/ammoRole/unseen/autoPlaced;Placed automatically, replacing an outdated shell
+weaponry/ammoRole/unseen/betterUnlocked;Better shell unlocked: {name}
+weaponry/ammoLoad/tooltip/recommended;Recommended load: {count}
+weaponry/ammoLoad/tooltip/overRecommended;Load is above the recommended amount: higher risk of ammo detonation when penetrated.
+weaponry/ammoLoad/tooltip/outOfProtected;Shells outside protected racks: risk of a fatal ammo detonation.
+weaponry/ammoLoad/tooltip/outOfFirstStage;Shells beyond the ready rack ({count}) take longer to reload.
+weaponry/ammoLoad/tooltip/outOfAutoloader;Shells beyond the autoloader ({count}) take longer to reload.
+mainmenu/shaderCompilationInProgress;Shaders are being compiled. Performance may be lower until it is done.
 btn/check_download_status;Check download status
 mainmenu/btnShowLoadedAmmo;Ammo by current loadout
 mainmenu/btnShowLoadedAmmo/tooltip;Show only the shells that will be in the tank: as many as set on the test drive and respawn screens.
@@ -50,6 +97,7 @@ mainmenu/btnAmmoLoad;Ammo loadout
 mainmenu/btnAmmoLoad/tooltip;Shell count of each type, as on the test drive screen. With Ammo by current loadout on, the x-ray shows the chosen loadout.
 xray/ammo/loaded_in_gun;Shell loaded
 xray/ammo/loaded_in_gun/desc;Sits in the gun breech: loaded from the ammo rack when you spawn.
+protection_analysis/result/non_critical_damage;Possible damage of non-critical parts
 armor_class/desc/auxiliary_power_unit_always_on;APU operation supplies power to the vehicle's energy-intensive systems
 armor_class/desc/auxiliary_power_unit_damaged;"If it fails, systems powered by the APU cannot be used:
 {partsList}"
@@ -62,6 +110,11 @@ xray/ammo/reload_time_stowage_3;Third-stage shell reload time
 xray/ammo/reload_time_stowage_4;Fourth-stage shell reload time
 xray/ammo/auto_load_with_manual;Automatic loading, with manual backup loading
 xray/transmission/steerType;Transmission type
+xray_ext_hint/ballast_tank;Filled with water to submerge and blown with air to surface.
+xray_ext_hint/air_tank;Hold compressed air used to blow the ballast tanks when surfacing.
+xray_ext_hint/battery;Power the electric motors while the submarine is submerged.
+xray_ext_hint/periscope;Allows observation while the submarine is submerged.
+xray_ext_hint/hydroplane_gear;Control the depth of the submarine.
 armor_class/charge;Warhead
 xbox/help/unitInfo;Here you can see the information about the selected vehicle, the selected crew or favorite challenges.
 xbox/trophy/unlockables_names/achievement;Challenge
@@ -71,17 +124,23 @@ sony/items/shop/emptyTab/skins;"Coupons for Camouflages can be exchanged for a C
 You have no such items at the moment."
 sony/items/shop/emptyTab/decals;"Coupons for Decals can be exchanged for a Decal.
 You have no such items at the moment."
+userlog/trophy/received;Received:
 respawn/notEnoughSupplies;Not enough supplies
 respawn/strongpointsNotHeld;Strongpoints are not held
 armor_class/copper_liner5;Copper liner
 actionBarItem/supply_transport_cargo;Supply cargo
 actionBarItem/supply_load;Load supplies
 actionBarItem/supply_unload;Unload supplies
+actionBarItem/purchased_vehicle_access_locked;Locked
+actionBarItem/purchased_vehicle_access_squad;Open for squad
+actionBarItem/purchased_vehicle_access_open;Open
+hitcamera/result/intercepted;Shell intercepted
 sony/mainmenu/skirmish/noProgress;Attention! In this mode, there are no <color=@currencyRpColor>▉</color> and <color=@currencyWpColor>€</color> rewards, and your actions do not count towards the progress of Trophies.
 tutorials/hotas_restriction_xinput;You can play in all FLYING missions with T-Flight Hotas One. Only this tutorial must be played with Xbox One Wireless Controller. Tutorial for Flying missions playable with T-Flight Hotas One coming in next update.
 tutorials/hotas_restriction_sony;You can play in all FLYING missions with T-Flight Hotas 4. Only this tutorial must be played with DUALSHOCK®4. Tutorial for Flying missions playable with T-Flight Hotas 4 coming in next update.
 tutorials/hotas_restriction/tank_xinput;Thrustmaster® T.Flight Hotas One cannot be used for tank control. This tutorial can be played with Xbox One Wireless Controller
 tutorials/hotas_restriction/tank_sony;Thrustmaster® T.Flight Hotas 4 cannot be used for tank control. This tutorial can be played with DUALSHOCK®4
+armor_class/ERA_FY_2SH;FY-2SH ERA
 sony/xbox/crossPlayRequired;"Enabled ""Cross-platform gameplay"" required."
 sony/xbox/crossPlayEnabled;"""Cross-platform gameplay"" is enabled. You will meet players from other platforms in battle."
 sony/queue/crossPlay;"Enabled ""Cross-platform gameplay"" allows you to join the battles quicker."
@@ -90,6 +149,7 @@ sony/xbox/actionNotAvailableCrossNetworkCommunications;"Limited by option ""<col
 sony/xbox/actionNotAvailableCrossNetworkPlay;"Limited by option ""<color=@warningTextColor>Cross-platform gameplay</color>"" in main options."
 workshop/sky_odyssey;Sky Odyssey
 workshop/eagles_shadow;Eagle’s Shadow
+workshop/wtcs_trophy_7;WTCS Esports Trophy VII
 xbox/mainmenu/unlockAchievements/limitReached;You have more than {num} challenges in list. New favorite challenges won't be saved
 battlePass/seasonName/25;"""Steel Fury"""
 loading_bg/login_layer_patria_bmp_3;AMV (BMP-3)
@@ -103,8 +163,33 @@ loading_bg/login_layer_btr_90_2004;BTR-90
 armor_class/electric_engine;Electric motor
 armor_class/hydroplane_gear;Hydroplane
 eula/textMissing;The license agreement text is missing from this copy of the game. Update the game to read it here.
+mainmenu/exhibition_center;Military Exhibition Center
+msg/suggestion_visit_showroom;"Enter the Military Exhibition Center?
+Inside, you'll be able to:
+- Walk among military vehicles and examine their weapons up close.
+- Check out technical details and specifications of the exhibits.
+- Purchase vehicles to add to your hangar."
+mainmenu/btnHideCard;Hide card
+mainmenu/btnShowCard;Show card
 profile_header_panzerjager_panther_g2/name;Jagdpanther G2
+profile_header_jinx_team/name;Team JinX 2026
+profile_header_avres_team/name;Team AVReS 2026
+profile_header_voyager_team/name;Team Voyager 2026
+profile_header_dodec_team/name;Team DODEC 2026
+profile_header_leet_team/name;Team LEET 2026
+profile_header_mrcls_team/name;Team MRCLS 2026
+profile_header_fivesticks_team/name;Team FiveSticks 2026
+profile_header_invictus_team_1/name;Team Invictus 2026
 anim_frame_neon_purple/name;Neon animated, purple
 anim_frame_lightning_blue/name;Animated with lightning, blue
 frame_mistel/name;Mistletoe
 frame_ghosts/name;Haunted lands
+frame_flame/name;Flame
+anim_frame_twinkling_string_lights/name;Sparkling garland
+msg/guest_login_disabled;Guest account login is disabled. Please use other login methods.
+hints/inf_counterattack/stage_1_desc;"Stage 1:
+The attacking team must capture as many enemy Strongpoints as possible in sequence within the allotted time. Capturing the first and second Strongpoints grants additional time."
+hints/inf_counterattack/stage_2_desc;"Stage 2:
+The defense launches a series of counterattacks to retake the lost Strongpoints. They are given the same amount of time that the attackers spent on the entire first phase."
+hints/inf_counterattack/attackers_victory_desc;Attack Victory: Hold at least one captured Strongpoint against an enemy counterattack.
+hints/inf_counterattack/defense_victory_desc;Defense Victory: Prevent the enemy from capturing any Strongpoints, or recapture all Strongpoints lost in Phase 1.

@@ -3,6 +3,8 @@ weapons/420mm_3m24;3M24 anti-ship missile
 weapons/420mm_3m24/short;3M24
 weapons/cn_ld10_ejection;LD-10 anti-radiation missiles
 weapons/cn_ld10_ejection/short;LD-10
+weapons/cn_ld10_foldable_ejection;LD-10 anti-radiation missiles
+weapons/cn_ld10_foldable_ejection/short;LD-10
 weapons/gunFNBrowning13_2;13.2 mm Browning machine gun
 weapons/gunFNBrowning13_2/short;13.2 Browning
 weapons/de_aim2000_iris_t;AIM-2000 IRIS-T air-to-air missiles
@@ -65,12 +67,16 @@ us_aim9x_sidewinder;AIM-9X
 us_aim9x_block_2_sidewinder;AIM-9X-2
 weapons/su_r_74m;R-74M air-to-air missiles
 weapons/su_r_74m/short;R-74M
+weapons/su_r_74m_default;R-74M air-to-air missiles
+weapons/su_r_74m_default/short;R-74M
 weapons/su_r_74m2;R-74M2 air-to-air missiles
 weapons/su_r_74m2/short;R-74M2
 weapons/su_r_74m2_default;R-74M2 air-to-air missiles
 weapons/su_r_74m2_default/short;R-74M2
 weapons/su_rvv_md;RVV-MD air-to-air missiles
 weapons/su_rvv_md/short;RVV-MD
+weapons/su_rvv_md2;RVV-MD2 air-to-air missiles
+weapons/su_rvv_md2/short;RVV-MD2
 weapons/us_aim9x_sidewinder;AIM-9X Sidewinder air-to-air missiles
 weapons/us_aim9x_sidewinder/short;AIM-9X
 weapons/us_aim9x_block_2_sidewinder;AIM-9X Block II Sidewinder air-to-air missiles
@@ -107,11 +113,16 @@ weapons/cn_pl12_ejection;PL-12 air-to-air missiles
 weapons/cn_pl12_ejection/short;PL-12
 weapons/cn_pl12a_ejection;PL-12A air-to-air missiles
 weapons/cn_pl12a_ejection/short;PL-12A
-weapons/cn_pl12a_default_ejection;PL-12A air-to-air missiles
-weapons/cn_pl12a_default_ejection/short;PL-12A
+weapons/cn_pl12a_ejection_default;PL-12A air-to-air missiles
+weapons/cn_pl12a_ejection_default/short;PL-12A
+weapons/cn_pl12a_foldable_ejection;PL-12A air-to-air missiles
+weapons/cn_pl12a_foldable_ejection_default;PL-12A air-to-air missiles
+weapons/cn_pl12a_foldable_ejection/short;PL-12A
+weapons/cn_pl12a_foldable_ejection_default/short;PL-12A
 weapons/ch_gb6a_cluster;GB6A cluster missile
 weapons/ch_gb6a_cluster/short;GB6A
 weapons/75mm_admag_user_cannon;75 mm ADMAG cannon
+weapons/125mm_2A46_M1_T_80BVMRM_user_cannon;125 mm 2A46M-4 cannon
 weapons/us_533mm_21in_mark14_mod3_torpedo;533 mm Mk.14 mod.3 torpedo
 weapons/us_533mm_21in_mark14_mod3_torpedo/short;Mk.14 mod.3
 weapons/us_533mm_21in_mark16_mod1_torpedo;533 mm Mk.16 Mod.1 torpedo
@@ -122,6 +133,14 @@ weapons/us_mine_mk10_mod3;Mark 10 magnetic mine
 weapons/us_mine_mk10_mod3/short;Mk 10 Mod 3
 weapons/30mm_77_type730_naval_user_cannon;30 mm H/PJ-12 (Type 730)
 weapons/30mm_77_type730_naval_user_cannon/short;30 mm Type 730
+weapons/su_kh_69;Kh-69 penetrating warhead missile
+weapons/su_kh_69/short;Kh-69
+weapons/su_kh_69_cluster;Kh-69 cluster missile
+weapons/su_kh_69_cluster/short;Kh-69 cluster
+weapons/su_kh_59mk2;Kh-59MK2 penetrating warhead missile
+weapons/su_kh_59mk2/short;Kh-59MK2
+weapons/su_kh_59mk2_cluster;Kh-59MK2 cluster missile
+weapons/su_kh_59mk2_cluster/short;Kh-59MK2 cluster
 420mm_3m24;3M24
 760mm_4k40;4K40
 880mm_8k14;8K14

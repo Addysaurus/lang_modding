@@ -1776,6 +1776,7 @@ shop/group/ki_44_group;Ki 44-I / 61-I Kō
 shop/group/ki_61_late_group;Ki 61-I Tei / II Kai Kō
 shop/group/n1k2_group;N1K1-J Kō / 2-J / 2-J Kō
 shop/group/ki-43_group;Ki 43-I Hei / II (late)
+shop/group/firefly_p1y1_group;B.J.4 / P1Y1
 shop/group/ki_49_1_group;Ki 49-I / II Kō
 shop/group/ki_49_2_group;Ki 49-II Otsu / Otsu (late)
 shop/group/ki_61_group;Ki 44-II Hei / 61-I Otsu
@@ -1879,7 +1880,7 @@ shop/group/so_4050_vautour_group;Vautour II B / A
 shop/group/mirage_3_group;Mirage III C / E
 shop/group/tiger_group;☨ Tigre HAD/F / HAC
 shop/group/fr_vtb_group;VTB 8 / 11 / 14
-shop/group/fr_destroyer_kleber_duchaffault_group;Kléber / Duchaffault
+shop/group/fr_destroyer_kleber_duchaffault_group;Kléber / Jurien de la Gravière
 
 shop/group/sw_pvkv_ikv_group;pvkv m/43 / ikv 103
 shop/group/sw_udes_pbv_group;UDES 33 / pbv 302A
@@ -5481,22 +5482,6 @@ USS Cachalot (SS 170)
 us_sub_cachalot_1;USS Cachalot
 us_sub_cachalot_2;Submarine
 
-us_sub_porpoise_shop;USS Porpoise (SS 172)
-us_sub_porpoise_0;"<color=#81c3fc>Portsmouth Naval Shipyard <color=@commonTextColor>/</color> Mare Island Naval Shipyard</color>
-<color=#fffa62>Porpoise-Class Submarine</color>
-USS Porpoise (SS 172)
-<color=#adadad>(1942)</color>"
-us_sub_porpoise_1;USS Porpoise
-us_sub_porpoise_2;Submarine
-
-us_sub_tang_shop;USS Tang (SS 563)
-us_sub_tang_0;"<color=#81c3fc>Portsmouth Naval Shipyard <color=@commonTextColor>/</color> Pearl Harbor Naval Shipyard</color>
-<color=#fffa62>Tang-Class Submarine</color>
-USS Tang (SS 563)
-<color=#adadad>(1958)</color>"
-us_sub_tang_1;USS Tang
-us_sub_tang_2;Submarine
-
 //USA BLUEWATER FLEET - VEHICLE/FAMILY START: RANK 4
 us_destroyer_cf_adams_class_cf_adams_shop;USS Charles F Adams (DDG 2)
 us_destroyer_cf_adams_class_cf_adams_0;"<color=#81c3fc>Bath Iron Works</color>
@@ -5594,6 +5579,22 @@ USS Brooklyn (CL 40)"
 us_cruiser_brooklyn_class_brooklyn_1;USS Brooklyn
 us_cruiser_brooklyn_class_brooklyn_2;Light Cruiser
 
+us_sub_porpoise_shop;USS Porpoise (SS 172)
+us_sub_porpoise_0;"<color=#81c3fc>Portsmouth Naval Shipyard <color=@commonTextColor>/</color> Mare Island Naval Shipyard</color>
+<color=#fffa62>Porpoise-Class Submarine</color>
+USS Porpoise (SS 172)
+<color=#adadad>(1942)</color>"
+us_sub_porpoise_1;USS Porpoise
+us_sub_porpoise_2;Submarine
+
+us_sub_plunger_shop;USS Plunger (SS 179)
+us_sub_plunger_0;"<color=#81c3fc>Portsmouth Naval Shipyard <color=@commonTextColor>/</color> Navy Yard Pearl Harbor</color>
+<color=#fffa62>Porpoise-Class Submarine</color>
+USS Plunger (SS 179)
+<color=#adadad>(1945)</color>"
+us_sub_plunger_1;USS Plunger
+us_sub_plunger_2;Submarine
+
 //USA BLUEWATER FLEET - VEHICLE/FAMILY START: RANK 5
 us_cruiser_worcester_class_roanoke_shop;USS Roanoke (CL 145)
 us_cruiser_worcester_class_roanoke_0;"<color=#81c3fc>New York Shipbuilding Corporation</color>
@@ -5659,6 +5660,15 @@ USS Oregon City (CA 122)"
 us_cruiser_oregon_class_1;USS Oregon City
 us_cruiser_oregon_class_2;Heavy Cruiser
 
+us_sub_dolphin_shop;USS Dolphin (SS 169)
+us_sub_dolphin_0;"<color=#81c3fc>Portsmouth Naval Shipyard <color=@commonTextColor>/</color> Navy Yard Pearl Harbor</color>
+<color=#fffa62>Dolphin-Class Submarine</color>
+<color=#919191>V-7 (SF 10) <color=@commonTextColor>|</color> V-7 (SC 3)</color>
+USS Dolphin (SS 169)
+<color=#adadad>(1942)</color>"
+us_sub_dolphin_1;USS Dolphin
+us_sub_dolphin_2;Submarine
+
 us_cruiser_des_moines_class_newport_news_shop;USS Newport News (CA 148)
 us_cruiser_des_moines_class_newport_news_0;"<color=#81c3fc>Newport News Shipbuilding and Dry Dock Company <color=@commonTextColor>/</color> Norfolk Naval
 Shipyard</color>
@@ -5674,6 +5684,14 @@ us_cruiser_des_moines_class_0;"<color=#81c3fc>Bethlehem Steel Corporation, Fore 
 USS Des Moines (CA 134)"
 us_cruiser_des_moines_class_1;USS Des Moines
 us_cruiser_des_moines_class_2;Heavy Cruiser
+
+us_sub_tang_shop;USS Tang (SS 563)
+us_sub_tang_0;"<color=#81c3fc>Portsmouth Naval Shipyard <color=@commonTextColor>/</color> Pearl Harbor Naval Shipyard</color>
+<color=#fffa62>Tang-Class Submarine</color>
+USS Tang (SS 563)
+<color=#adadad>(1958)</color>"
+us_sub_tang_1;USS Tang
+us_sub_tang_2;Submarine
 
 //USA BLUEWATER FLEET - VEHICLE/FAMILY START: RANK 6
 us_battleship_arizona_1931_shop;USS Arizona (BB 39)
@@ -10376,7 +10394,7 @@ ussr_t_80bvm_2;MBT
 ussr_t_80bv_rm_shop;Ob. 219M
 ussr_t_80bv_rm_0;"<color=#81c3fc>Gor'K'irofsk'ij zavot <color=@commonTextColor>/</color> Zavot Sp'etsmash</color>
 <color=#ff8c80>Opytno-konstruktorskaya rabota ""Motobol""</color>
-Ob""yekt 219M"
+<color=#5cae63>Ob""yekt 219M</color>"
 ussr_t_80bv_rm_1;Ob. 219M
 ussr_t_80bv_rm_2;MBT
 
@@ -20780,14 +20798,14 @@ fr_vbci_1;VBCI VCI
 fr_vbci_2;IFV
 
 fr_vbci2_mct30_shop;VBCI MK2 (MCT-30)
-fr_vbci2_mct30_0;"<color=#81c3fc>KNDS France Véhicule blindé de combat d'infanterie MK2 ""Al-Wajbah""</color>
+fr_vbci2_mct30_0;"<color=#81c3fc>KNDS France VBCI MK2 ""Al-Wajbah""</color>
 <color=#adadad>(PROTECTOR Medium Caliber Turret MCT-30)</color>"
 fr_vbci2_mct30_1;VBCI MK2
 fr_vbci2_mct30_2;IFV
 
-fr_vbci_philoctetes_shop;VBCI MK2 (RCT40)
-fr_vbci_philoctetes_0;"<color=#81c3fc>KNDS France Véhicule blindé de combat d'infanterie MK2/color>
-<color=#adadad>(Remote-Controlled Turret RCT40)</color>"
+fr_vbci_philoctetes_shop;VBCI MK2 (T40M)
+fr_vbci_philoctetes_0;"<color=#81c3fc>KNDS France VBCI MK2</color>
+<color=#adadad>(T40M)</color>"
 fr_vbci_philoctetes_1;VBCI MK2
 fr_vbci_philoctetes_2;IFV
 
@@ -21179,12 +21197,12 @@ Kléber (D 603)
 fr_destroyer_desaix_class_kleber_1;Kléber
 fr_destroyer_desaix_class_kleber_2;Destroyer
 
-fr_destroyer_jurien_de_la_graviere_class_duchaffault_shop;Duchaffault (T 14)
-fr_destroyer_jurien_de_la_graviere_class_duchaffault_0;"<color=#81c3fc>Odero-Terni-Orlando Cantiere di Livorno</color>
+fr_destroyer_jurien_de_la_graviere_class_duchaffault_shop;Jurien de la Gravière (T 12)
+fr_destroyer_jurien_de_la_graviere_class_duchaffault_0;"<color=#81c3fc>Cantieri Navali del Tirreno Riuniti, Ancona</color>
 <color=#fffa62>Contre-torpilleur de la classe Jurien de la Gravière</color>
-<color=#919191>L 6</color>
-Duchaffault (T 14)"
-fr_destroyer_jurien_de_la_graviere_class_duchaffault_1;Duchaffault
+<color=#919191>M 2</color>
+Jurien de la Gravière (T 12)"
+fr_destroyer_jurien_de_la_graviere_class_duchaffault_1;Jurien de la Gravière
 fr_destroyer_jurien_de_la_graviere_class_duchaffault_2;Destroyer
 
 fr_destroyer_marceau_class_marceau_shop;Marceau (D 601)

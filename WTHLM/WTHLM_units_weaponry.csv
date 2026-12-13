@@ -111,6 +111,8 @@ weapons/cannonM61A2;Cannon, 20mm, M61A2 Vulcan
 weapons/cannonM61A2/short;M61A2
 weapons/cannonXM301l;Cannon, 20mm, XM301
 weapons/cannonXM301/short;XM301
+weapons/cannonGAU_22A;Gun, Automatic, 25mm, GAU-22/A
+weapons/cannonGAU_22A/short;GAU-22/A
 weapons/30mm_Bushmaster_2_Mk_44_efv_p1_user_cannon;30 mm Bushmaster 2 Mk.44 Mod.1 cannon
 weapons/30mm_xm_813_user_cannon;Cannon, 30mm, XM813
 weapons/75mm_40_m3_naval_user_cannon;Gun, 75mm, M3
@@ -326,6 +328,8 @@ weapons/25mm_zpt90_user_cannon;ZPT1990 Xíng 25 Háomi Tankè Pào
 weapons/30mm_Bushmaster_2_Mk_44_cm34_user_cannon;MK44 Xíng 30 Gōnglí Jīpào
 weapons/30mm_pgz_625_user_cannon;630 Xíng 30 Háomi Gāoshè Jīguān Pào
 weapons/30mm_hpj11_naval_user_cannon;1130 Xíng 11 Guan 30 Háomi Jiàn Pào | H/PJ11 Xíng 11 Guan 30 Háomi Jiàn Pào
+weapons/30mm_77_type730_naval_user_cannon;730 Xíng 7 Guan 30 Háomi Jiàn Pào | H/PJ12 Xíng 7 Guan 30 Háomi Jiàn Pào
+weapons/30mm_77_type730_naval_user_cannon/short;H/PJ12
 weapons/cannonType30_1;30 Háomi 1 Xíng Hángkōng Jīpào
 weapons/cannonType30_1/short;30-1 Xíng
 weapons/cannonType_30_4;30 Háomi 1 Xíng Hángkōng Jīpào
@@ -695,6 +699,8 @@ weapons/us_cbu_58b;Bomb, Cluster, CBU-58/B
 weapons/us_cbu_58b/short;CBU-58/B
 weapons/us_cbu_87b;Bomb, Cluster, CBU-87/B Combined Effects Munition
 weapons/us_cbu_87b/short;CBU-87/B
+weapons/us_agm_154a_jsow;Air-Launched, Surface-Attack, Guided Missile, AGM-154A Joint Standoff Weapon
+weapons/us_agm_154a_jsow/short;AGM-154A
 weapons/us_agm_154a1_jsow;Air-Launched, Surface-Attack, Guided Missile, AGM-154A-1 Joint Standoff Weapon
 weapons/us_agm_154a1_jsow/short;AGM-154A-1
 weapons/us_2000lb_gbu_64_jdam_er;Bomb, Guided, GBU-64(V)1/B Joint Direct Attack Munition Extended Range
@@ -875,6 +881,8 @@ weapons/cn_gp_500_4;500 Gōngjīn 4 Xíng Hángkōng Bàopò Zhàdàn
 weapons/cn_gp_500_4/short;500-4 Xíng
 weapons/cn_ls_500j;K/YJG500 Xíng 500 Gōngjīn Jīguāng Zhìdao Zhàdàn
 weapons/cn_ls_500j/short;K/YJG500
+weapons/ch_gb6a_cluster;GB500C Xíng 500 Gōngjīn Dònglì Zēng Chéng Hángkōng Bù Chè Wuqì | GB6A Xíng 500 Gōngjīn Dònglì Zēng Chéng Hángkōng Bù Chè Wuqì
+weapons/ch_gb6a_cluster/short;GB6A
 weapons/cn_ls_1000j;GB1000 Xíng 1000 Gōngjīn Jīguāng Wèixīng Zhìdao Zhàdàn
 weapons/cn_ls_1000j/short;GB1000
 weapons/cn_gp_1500_2;1500 Gōngjīn 2 Xíng Hángkōng Bàopò Zhàdàn
@@ -1362,6 +1370,18 @@ weapons/su_r_40td;izd. 46TD | Aviaczionnaâ upravlâyemaâ rakyeta R-40TD
 weapons/su_r_40td/short;R-40TD
 weapons/su_r_40td_default;izd. 46TD | Aviaczionnaâ upravlâyemaâ rakyeta R-40TD
 weapons/su_r_40td_default/short;R-40TD
+weapons/su_r_74m;izd. 750 | Av'iatsionnaya upravlyayemaya rak'eta R-74M
+weapons/su_r_74m/short;R-74M
+weapons/su_r_74m_default;izd. 750 | Av'iatsionnaya upravlyayemaya rak'eta R-74M
+weapons/su_r_74m_default/short;R-74M
+weapons/su_r_74m2;izd. 760 | Av'iatsionnaya upravlyayemaya rak'eta R-74M2
+weapons/su_r_74m2/short;R-74M2
+weapons/su_r_74m2_default;izd. 760 | Av'iatsionnaya upravlyayemaya rak'eta R-74M2
+weapons/su_r_74m2_default/short;R-74M2
+weapons/su_rvv_md;Av'iatsionnaya upravlyayemaya rak'eta RVV-MD
+weapons/su_rvv_md/short;RVV-MD
+weapons/su_rvv_md2;Av'iatsionnaya upravlyayemaya rak'eta RVV-MD2
+weapons/su_rvv_md2/short;RVV-MD2
 weapons/su_rvv_sd;Aviaczionnaâ upravlâyemaâ rakyeta RVV-SD
 weapons/su_rvv_sd/short;RVV-SD
 weapons/su_rvv_sd_default;Aviaczionnaâ upravlâyemaâ rakyeta RVV-SD
@@ -1552,10 +1572,13 @@ weapons/jp_asm2;93 Shiki Kū Taikan Yūdōdan | ASM-2
 weapons/jp_asm2/short;ASM-2
 weapons/jp_asm3;ASM-3A Sora Taikan Yūdōdan
 weapons/jp_asm3/short;ASM-3A
-160mm_sam_arh_1c;SAM-1C (ARH)
 weapons/80mm_Type_91_launcher_user_cannon;"93 Shiki Kinkyorichi Taikū Yūdōdan Hassha Sōchi ""Kurōzudo Arō"""
+80mm_type_91;SAM-3
+weapons/140mm_mpm_mr_rocket_launchr_user_cannon;Chūkyori Tamokuteki Yūdōdan Hassha Sōchi
+140mm_mpm_mr;MPM-MR
 weapons/160mm_sam_1c_launcher_user_cannon;"81 Shiki Tankyorichi Taikū Yūdōdan C Gata Hassha Sōchi ""Shōto Arō"""
 weapons/160mm_sam_1c_slave_launcher_user_cannon;"81 Shiki Tankyorichi Taikū Yūdōdan C Gata Hassha Sōchi ""Shōto Arō"""
+160mm_sam_arh_1c;SAM-1C (ARH)
 weapons/320mm_type_03_user_cannon;03 Shiki Chūkyorichi Taikū Yūdōdan Hassha Sōchi
 jp_type_03;SAM-4
 weapons/130mm_barrier_launcher_user_cannon;Transportno-puskovij kontyejnyer TPK-2S
@@ -1643,6 +1666,10 @@ weapons/cn_yj91as;YJ91A | H/AKJ91 Kōng Jiàn Daodàn
 weapons/cn_yj91as/short;H/AKJ91
 weapons/cn_ld10;LD10 Qīngxíng Jìn Chéng Fǎn Fúshè Daodàn
 weapons/cn_ld10/short;LD10
+weapons/cn_ld10_ejection;LD10 Qīngxíng Jìn Chéng Fǎn Fúshè Daodàn
+weapons/cn_ld10_ejection/short;LD10
+weapons/cn_ld10_foldable_ejection;LD10 Qīngxíng Jìn Chéng Fǎn Fúshè Daodàn
+weapons/cn_ld10_foldable_ejection/short;LD10
 weapons/cn_cm_102;CM102 Fan Fúshè Daodàn Wuqì Xìtong
 weapons/cn_cm_102/short;CM102
 weapons/cn_ba_11;BA-11A Xíng Kòng Dì Daodàn
@@ -1764,11 +1791,15 @@ weapons/swd_rb27;robot 27
 weapons/swd_rb27/short;rb 27
 weapons/swd_rb28;robot 28
 weapons/swd_rb28/short;rb 28
+weapons/swd_rb98;robot 98
+weapons/swd_rb98/short;rb 98
+weapons/swd_rb98_default;robot 98
+weapons/swd_rb98_default/short;rb 98
+us_iris_t;lvrb 98
 weapons/us_agm_119a_penguin;Penguin MK3
 weapons/us_agm_119a_penguin/short;Penguin MK3
 weapons/us_agm_119a_penguin_wo_radar_designation;Penguin MK3
 weapons/us_agm_119a_penguin_wo_radar_designation/short;Penguin MK3
-us_iris_t;lvrb 98
 weapons/127mm_IRIS_T_user_cannon;luftvärnsrobotsystem 98
 weapons/127mm_aim_9x_nomads_user_cannon;National Manoeuvre Air Defence System
 
@@ -1783,8 +1814,18 @@ weapons/il_pyton_3;Piton 3
 weapons/il_pyton_3/short;Piton 3
 weapons/il_pyton_3_default;Piton 3
 weapons/il_pyton_3_default/short;Piton 3
+weapons/il_python_3;Piton 3
+weapons/il_python_3/short;Piton 3
+weapons/il_python_3_default;Piton 3
+weapons/il_python_3_default/short;Piton 3
 weapons/il_pyton_4;Piton 4
 weapons/il_pyton_4/short;Piton 4
+weapons/il_python_4;Piton 4
+weapons/il_python_4/short;Piton 4
+weapons/il_python_5;Piton 5
+weapons/il_python_5/short;Piton 5
+weapons/il_python_5_default;Piton 5
+weapons/il_python_5_default/short;Piton 5
 weapons/il_python_5_sam;Python 5 Short Range
 weapons/il_python_5_sam/short;Python 5 SR
 il_python_5_sam;Python 5 SR
@@ -5948,7 +5989,6 @@ weapons/105mm_Rbs_70_ASRAD_launcher_user_cannon;robotsystem 70
 weapons/70mm_fim_92e/short;FIM-92E
 70mm_fim_92k;FIM-92K
 weapons/70mm_FIM_92E_Stinger_launcher_user_cannon;Fliegerfaust 2 Stinger
-80mm_type_91;SAM-3
 weapons/20mm_Hispano_mk_5_user_cannon;20 mm HS.404 cannon
 weapons/105mm_XC8_L50_user_cannon;105 mm L/50 cannon
 105mm_m1061;M1061

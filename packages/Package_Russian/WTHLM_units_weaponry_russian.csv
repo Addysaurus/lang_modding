@@ -18,6 +18,7 @@ weapons/76mm_F32_user_cannon;52-ПТ-354А1 | 76-мм танковая пушк�
 weapons/85mm_Type_56_user_cannon;52-ПТ-365 | ЗиС-С-53 обр. 1944 г.
 weapons/100mm_D10T_416_user_cannon;100-мм противотанковая пушка М-63
 weapons/100mm_2A70_BMP_autoloader_user_cannon;2А70
+weapons/125mm_2A46_M1_T_80BVMRM_user_cannon;125-мм танковая пушка 2А46М-4
 weapons/125mm_2A46_M5_t_90m_user_cannon;125-мм танковая пушка 2А46М-5
 weapons/125mm_2A46_M5_T_90A_user_cannon;125-мм танковая пушка 2А46М-5
 weapons/125mm_2A46_M5_user_cannon;125-мм танковая пушка 2А46М-5-01
@@ -60,8 +61,12 @@ weapons/su_rbk_500_ao_2_5rtm;500-кг разовая бомбовая кассе
 weapons/su_rbk_500_ao_2_5rtm/short;РБК-500 (АО-2,5РТМ)
 weapons/su_rbk_500_ptab;500-кг разовая бомбовая кассета РБК-500 (1-кг противотанковая авиационная бомба ПТАБ-1М)
 weapons/su_rbk_500_ptab/short;РБК-500 (ПТАБ-1М)
+weapons/su_umpk_rbk_500_shoab;500-кг разовая бомбовая кассета РБК-500 (0,5-кг шариковая осколочная авиационная бомба ШОАБ-0,5) (Унифицированный модуль планирования и коррекции)
+weapons/su_umpk_rbk_500_shoab/short;РБК-500 (ШОАБ-0,5) (УМПК)
 weapons/su_kab_500lg_e;Корректируемая авиационная бомба КАБ-500ЛГ-Э
 weapons/su_kab_500lg_e/short;КАБ-500ЛГ-Э
+weapons/su_kab_500l_k;К03 | Корректируемая авиационная бомба КАБ-500Л-К
+weapons/su_kab_500l_k/short;КАБ-500Л-К
 weapons/su_upab_500b_e;К08БЭ | Управляемая планирующая авиационная бомба УПАБ-500Б-Э
 weapons/su_upab_500b_e/short;УПАБ-500Б-Э
 weapons/su_grom_2;9-А1-7759 | Планирующий управляемый боеприпас Х-36 «Гром-Э2»

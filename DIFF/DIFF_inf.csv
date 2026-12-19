@@ -5,7 +5,7 @@ controls/hold_button_for_lean;Hold for leaning
 exp_reasons/passengers_delivery;Passenger delivered
 exp_reasons/resupply_box_placement;Resupply box placed
 exp_reasons/resupply_box_use;Ally resupplied from your box
-exp_reasons/garrison_kill;Garrison soldier killed
+exp_reasons/garrison_kill;Garrison soldier neutralized
 multiplayer/passengers_deliveries;Passengers Delivered
 multiplayer/resupply_box_placements;Resupply Boxes Placed
 multiplayer/resupply_box_uses;Allies Resupplied
@@ -16,6 +16,13 @@ expEventScore/resupplyBoxUse;Resupply of allies
 expEventScore/garrisonKill;Neutralization of garrison soldiers
 hint/vehicle/lockUse;Vehicle is locked
 supply/transport/apc;APC (mobile spawn point)
+hq_strike/launch;Launch a strike on the enemy HQ
+hq_strike/timer_ally;Strike on the enemy HQ from {zone}: {time}
+hq_strike/timer_enemy;Strike on our HQ from {zone}: {time}. Capture it back!
+hint/hqStrikeLaunchedAlly;Strike on the enemy HQ launched
+hint/hqStrikeLaunchedEnemy;The enemy launched a strike on our HQ from {zone}! Capture one of its sectors back to stop it
+hint/hqStrikeCancelled;HQ strike cancelled
+hint/hqStrikeUnderAttack;Cannot launch: the enemy is capturing a sector
 supply/map/mainBase;Main base
 supply/map/hqLink;HQ link
 supply/map/hqLinkLost;HQ link lost

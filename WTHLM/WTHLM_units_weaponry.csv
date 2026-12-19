@@ -208,9 +208,10 @@ weapons/57mm_ak_157_naval_user_cannon/short;ZiF-71
 weapons/76mm_F32_user_cannon;52-PT-354A1 | 76-mm tankovaya pushka F-32 obr. 1939 g.
 weapons/100mm_D10T_416_user_cannon;100-mm prot'ivotankovaya pushka M-63
 weapons/100mm_2A70_BMP_autoloader_user_cannon;2A70
-weapons/125mm_2A46_M5_t_90m_user_cannon;125-mm tankovaâ puška 2A46M-5
-weapons/125mm_2A46_M5_T_90A_user_cannon;125-mm tankovaâ puška 2A46M-5
-weapons/125mm_2A46_M5_user_cannon;125-mm tankovaâ puška 2A46M-5-01
+weapons/125mm_2A46_M1_T_80BVMRM_user_cannon;125-mm tankovaya pushka 2A46M-4
+weapons/125mm_2A46_M5_t_90m_user_cannon;125-mm tankovaya pushka 2A46M-5
+weapons/125mm_2A46_M5_T_90A_user_cannon;125-mm tankovaya pushka 2A46M-5
+weapons/125mm_2A46_M5_user_cannon;125-mm tankovaya pushka 2A46M-5-01
 weapons/125mm_KBA_3_user_cannon;KBA-3
 weapons/130mm_58_bl_109a_naval_user_cannon;"Artillyerijskaâ ustanovka BL-109A
 • 130-mm/58 Korabyel'naâ puška ZiF-68-1"
@@ -398,6 +399,8 @@ weapons/381mm_50_ansaldo_oto_mod_1934_naval_user_cannon;Cannone Ansaldo-O.T.O. d
 
 //FRANCE GUNS
 weapons/7_62mm_FN_MAG58_user_machinegun;FN MAG 58
+weapons/gunFNBrowning13_2;Mitrailleuse Browning-F.N. calibre 13,2 mm
+weapons/gunFNBrowning13_2/short;Browning-F.N. cal. 13,2 mm
 weapons/cannon404_modele50;Canon de 20 mm Hispano-Suiza type 404 modèle 1950
 weapons/cannon404_modele50/short;HS 404 mle. 50
 weapons/cannonDEFA553_jaguar;Canon de 30 mm DEFA 553
@@ -691,6 +694,8 @@ weapons/us_500lb_gbu_62_jdam_er;Bomb, Guided, GBU-62(V)1/B Joint Direct Attack M
 weapons/us_500lb_gbu_62_jdam_er/short;GBU-62(V)1/B
 weapons/us_500lb_gbu_62_ljdam_er;Bomb, Guided, GBU-62(V)1/B Laser Joint Direct Attack Munition Extended Range
 weapons/us_500lb_gbu_62_ljdam_er/short;GBU-62(V)1/B LJDAM-ER
+weapons/us_mk20_rockeye;Bomb, Cluster, Mk 20 Mod 4 Rockeye II
+weapons/us_mk20_rockeye/short;Mk 20 Mod 4
 weapons/us_750lb_m117_cone_90;Bomb, 750lb, GP, M117
 weapons/us_750lb_m117_cone_90/short;M117
 weapons/us_750lb_m117_air;Bomb, 750lb, GP, M117 (MAU-91A/B)
@@ -703,6 +708,8 @@ weapons/us_agm_154a_jsow;Air-Launched, Surface-Attack, Guided Missile, AGM-154A 
 weapons/us_agm_154a_jsow/short;AGM-154A
 weapons/us_agm_154a1_jsow;Air-Launched, Surface-Attack, Guided Missile, AGM-154A-1 Joint Standoff Weapon
 weapons/us_agm_154a1_jsow/short;AGM-154A-1
+weapons/us_agm_154c1_jsow;Air-Launched, Surface-Attack, Guided Missile, AGM-154C-1 Joint Standoff Weapon
+weapons/us_agm_154c1_jsow/short;AGM-154C-1
 weapons/us_2000lb_gbu_64_jdam_er;Bomb, Guided, GBU-64(V)1/B Joint Direct Attack Munition Extended Range
 weapons/us_2000lb_gbu_64_jdam_er/short;GBU-64(V)1/B
 weapons/us_2000lb_mk_84_ldgp_cone_90;Bomb, 2000lb, GP, Mk 84 Mod 0
@@ -785,8 +792,12 @@ weapons/su_rbk_500_ao_2_5rtm;500-kg razovaya bombovaya kass'eta RBK-500 (2,5-kg 
 weapons/su_rbk_500_ao_2_5rtm/short;RBK-500 (AO-2,5RTM)
 weapons/su_rbk_500_ptab;500-kg razovaya bombovaya kass'eta RBK-500 (1-kg prot'ivotankovaya av'iatsionnaya bomba PTAB-1M)
 weapons/su_rbk_500_ptab/short;RBK-500 (PTAB-1M)
+weapons/su_umpk_rbk_500_shoab;500-kg razovaya bombovaya kass'eta RBK-500 (0,5-gk sharikovaya oskolochnaya av'iatsionnaya bomba ShOAB-0,5) (Unif'itsirovannyj modul' planirovaniya i korryektsii)
+weapons/su_umpk_rbk_500_shoab/short;RBK-500 (ShOAB-0,5) (UMPK)
 weapons/su_kab_500lg_e;Korryektiruyemaâ aviaczionnaâ bomba KAB-500LG-È
 weapons/su_kab_500lg_e/short;KAB-500LG-È
+weapons/su_kab_500l_k;K03 | Korryekt'iruyemaya av'iatsionnaya bomba KAB-500L-K
+weapons/su_kab_500l_k/short;KAB-500L-K
 weapons/su_upab_500b_e;K08BÈ | Upravlâyemaâ planiruûŝaâ aviaczionnaâ bomba UPAB-500B-È
 weapons/su_upab_500b_e/short;UPAB-500B-È
 weapons/su_grom_2;"9-A1-7759 | Planiruûŝij upravlâyemyj boyepripas Kh-36 ""Grom-È2"""
@@ -1184,12 +1195,16 @@ weapons/us_aim_120a_default;Air-Launched, Intercept-Aerial, Guided Missile, AIM-
 weapons/us_aim_120a_default/short;AIM-120A
 weapons/us_aim_120a_ejection;Air-Launched, Intercept-Aerial, Guided Missile, AIM-120A AMRAAM
 weapons/us_aim_120a_ejection/short;AIM-120A
-weapons/us_aim_120a_default_ejection;Air-Launched, Intercept-Aerial, Guided Missile, AIM-120A AMRAAM
-weapons/us_aim_120a_default_ejection/short;AIM-120A
-weapons/us_aim_120b_default;Air-Launched, Intercept-Aerial, Guided Missile, AIM-120B AMRAAM
-weapons/us_aim_120b_default/short;AIM-120B
+weapons/us_aim_120a_ejection_default;Air-Launched, Intercept-Aerial, Guided Missile, AIM-120A AMRAAM
+weapons/us_aim_120a_ejection_default/short;AIM-120A
 weapons/us_aim_120b;Air-Launched, Intercept-Aerial, Guided Missile, AIM-120B AMRAAM
 weapons/us_aim_120b/short;AIM-120B
+weapons/us_aim_120b_default;Air-Launched, Intercept-Aerial, Guided Missile, AIM-120B AMRAAM
+weapons/us_aim_120b_default/short;AIM-120B
+weapons/us_aim_120b_ejection;Air-Launched, Intercept-Aerial, Guided Missile, AIM-120B AMRAAM
+weapons/us_aim_120b_ejection/short;AIM-120B
+weapons/us_aim_120b_ejection_default;Air-Launched, Intercept-Aerial, Guided Missile, AIM-120B AMRAAM
+weapons/us_aim_120b_ejection_default/short;AIM-120B
 weapons/us_aim_120b_bol_pod;Air-Launched, Intercept-Aerial, Guided Missile, AIM-120B AMRAAM
 weapons/us_aim_120b_bol_pod/short;AIM-120B
 weapons/us_aim_120c_5;Air-Launched, Intercept-Aerial, Guided Missile, AIM-120C-5 AMRAAM
@@ -1198,6 +1213,8 @@ weapons/us_aim_120c_5_default;Air-Launched, Intercept-Aerial, Guided Missile, AI
 weapons/us_aim_120c_5_default/short;AIM-120C-5
 weapons/us_aim_120c_5_ejection;Air-Launched, Intercept-Aerial, Guided Missile, AIM-120C-5 AMRAAM
 weapons/us_aim_120c_5_ejection/short;AIM-120C-5
+weapons/us_aim_120c_5_ejection_default;Air-Launched, Intercept-Aerial, Guided Missile, AIM-120C-5 AMRAAM
+weapons/us_aim_120c_5_ejection_default/short;AIM-120C-5
 weapons/us_aim_120c_7;Air-Launched, Intercept-Aerial, Guided Missile, AIM-120C-7 AMRAAM
 weapons/us_aim_120c_7/short;AIM-120C-7
 weapons/us_aim_120c_7_default;Air-Launched, Intercept-Aerial, Guided Missile, AIM-120C-7 AMRAAM
@@ -1211,8 +1228,8 @@ weapons/us_aim_120d_default;Air-Launched, Intercept-Aerial, Guided Missile, AIM-
 weapons/us_aim_120d_default/short;AIM-120D
 weapons/us_aim_120d_ejection;Air-Launched, Intercept-Aerial, Guided Missile, AIM-120D AMRAAM
 weapons/us_aim_120d_ejection/short;AIM-120D
-weapons/us_aim_120d_default_ejection;Air-Launched, Intercept-Aerial, Guided Missile, AIM-120D AMRAAM
-weapons/us_aim_120d_default_ejection/short;AIM-120D
+weapons/us_aim_120d_ejection_default;Air-Launched, Intercept-Aerial, Guided Missile, AIM-120D AMRAAM
+weapons/us_aim_120d_ejection_default/short;AIM-120D
 weapons/178mm_sl_amraam_user_cannon;Surface-Launched Advanced Medium-Range Air-to-Air Missile (AIM-120C-7)
 weapons/127mm_aim_9x_user_cannon;Surface-Launched Advanced Medium-Range Air-to-Air Missile (AIM-9X-2)
 weapons/178mm_nasams_user_cannon;Norwegian Advanced Surface-to-Air Missile System 3
@@ -1340,10 +1357,14 @@ weapons/us_aim_120b_switzerland;"Flugzeug Lenkwaffe Luft-Luft 97 ""AMRAAM"""
 weapons/us_aim_120b_switzerland/short;Flz.Lwf. LL 97
 weapons/us_aim_120b_default_switzerland;"Flugzeug Lenkwaffe Luft-Luft 97 ""AMRAAM"""
 weapons/us_aim_120b_default_switzerland/short;Flz.Lwf. LL 97
+weapons/us_aim_120b_ejection_default_switzerland;"Flugzeug Lenkwaffe Luft-Luft 97 ""AMRAAM"""
+weapons/us_aim_120b_ejection_default_switzerland/short;Flz.Lwf. LL 97
 weapons/us_aim_120c_5_switzerland;Flugzeug Lenkwaffe Luft-Luft AMRAAM 120C-5
 weapons/us_aim_120c_5_switzerland/short;Flz.Lwf. LL AMRAAM 120C-5
 weapons/us_aim_120c_5_default_switzerland;Flugzeug Lenkwaffe Luft-Luft AMRAAM 120C-5
 weapons/us_aim_120c_5_default_switzerland/short;Flz.Lwf. LL AMRAAM 120C-5
+weapons/us_aim_120c_5_ejection_default_switzerland;Flugzeug Lenkwaffe Luft-Luft AMRAAM 120C-5
+weapons/us_aim_120c_5_ejection_default_switzerland/short;Flz.Lwf. LL AMRAAM 120C-5
 weapons/de_aim2000_iris_t;IRIS-T
 weapons/de_aim2000_iris_t/short;IRIS-T
 weapons/de_aim2000_iris_t_default;IRIS-T
@@ -1466,8 +1487,8 @@ weapons/rs_grom;Vođena raketa vazduh-zemlja GROM
 weapons/rs_grom/short;GROM
 weapons/rs_grom_b;Vođena raketa vazduh-zemlja GROM-B
 weapons/rs_grom_b/short;GROM-B
-weapons/rs_kosava_3_tm;Vođena raketa vazduh-zemlja KOŠAVA 3 TM
-weapons/rs_kosava_3_tm/short;KOŠAVA 3 TM
+weapons/rs_kosava_3_tm;Vođena raketa vazduh-zemlja Košava 3 TM
+weapons/rs_kosava_3_tm/short;Košava 3 TM
 weapons/rs_vrvz_240;Vođena raketa vazduh-zemlja VRVZ-240
 weapons/rs_vrvz_240/short;VRVZ-240
 weapons/rs_e_24_a1;Vođena raketa vazduh-zemlja E-24-A1
@@ -1566,6 +1587,8 @@ weapons/jp_aam4;99 Shiki Kū Taikū Yūdōdan | AAM-4
 weapons/jp_aam4/short;AAM-4
 weapons/jp_aam4_default;99 Shiki Kū Taikū Yūdōdan | AAM-4
 weapons/jp_aam4_default/short;AAM-4
+weapons/jp_aam4_ejection;99 Shiki Kū Taikū Yūdōdan | AAM-4
+weapons/jp_aam4_ejection/short;AAM-4
 weapons/jp_asm1;80 Shiki Kū Taikan Yūdōdan | ASM-1
 weapons/jp_asm1/short;ASM-1
 weapons/jp_asm2;93 Shiki Kū Taikan Yūdōdan | ASM-2
@@ -1712,6 +1735,10 @@ atgm_302;302
 weapons/atgm_302/short;302
 weapons/152mm_hj_9_launcher_user_cannon;HJ-9 | AFT09 Zhòngxíng Fan Tankè Daodàn Fāshè Chē
 152mm_hj9;AFT09
+weapons/140mm_red_arrow_12_rocket_launchr_user_cannon;HJ-12 Xíng Fan Tankè Daodàn Fā Kòng Zhuāngzhì
+weapons/140mm_red_arrow_12_rocket_launchr_user_cannon/short;HJ-12
+140mm_hj_12;HJ-12
+weapons/140mm_hj_12/short;HJ-12
 weapons/70mm_QN201DD_rocket_launcher;QN201 Jīngjì Xíng Duō Yòngtú Daodàn Fāshèjià
 weapons/70mm_QN201DD_rocket_launcher/short;QN201
 70mm_QN201DD;QN201
@@ -1762,10 +1789,14 @@ weapons/fr_mica_ir;MICA IR
 weapons/fr_mica_ir/short;MICA IR
 weapons/fr_mica_ir_default;MICA IR
 weapons/fr_mica_ir_default/short;MICA IR
+weapons/fr_mica_ir_ejection;MICA IR
+weapons/fr_mica_ir_ejection/short;MICA IR
 weapons/fr_mica_em;MICA EM
 weapons/fr_mica_em/short;MICA EM
 weapons/fr_mica_em_default;MICA EM
 weapons/fr_mica_em_default/short;MICA EM
+weapons/fr_mica_em_ejection;MICA EM
+weapons/fr_mica_em_ejection/short;MICA EM
 weapons/fr_as37_c_band;AS 37 Martel (C)
 weapons/fr_as37_c_band/short;AS 37 (C)
 weapons/fr_as37_l_band;AS 37 Martel (L)
@@ -1833,6 +1864,8 @@ weapons/il_derby;Derbi
 weapons/il_derby/short;Derbi
 weapons/il_derby_default;Derbi
 weapons/il_derby_default/short;Derbi
+weapons/il_derby_ejection;Derbi
+weapons/il_derby_ejection/short;Derbi
 weapons/il_derby_sam;I-Derby Short Range
 weapons/il_derby_sam/short;I-Derby SR
 weapons/il_derby_er_sam;I-Derby Extended Range
@@ -2914,9 +2947,9 @@ weapons/su_kab_1500l;KAB-1500L
 weapons/su_kab_1500l/short;KAB-1500L
 weapons/su_kab_1500lg;KAB-1500LG
 weapons/su_kab_1500lg/short;KAB-1500LG
-weapons/su_umpk_500m62;FAB-500M-62 (Unificzirovannyj Modul' Planirovaniâ i Korryekczii)
+weapons/su_umpk_500m62;FAB-500M-62 (Unif'itsirovannyj modul' planirovaniya i korryektsii)
 weapons/su_umpk_500m62/short;FAB-500M-62 (UMPK)
-weapons/su_umpk_3000;FAB-3000M-54 (Unificzirovannyj Modul' Planirovaniâ i Korryekczii)
+weapons/su_umpk_3000;FAB-3000M-54 (Unif'itsirovannyj modul' planirovaniya i korryektsii)
 weapons/su_umpk_3000/short;FAB-3000M-54 (UMPK)
 weapons/fr_bgl_400;BGL-400
 weapons/fr_bgl_400/short;BGL-400

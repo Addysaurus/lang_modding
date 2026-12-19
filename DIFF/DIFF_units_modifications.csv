@@ -1,9 +1,16 @@
 <ID|readonly|noverify>;<English>
-modification/ch_gb6a/desc;Allows the installation of GB6A cluster missile.
+modification/gps_atgm/desc;Allows the installation of GPS guided missiles: {unlockWeapons}
+modification/gps_atgm;GPS AGM
+modification/ir_atgm/desc;Allows the installation of IR guided missiles: {unlockWeapons}
+modification/ir_atgm;IR AGM
+modification/ch_gb6a/desc;Allows the installation of GB6A missile: {unlockWeapons}
 modification/ch_gb6a;GB6A
+modification/us_agm154c1_jsow/desc;Allows the installation of AGM-154C1 JSOW guided bombs.
+modification/us_agm154c1_jsow;AGM-154C1
 modification/rcs_change;%s to RCS
 sensors/su_spo-150-35;L-150-35
 sensors/su_n_035e_ols_35;N035E
+sensors/su_n_010me_ols_ue;N010ME Zhuk-ME
 sensors/su_mig_29_m_2_mlws;SOAR
 sensors/fr_thales_rdy_2;RDY-2
 sensors/fr_thales_rbe2;RBE2 AESA
@@ -63,9 +70,9 @@ modification/su_rvv_md;RVV-MD
 modification/su_rvv_md2/desc;Allows the installation of RVV-MD2 air-to-air missiles.
 modification/su_rvv_md2;RVV-MD2
 modification/de_aim2000/desc;Allows the installation of AIM-2000 IRIS-T air-to-air missiles.
-modification/de_aim2000;AIM-2000
-modification/uk_aim132/desc;Allows the installation of AIM-132 air-to-air missiles.
-modification/uk_aim132;AIM-132
+modification/de_aim2000;IRIS-T
+modification/uk_aim132/desc;Allows the installation of AIM-132 ASRAAM air-to-air missiles.
+modification/uk_aim132;ASRAAM
 modification/il_python_4/desc;Allows the installation of Python 4 air-to-air missiles.
 modification/il_python_4;Python 4
 modification/il_python_5/desc;Allows the installation of Python 5 air-to-air missiles.

@@ -3,18 +3,16 @@ weapons/420mm_3m24;3M24 anti-ship missile
 weapons/420mm_3m24/short;3M24
 weapons/cn_ld10_ejection;LD-10 anti-radiation missiles
 weapons/cn_ld10_ejection/short;LD-10
-weapons/cn_ld10_foldable_ejection;LD-10 anti-radiation missiles
-weapons/cn_ld10_foldable_ejection/short;LD-10
 weapons/gunFNBrowning13_2;13.2 mm Browning machine gun
 weapons/gunFNBrowning13_2/short;13.2 Browning
 weapons/de_aim2000_iris_t;AIM-2000 IRIS-T air-to-air missiles
-weapons/de_aim2000_iris_t/short;AIM-2000
+weapons/de_aim2000_iris_t/short;IRIS-T
 weapons/de_aim2000_iris_t_default;AIM-2000 IRIS-T air-to-air missiles
-weapons/de_aim2000_iris_t_default/short;AIM-2000
+weapons/de_aim2000_iris_t_default/short;IRIS-T
 weapons/uk_aim132_asraam;AIM-132 ASRAAM air-to-air missiles
-weapons/uk_aim132_asraam/short;AIM-132
+weapons/uk_aim132_asraam/short;ASRAAM
 weapons/uk_aim132_asraam_default;AIM-132 ASRAAM air-to-air missiles
-weapons/uk_aim132_asraam_default/short;AIM-132
+weapons/uk_aim132_asraam_default/short;ASRAAM
 weapons/us_mk20_rockeye;Mk 20 Rockeye cluster bomb
 weapons/us_mk20_rockeye/short;Mk 20 Rockeye
 weapons/su_kab_500l_k;500 kg KAB-500L-K guided cluster bomb
@@ -24,6 +22,8 @@ weapons/su_umpk_rbk_500_shoab/short;RBK-500 UMPK
 weapons/bru_61_bomb_pylon_gbu_39_x4/short;GBU-39 (internal)
 weapons/us_agm_154a_jsow;AGM-154A JSOW guided cluster bomb
 weapons/us_agm_154a_jsow/short;AGM-154A
+weapons/us_agm_154c1_jsow;AGM-154C1 JSOW guided bomb
+weapons/us_agm_154c1_jsow/short;AGM-154C1
 weapons/rs_asvl_500_datalink_pod;ASVL-500 Data Link pod
 weapons/rs_asvl_500_datalink_pod/short;ASVL-500
 weapons/7_62mm_dt_aero_user_machinegun;7.62 mm DT machine gun
@@ -39,20 +39,38 @@ weapons/140mm_hj_12/short;HJ-12
 weapons/140mm_mpm_mr_rocket_launchr_user_cannon;MPM-MR anti-tank guided missile
 weapons/cannonGAU_22A;25 mm GAU-22/A cannon
 weapons/cannonGAU_22A/short;GAU-22/A
+weapons/us_aim7m_sparrow_f_15_ejection;AIM-7M Sparrow air-to-air missiles
+weapons/us_aim7m_sparrow_f_15_ejection/short;AIM-7M
+weapons/us_aim7m_sparrow_f_15_ejection_default;AIM-7M Sparrow air-to-air missiles
+weapons/us_aim7m_sparrow_f_15_ejection_default/short;AIM-7M
+weapons/uk_skyflash_aim_7_dogfight_tornado_ejection;Skyflash (Dogfight) air-to-air missiles
+weapons/uk_skyflash_aim_7_dogfight_tornado_ejection/short;Skyflash (DF)
+weapons/uk_skyflash_aim_7_dogfight_tornado_ejection_default;Skyflash (Dogfight) air-to-air missiles
+weapons/uk_skyflash_aim_7_dogfight_tornado_ejection_default/short;Skyflash (DF)
 weapons/us_aim9p5_sidewinder;AIM-9P-5 Sidewinder air-to-air missiles
 weapons/us_aim9p5_sidewinder/short;AIM-9P-5
 weapons/us_aim9p5_sidewinder_default;AIM-9P-5 Sidewinder air-to-air missiles
 weapons/us_aim9p5_sidewinder_default/short;AIM-9P-5
 weapons/us_aim_120a_ejection;AIM-120A AMRAAM air-to-air missiles
 weapons/us_aim_120a_ejection/short;AIM-120A
-weapons/us_aim_120a_default_ejection;AIM-120A AMRAAM air-to-air missiles
-weapons/us_aim_120a_default_ejection/short;AIM-120A
+weapons/us_aim_120a_ejection_default;AIM-120A AMRAAM air-to-air missiles
+weapons/us_aim_120a_ejection_default/short;AIM-120A
+weapons/us_aim_120b_ejection_default;AIM-120B AMRAAM air-to-air missiles
+weapons/us_aim_120b_ejection_default/short;AIM-120B
+weapons/us_aim_120b_ejection;AIM-120B AMRAAM air-to-air missiles
+weapons/us_aim_120b_ejection/short;AIM-120B
 weapons/us_aim_120c_5_ejection;AIM-120C-5 AMRAAM air-to-air missiles
 weapons/us_aim_120c_5_ejection/short;AIM-120C-5
+weapons/us_aim_120c_5_ejection_default;AIM-120C-5 AMRAAM air-to-air missiles
+weapons/us_aim_120c_5_ejection_default/short;AIM-120C-5
+weapons/us_aim_120b_ejection_default_switzerland;Flz Lwl LL 97 AMRAAM air-to-air missiles
+weapons/us_aim_120b_ejection_default_switzerland/short;Flz Lwl LL 97 AMRAAM
+weapons/us_aim_120c_5_ejection_default_switzerland;Flz Lwl LL 97 AMRAAM 120C-5 air-to-air missiles
+weapons/us_aim_120c_5_ejection_default_switzerland/short;Flz Lwl LL 97 AMRAAM 120C-5
 weapons/us_aim_120d_ejection;AIM-120D AMRAAM air-to-air missiles
 weapons/us_aim_120d_ejection/short;AIM-120D
-weapons/us_aim_120d_default_ejection;AIM-120D AMRAAM air-to-air missiles
-weapons/us_aim_120d_default_ejection/short;AIM-120D
+weapons/us_aim_120d_ejection_default;AIM-120D AMRAAM air-to-air missiles
+weapons/us_aim_120d_ejection_default/short;AIM-120D
 weapons/il_python_3;Python 3 air-to-air missiles
 weapons/il_python_3/short;Python 3
 weapons/il_python_3_default;Python 3 air-to-air missiles
@@ -63,6 +81,8 @@ weapons/il_python_5;Python 5 air-to-air missiles
 weapons/il_python_5/short;Python 5
 weapons/il_python_5_default;Python 5 air-to-air missiles
 weapons/il_python_5_default/short;Python 5
+weapons/il_derby_ejection;Derby air-to-air missiles
+weapons/il_derby_ejection/short;Derby
 us_aim9x_sidewinder;AIM-9X
 us_aim9x_block_2_sidewinder;AIM-9X-2
 weapons/su_r_74m;R-74M air-to-air missiles
@@ -101,8 +121,12 @@ weapons/swd_rb98;RB 98 air-to-air missiles
 weapons/swd_rb98/short;RB 98
 weapons/swd_rb98_default;RB 98 air-to-air missiles
 weapons/swd_rb98_default/short;RB 98
+weapons/fr_mica_em_ejection;MICA-EM air-to-air missiles
+weapons/fr_mica_em_ejection/short;MICA-EM
 weapons/fr_mica_ir;MICA-IR air-to-air missiles
+weapons/fr_mica_ir_ejection;MICA-IR air-to-air missiles
 weapons/fr_mica_ir/short;MICA-IR
+weapons/fr_mica_ir_ejection/short;MICA-IR
 weapons/fr_mica_ir_default;MICA-IR air-to-air missiles
 weapons/fr_mica_ir_default/short;MICA-IR
 weapons/cn_pl10;PL-10 air-to-air missiles
@@ -115,12 +139,12 @@ weapons/cn_pl12a_ejection;PL-12A air-to-air missiles
 weapons/cn_pl12a_ejection/short;PL-12A
 weapons/cn_pl12a_ejection_default;PL-12A air-to-air missiles
 weapons/cn_pl12a_ejection_default/short;PL-12A
-weapons/cn_pl12a_foldable_ejection;PL-12A air-to-air missiles
-weapons/cn_pl12a_foldable_ejection_default;PL-12A air-to-air missiles
-weapons/cn_pl12a_foldable_ejection/short;PL-12A
-weapons/cn_pl12a_foldable_ejection_default/short;PL-12A
+weapons/jp_aam4_ejection;AAM-4 air-to-air missiles
+weapons/jp_aam4_ejection/short;AAM-4
 weapons/ch_gb6a_cluster;GB6A cluster missile
 weapons/ch_gb6a_cluster/short;GB6A
+weapons/ch_gb6a_penetration;GB6A penetrating warhead missile
+weapons/ch_gb6a_penetration/short;GB6A
 weapons/75mm_admag_user_cannon;75 mm ADMAG cannon
 weapons/125mm_2A46_M1_T_80BVMRM_user_cannon;125 mm 2A46M-4 cannon
 weapons/us_533mm_21in_mark14_mod3_torpedo;533 mm Mk.14 mod.3 torpedo

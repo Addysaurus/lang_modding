@@ -160,6 +160,10 @@ loading_bg/login_layer_germ_leopard_2a8;Leopard 2A8
 loading_bg/login_layer_f_15ex;F-15EX
 loading_bg/login_layer_aw_249_pre_serie;AW249 Fenice
 loading_bg/login_layer_btr_90_2004;BTR-90
+loading_bg/login_layer_f_35a;F-35A
+loading_bg/login_layer_su_35s;Su-35S
+loading_bg/login_layer_j_35;J-35
+loading_bg/login_layer_new_year_action_movie;New Year Action Movie
 armor_class/electric_engine;Electric motor
 armor_class/hydroplane_gear;Hydroplane
 eula/textMissing;The license agreement text is missing from this copy of the game. Update the game to read it here.
@@ -169,6 +173,8 @@ Inside, you'll be able to:
 - Walk among military vehicles and examine their weapons up close.
 - Check out technical details and specifications of the exhibits.
 - Purchase vehicles to add to your hangar."
+msg/suggestion_visit_showroom/low_quality;Vehicles are now shown with reduced textures. You can download high quality textures and restart the client, or visit the center in the current mode.
+msg/suggestion_visit_showroom/low_quality_console;Vehicles are now shown with reduced textures. High quality textures will be available after the download is complete and the game is restarted.
 mainmenu/btnHideCard;Hide card
 mainmenu/btnShowCard;Show card
 profile_header_panzerjager_panther_g2/name;Jagdpanther G2
@@ -186,6 +192,7 @@ frame_mistel/name;Mistletoe
 frame_ghosts/name;Haunted lands
 frame_flame/name;Flame
 anim_frame_twinkling_string_lights/name;Sparkling garland
+frame_film_tape/name;Film Strip
 msg/guest_login_disabled;Guest account login is disabled. Please use other login methods.
 hints/inf_counterattack/stage_1_desc;"Stage 1:
 The attacking team must capture as many enemy Strongpoints as possible in sequence within the allotted time. Capturing the first and second Strongpoints grants additional time."
@@ -193,3 +200,34 @@ hints/inf_counterattack/stage_2_desc;"Stage 2:
 The defense launches a series of counterattacks to retake the lost Strongpoints. They are given the same amount of time that the attackers spent on the entire first phase."
 hints/inf_counterattack/attackers_victory_desc;Attack Victory: Hold at least one captured Strongpoint against an enemy counterattack.
 hints/inf_counterattack/defense_victory_desc;Defense Victory: Prevent the enemy from capturing any Strongpoints, or recapture all Strongpoints lost in Phase 1.
+hints/inf_confrontation/stage_header_desc;"CONFRONTATION:
+A battle for control of bases across a large map."
+hints/inf_confrontation/stage_action_1_desc;"Capture one of the enemy rear bases to strike their HQ and win.
+The HQ itself cannot be captured."
+hints/inf_confrontation/stage_action_2_desc;Maintain supply lines so that your bases generate supplies.
+hints/inf_confrontation/stage_action_3_desc;Earn spawn points for your actions during the battle.
+hints/inf_confrontation/stage_note_1_desc;"Respawning costs spawn points and supplies. Spawn points are personal
+to each player, supplies are shared by the whole team."
+hints/inf_confrontation/stage_note_2_desc;"A base cut off from the HQ generates no supplies.
+Restore its link to the HQ to resume generation."
+hints/inf_confrontation/stage_note_3_desc;"If a base runs short of supplies for respawning, bring more in
+by truck from another base.
+The HQ is the best place to pick up from."
+hints/inf_confrontation/stage_winner_desc;"The winner is the side that strikes the enemy HQ, or holds
+more bases when the battle ends."
+hints/inf_confrontation/map_note_1;"Garrison positions at a
+strongpoint (G SP-1)."
+hints/inf_confrontation/map_note_2;"Settlement G divided
+into sectors."
+hints/inf_confrontation/capzone_note_1;"Sector capture progress and infantry
+superiority in it."
+hints/inf_confrontation/capzone_note_2;"A sector can be captured only if it is
+adjacent to an allied sector or strongpoint."
+hints/inf_confrontation/capzone_note_3;"Base = 2 strongpoints (SP)
++ 1 settlement."
+hints/inf_confrontation/vehicle_note_1;"Use the terminal to call in vehicles for spawn points.
+* SUV
+* Supply truck
+* APC - mobile spawn point"
+hints/inf_confrontation/vehicle_note_2;"Earn spawn points for your actions during the battle
+(combat, capturing bases, logistics)."

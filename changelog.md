@@ -24,6 +24,7 @@ All dates are listed in DD-MM-YYYY format.
 ### Vehicles:
 - All American **F/A-18**s have been adjusted to **FA-18** to match the mission design series (MDS) in accordance with AF 16-401 and DoD 4120.15-L. Yes this is absolutely gross, but this is technically official, manuals just follow a different standard. We have introduced a new package to return the F/A-18 names for those who want them.
 - Added the missing pennant number to **Le Hardi**.
+- Added the missing YuRom project name to the **J-22M1A**.
 - Corrected the **MiG-29KR** to the **MiG-29K**.
 - Corrected the **MiG-35S** to the **MiG-35**.
 - Specified more ahistorical modifications for vehicles.
@@ -32,13 +33,17 @@ All dates are listed in DD-MM-YYYY format.
 - Another round of a lot of manufacturer updates.
 - Corrected the spacing of the manufacturers of the **DB-LK**'s and **Ar-2**'s manufacturers to not go over the edge.
 - Adjusted the **61TK (C) (13 Sen-3)** to use the Japanese comma in the Japanese package.
+- Updated the formatting of the **B-52H-140-BW (1979)**'s statcard modification formatting.
 
 ### Infantry:
 - Updated for the last infantry test (this is insanely late by over a month, but I did it, it adds a bunch of new guns anyway).
 - Reworked the formats of a bunch of earlier Russian guns to align with an older format used during their service.
 
 ### Weaponry:
+- **KOŠAVA 3 TM** → **Košava 3 TM**.
 - Updated the transliteration of the **Yāsir** rocket to **Yāser**.
+- Updated the transliteration of the Russian **2A46** series guns.
+- Updated the transliteration of the Russian **UMPK** bombs.
 
 ### Engines:
 - Updated the **DB 605 AM** engine.

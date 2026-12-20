@@ -189,6 +189,7 @@ weapons/406mm_52_skc_34_naval_user_cannon;41cm Schnelladekanone C/34
 weapons/germ_406mm_skc34;41cm Schnelladekanone C/34
 
 //USSR GUNS
+weapons/7_62mm_dt_aero_user_machinegun;56-P-322 | 7,62-mm pulyemyet D'ekt'aryeva tankovyj
 weapons/gun_pk3l;6P6 | PK
 weapons/gun_pk3/shortl;PK
 weapons/cannon_am23_tu_95_turret;9-A-037 | 23-mm sistyema oboronityel'nogo pušyečnogo vooružyeniâ PV-23-Tu-95
@@ -511,6 +512,7 @@ weapons/120mm_IMI_MG253_user_cannon;Tutaḥ 120 mm Reti'ah 'Arukah MG253
 406mm_spgr_l_48;41cm Spr.Gr. L/4,8 m.Hb. (Kpf.Z.)
 
 //USSR AMMUNITION
+7_62mm_DT_aero/name;7,62 B-30 gl / 7,62 B-32 gl
 i_ball_mdz/name;Immediate-action incendiary bullet
 i_ball_mdz/name/short;IAI
 ap_i_t_ball_bzt_44/name;BZT-44 Armor-piercing incendiary tracer bullet
@@ -1085,20 +1087,20 @@ weapons/us_aim7e_sparrow;Air-Launched, Intercept-Aerial, Guided Missile, AIM-7E 
 weapons/us_aim7e_sparrow/short;AIM-7E
 weapons/us_aim7e2_sparrow;Air-Launched, Intercept-Aerial, Guided Missile, AIM-7E-2 Sparrow
 weapons/us_aim7e2_sparrow/short;AIM-7E-2
+weapons/us_aim7e2_dogfight_sparrow;Air-Launched, Intercept-Aerial, Guided Missile, AIM-7E-2 Sparrow
+weapons/us_aim7e2_dogfight_sparrow/short;AIM-7E-2
 weapons/us_aim7f_sparrow;Air-Launched, Intercept-Aerial, Guided Missile, AIM-7F Sparrow
 weapons/us_aim7f_sparrow/short;AIM-7F
 weapons/us_aim7f_sparrow_default;Air-Launched, Intercept-Aerial, Guided Missile, AIM-7F Sparrow
 weapons/us_aim7f_sparrow_default/short;AIM-7F
 weapons/us_aim7f_sparrow_fa_18;Air-Launched, Intercept-Aerial, Guided Missile, AIM-7F Sparrow
 weapons/us_aim7f_sparrow_fa_18/short;AIM-7F
+weapons/us_aim7f_sparrow_f_14;Air-Launched, Intercept-Aerial, Guided Missile, AIM-7F Sparrow
+weapons/us_aim7f_sparrow_f_14/short;AIM-7F
 weapons/us_aim7m_sparrow_fa_18;Air-Launched, Intercept-Aerial, Guided Missile, AIM-7M Sparrow
 weapons/us_aim7m_sparrow_fa_18/short;AIM-7M
 weapons/us_aim7m_sparrow;Air-Launched, Intercept-Aerial, Guided Missile, AIM-7M Sparrow
 weapons/us_aim7m_sparrow/short;AIM-7M
-weapons/us_aim7e2_dogfight_sparrow;Air-Launched, Intercept-Aerial, Guided Missile, AIM-7E-2 Sparrow
-weapons/us_aim7e2_dogfight_sparrow/short;AIM-7E-2
-weapons/us_aim7f_sparrow_f_14;Air-Launched, Intercept-Aerial, Guided Missile, AIM-7F Sparrow
-weapons/us_aim7f_sparrow_f_14/short;AIM-7F
 weapons/us_aim7m_sparrow_f_14;Air-Launched, Intercept-Aerial, Guided Missile, AIM-7M Sparrow
 weapons/us_aim7m_sparrow_f_14/short;AIM-7M
 weapons/us_aim7m_sparrow_f_15;Air-Launched, Intercept-Aerial, Guided Missile, AIM-7M Sparrow
@@ -1109,6 +1111,10 @@ weapons/us_aim7m_sparrow_f_16;Air-Launched, Intercept-Aerial, Guided Missile, AI
 weapons/us_aim7m_sparrow_f_16/short;AIM-7M
 weapons/us_aim7m_sparrow_f_16_default;Air-Launched, Intercept-Aerial, Guided Missile, AIM-7M Sparrow
 weapons/us_aim7m_sparrow_f_16_default/short;AIM-7M
+weapons/us_aim7m_sparrow_f_15_ejection;Air-Launched, Intercept-Aerial, Guided Missile, AIM-7M Sparrow
+weapons/us_aim7m_sparrow_f_15_ejection/short;AIM-7M
+weapons/us_aim7m_sparrow_f_15_ejection_default;Air-Launched, Intercept-Aerial, Guided Missile, AIM-7M Sparrow
+weapons/us_aim7m_sparrow_f_15_ejection_default/short;AIM-7M
 weapons/us_aim7p_sparrow_fa_18;Air-Launched, Intercept-Aerial, Guided Missile, AIM-7P-2 Sparrow
 weapons/us_aim7p_sparrow_fa_18/short;AIM-7P-2
 weapons/us_aim7p_sparrow_fa_18_default;Air-Launched, Intercept-Aerial, Guided Missile, AIM-7P-2 Sparrow
@@ -1527,6 +1533,20 @@ weapons/ir_bina;Bīnā
 weapons/ir_bina/short;Bīnā
 
 //UK MISSILES
+weapons/uk_skyflash_aim_7;Skyflash
+weapons/uk_skyflash_aim_7/short;Skyflash
+weapons/uk_skyflash_aim_7_dogfight;Skyflash
+weapons/uk_skyflash_aim_7_dogfight/short;Skyflash
+weapons/uk_skyflash_aim_7_dogfight_tornado;Skyflash
+weapons/uk_skyflash_aim_7_dogfight_tornado/short;Skyflash
+weapons/uk_skyflash_aim_7_dogfight_tornado_default;Skyflash
+weapons/uk_skyflash_aim_7_dogfight_tornado_default/short;Skyflash
+weapons/uk_skyflash_aim_7_dogfight_tornado_ejection;Skyflash
+weapons/uk_skyflash_aim_7_dogfight_tornado_ejection/short;Skyflash
+weapons/uk_skyflash_aim_7_dogfight_tornado_ejection_default;Skyflash
+weapons/uk_skyflash_aim_7_dogfight_tornado_ejection_default/short;Skyflash
+weapons/uk_skyflash_temp;Skyflash SuperTEMP
+weapons/uk_skyflash_temp/short;Skyflash SuperTEMP
 weapons/uk_aim132_asraam;Advanced Short Range Air-to-Air Missile Block 2
 weapons/uk_aim132_asraam/short;ASRAAM Block 2
 weapons/uk_aim132_asraam_default;Advanced Short Range Air-to-Air Missile Block 2
@@ -5579,16 +5599,6 @@ weapons/flare_launcher_jet/short;Flares
 flare_launcher;Flares
 weapons/fr_sneb_type23_TDA;68 mm TDA rocket
 weapons/fr_sneb_type23_TDA/short;TDA 68 mm
-weapons/uk_skyflash_aim_7;Skyflash
-weapons/uk_skyflash_aim_7/short;Skyflash
-weapons/uk_skyflash_aim_7_dogfight;Skyflash
-weapons/uk_skyflash_aim_7_dogfight/short;Skyflash
-weapons/uk_skyflash_aim_7_dogfight_tornado;Skyflash
-weapons/uk_skyflash_aim_7_dogfight_tornado/short;Skyflash
-weapons/uk_skyflash_aim_7_dogfight_tornado_default;Skyflash
-weapons/uk_skyflash_aim_7_dogfight_tornado_default/short;Skyflash
-weapons/uk_skyflash_temp;Skyflash SuperTEMP
-weapons/uk_skyflash_temp/short;Skyflash SuperTEMP
 weapons/swd_rb71;robot 71
 weapons/swd_rb71/short;rb 71
 weapons/swd_rb71_default;robot 71

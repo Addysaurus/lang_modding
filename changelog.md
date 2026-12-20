@@ -30,6 +30,7 @@ All dates are listed in DD-MM-YYYY format.
 - Specified more ahistorical modifications for vehicles.
 - Updated the class name of **Lyokh'k'ij** to also be **Lyokh'k'ij** instead of **V'ifor**.
 - Updated the manufacturer name of the **VBCI MK2 (MCT30)**
+- Updated the manufacturer and modifications of the **Typhoon F.G.R. Mk. 4 (ZK355)** to specify that BAE Systems MAI in Wharton modified it.
 - Another round of a lot of manufacturer updates.
 - Corrected the spacing of the manufacturers of the **DB-LK**'s and **Ar-2**'s manufacturers to not go over the edge.
 - Adjusted the **61TK (C) (13 Sen-3)** to use the Japanese comma in the Japanese package.

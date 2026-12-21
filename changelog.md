@@ -2,24 +2,11 @@
 
 In this document you will find the changelog for this mod documenting every change made in every version. This changelog was started with version 1.08.58, but will be retroactively updated for older versions of the mod, starting with version 1.06.04 since 1.06.03 is the first version to be committed to GitHub and thus differences can only be documented from 1.06.04.
 
-In the case of a weapon name changing, that change will not be listed in the modifications section. Instead, it will be listed in the weapons section with a note saying the modification name was changed accordingly, unless there is a reason for the modification's name to be different, in which case a seperate entry will exist in the modifications section.
-
-In the case of a weapon being renamed in the same patch that its weight or caliber and weapon type tags are added, the list of tag changes will use the renamed version of the weapon.
-
-Some terminology for this changelog:
-- Short name: The name that appears for the vehicle card in the tech tree and lineup.
-- Statcad name/long name: The name that appears on the statcard or as the longer version of a weapon's name.
-- Mid distance name: The name that appears at medium distances from a vehicle.
-- Long distance name: The name that appears at long distances from a vehicle.
-- Caliber/mass tag: Yellow colored text in front of a weapon's long name denoting its caliber or mass, depending on what is appropriate for the weapon type.
-- Type tag: Orange colored text at the end of a weapon's long name denoting the type of weapon in abbreviations.
-- Report: A bug report for the mod on the GitHub that is responsible for the listed change.
-- Reported: A bug report for the mod that is responsible for the listed change, but is not on the GitHub and was reported through means such as a DM.
-
 All dates are listed in DD-MM-YYYY format.
 
 ## 1.20.01 - UNRELEASED
-- Updated for the "Spectre 35" major update and the "Dragon Tank" event.
+- Updated for the "Spectre 35" major update.
+- Updated for the "Dragon Tank" and "New Year Action Movie" events.
 
 ### Vehicles:
 - All American **F/A-18**s have been adjusted to **FA-18** to match the mission design series (MDS) in accordance with AF 16-401 and DoD 4120.15-L. Yes this is absolutely gross, but this is technically official, manuals just follow a different standard. We have introduced a new package to return the F/A-18 names for those who want them.

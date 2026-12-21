@@ -896,6 +896,8 @@ weapons/cn_ls_500j;K/YJG500 Xíng 500 Gōngjīn Jīguāng Zhìdao Zhàdàn
 weapons/cn_ls_500j/short;K/YJG500
 weapons/ch_gb6a_cluster;GB500C Xíng 500 Gōngjīn Dònglì Zēng Chéng Hángkōng Bù Chè Wuqì | GB6A Xíng 500 Gōngjīn Dònglì Zēng Chéng Hángkōng Bù Chè Wuqì
 weapons/ch_gb6a_cluster/short;GB6A
+weapons/ch_gb6a_penetration;GB500C Xíng 500 Gōngjīn Dònglì Zēng Chéng Hángkōng Bù Chè Wuqì | GB6A Xíng 500 Gōngjīn Dònglì Zēng Chéng Hángkōng Bù Chè Wuqì (penetrating warhead)
+weapons/ch_gb6a_penetration/short;GB6A (penetrating)
 weapons/cn_ls_1000j;GB1000 Xíng 1000 Gōngjīn Jīguāng Wèixīng Zhìdao Zhàdàn
 weapons/cn_ls_1000j/short;GB1000
 weapons/cn_gp_1500_2;1500 Gōngjīn 2 Xíng Hángkōng Bàopò Zhàdàn
@@ -983,6 +985,7 @@ weapons/pucara_jato_3;Sistema de suspensión y encendido J.A.T.O.
 weapons/pucara_jato_3/short;J.A.T.O.
 
 //USSR ROCKETS
+weapons/82mm_m8_launcher_nkl_26_user_cannon;2-RU-325U | Rak'etnoye orud'iye RO-82
 weapons/57mm_s_5kp;9-A-608 | Nyeupravlyayemaya av'iatsionnaya rak'eta S-5KP
 weapons/57mm_s_5kp/short;S-5KP
 weapons/57mm_ub_16_user_cannon;Univ'ersal'nyj blok UB-16-57UMP
@@ -1280,6 +1283,8 @@ weapons/us_agm_84d;Air-Launched, Surface-Attack, Guided Missile, AGM-84D-1 Harpo
 weapons/us_agm_84d/short;AGM-84D-1
 weapons/us_agm_84h_slam_er;Air-Launched, Surface-Attack, Guided Missile, AGM-84H-1 Standoff Land Attack Missile Expanded Response
 weapons/us_agm_84h_slam_er/short;AGM-84H-1
+weapons/343mm_rgm_84d;Ship-Launched, Surface-Attack, Guided Missile, RGM-84D-1 Harpoon
+weapons/343mm_rgm_84d/short;RGM-84D-1
 weapons/us_agm_88a;Air-Launched, Surface-Attack, Guided Missile, AGM-88A High-Speed Anti-Radiation Missile
 weapons/us_agm_88a/short;AGM-88A
 weapons/us_agm_88c;Air-Launched, Surface-Attack, Guided Missile, AGM-88C High-Speed Anti-Radiation Missile
@@ -1487,6 +1492,14 @@ weapons/su_kh_59mk;"izd. D-9MK | Upravlâyemaâ rakyeta Kh-59MK ""Ovod-MK"""
 weapons/su_kh_59mk/short;Kh-59MK
 weapons/su_kh_59mke;"izd. D-9MKÈ | Upravlâyemaâ rakyeta Kh-59MKÈ ""Ovod-MKÈ"""
 weapons/su_kh_59mke/short;Kh-59MKÈ
+weapons/su_kh_59mk2;"izd. D-9MK2 | Av'iatsionnaya upravlyayemaya rak'eta Kh-59MK2 ""Ovot-MK2"""
+weapons/su_kh_59mk2/short;Kh-59MK2
+weapons/su_kh_59mk2_cluster;"izd. D-9MK2 | Av'iatsionnaya upravlyayemaya rak'eta Kh-59MK2 ""Ovot-MK2"" (4-kg sharikovaya oskolochnaya av'iatsionnaya bomba ShOAB-4)"
+weapons/su_kh_59mk2_cluster/short;Kh-59MK2 (ShOAB-4)
+weapons/su_kh_69;Av'iatsionnaya upravlyayemaya rak'eta Kh-69
+weapons/su_kh_69/short;Kh-69
+weapons/su_kh_69_cluster;Av'iatsionnaya upravlyayemaya rak'eta Kh-69 (4-kg sharikovaya oskolochnaya av'iatsionnaya bomba ShOAB-4)
+weapons/su_kh_69_cluster/short;Kh-69 (ShOAB-4)
 weapons/rs_salgr_m_16d;Vođena raketa vazduh-zemlja M-16D
 weapons/rs_salgr_m_16d/short;M-16D
 weapons/rs_grom;Vođena raketa vazduh-zemlja GROM
@@ -1637,7 +1650,7 @@ weapons/su_pl5b;PL5B | K/AKK5B Kōng Kōng Daodàn
 weapons/su_pl5b/short;K/AKK5B
 weapons/su_pl5b_default;PL5B | K/AKK5B Kōng Kōng Daodàn
 weapons/su_pl5b_default/short;K/AKK5B
-weapons/su_pl5c;PL5C | K/AKK5C空空导弹
+weapons/su_pl5c;PL5C | K/AKK5C Kōng Kōng Daodàn
 weapons/su_pl5c/short;K/AKK5C
 weapons/su_pl5c_default;PL5C | K/AKK5C Kōng Kōng Daodàn
 weapons/su_pl5c_default/short;K/AKK5C

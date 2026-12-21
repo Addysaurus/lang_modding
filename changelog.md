@@ -35,6 +35,7 @@ All dates are listed in DD-MM-YYYY format.
 - Corrected the spacing of the manufacturers of the **DB-LK**'s and **Ar-2**'s manufacturers to not go over the edge.
 - Adjusted the **61TK (C) (13 Sen-3)** to use the Japanese comma in the Japanese package.
 - Updated the formatting of the **B-52H-140-BW (1979)**'s statcard modification formatting.
+- **P113H 380 (NASAMS 3)** → **P113 H 380 (NASAMS MML)**.
 
 ### Infantry:
 - Updated for the last infantry test (this is insanely late by over a month, but I did it, it adds a bunch of new guns anyway).
@@ -45,6 +46,7 @@ All dates are listed in DD-MM-YYYY format.
 - Updated the transliteration of the **Yāsir** rocket to **Yāser**.
 - Updated the transliteration of the Russian **2A46** series guns.
 - Updated the transliteration of the Russian **UMPK** bombs.
+- Corrected the K/AKK5C accidentally being in Mandarin in the base mod.
 
 ### Engines:
 - Updated the **DB 605 AM** engine.

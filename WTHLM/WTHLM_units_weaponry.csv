@@ -947,8 +947,6 @@ weapons/swd_600kg_minb_m50/short;500 kg mb m/50
 
 //UNCATEGORIZED BOMBS
 
-//MINES
-
 //USA ROCKETS
 weapons/us_2_75_in_ffar_mighty_mouse;Rocket Motor, 2.75-inch FFAR Mk 4
 weapons/us_2_75_in_ffar_mighty_mouse/short;2.75-inch FFAR Mk 4
@@ -1241,7 +1239,7 @@ weapons/us_aim_120d_ejection_default;Air-Launched, Intercept-Aerial, Guided Miss
 weapons/us_aim_120d_ejection_default/short;AIM-120D
 weapons/178mm_sl_amraam_user_cannon;Surface-Launched Advanced Medium-Range Air-to-Air Missile (AIM-120C-7)
 weapons/127mm_aim_9x_user_cannon;Surface-Launched Advanced Medium-Range Air-to-Air Missile (AIM-9X-2)
-weapons/178mm_nasams_user_cannon;Norwegian Advanced Surface-to-Air Missile System 3
+weapons/178mm_nasams_user_cannon;NASAMS Multi-Missile Launcher
 us_amraam_er;AMRAAM-ER
 weapons/us_AGM_22;Air-Launched, Surface-Attack, Guided Missile, AGM-22
 weapons/us_AGM_22/short;AGM-22
@@ -1285,6 +1283,8 @@ weapons/us_agm_84h_slam_er;Air-Launched, Surface-Attack, Guided Missile, AGM-84H
 weapons/us_agm_84h_slam_er/short;AGM-84H-1
 weapons/343mm_rgm_84d;Ship-Launched, Surface-Attack, Guided Missile, RGM-84D-1 Harpoon
 weapons/343mm_rgm_84d/short;RGM-84D-1
+weapons/343mm_rgm_84d_rocket_launcher;Guided Missile Launching System, Mk 141
+weapons/343mm_rgm_84d_rocket_launcher/short;Mk 141
 weapons/us_agm_88a;Air-Launched, Surface-Attack, Guided Missile, AGM-88A High-Speed Anti-Radiation Missile
 weapons/us_agm_88a/short;AGM-88A
 weapons/us_agm_88c;Air-Launched, Surface-Attack, Guided Missile, AGM-88C High-Speed Anti-Radiation Missile
@@ -1540,6 +1540,15 @@ weapons/300mm_9k58_rocket_launcher/short;9P614
 300mm_9m55f;9M55F
 920mm_9m723;9M723
 500mm_9m729;9M729
+760mm_4k40;P-15M
+weapons/760mm_4k40_rubezh_rocket_launcher;Transportno-puskovoj kont'ejnyer KT-161
+weapons/760mm_4k40_rubezh_rocket_launcher/short;KT-161
+weapons/420mm_3m24;izd. 2-78 | 3M-24 | Prot'ivokorab'el'naya upravlyayemaya rak'eta Kh-35
+weapons/420mm_3m24/short;Kh-35
+420mm_3m24;Kh-35
+weapons/420mm_3k60_bal_rocket_launcher;Transportno-puskovoj kont'ejnyer 3S-34
+weapons/420mm_3k60_bal_rocket_launcher/short;3S-34
+880mm_8k14;R-17
 weapons/ir_fatter;Fāṭer
 weapons/ir_fatter/short;Fāṭer
 weapons/ir_bina;Bīnā
@@ -1928,11 +1937,17 @@ weapons/spike_nlos_wo_mitl/short;Spike NLOS 5 (w/o MITL)
 //UNCATEGORIZED MISSILES
 
 //USA TORPEDOES & DEPTH CHARGES
-weapons/us_533mm_21in_bliss_leavitt_mk9_torpedo;Torpedo, Mk 9 Mod 1
+weapons/us_533mm_21in_bliss_leavitt_mk9_torpedo;"Torpedo, 21"", Mk 9 Mod 1"
 weapons/us_533mm_21in_bliss_leavitt_mk9_torpedo/short;Mk 9 Mod 1
-weapons/de_533mm_mk35_torpedo;Torpedo, Mk 35 Mod 0
+weapons/us_533mm_21in_mark14_mod3_torpedo;"Torpedo, 21"", Mk 14 Mod 3"
+weapons/us_533mm_21in_mark14_mod3_torpedo/short;Mk 14 Mod 3
+weapons/us_533mm_21in_mark16_mod1_torpedo;"Torpedo, 21"", Mk 16 Mod 1"
+weapons/us_533mm_21in_mark16_mod1_torpedo/short;Mk 16 Mod 1
+weapons/us_483mm_19in_mk32_torpedo;"Torpedo, 19"", Mk 32 Mod 2"
+weapons/us_483mm_19in_mk32_torpedo/short;Mk 32 Mod 2
+weapons/de_533mm_mk35_torpedo;"Torpedo, 21"", Mk 35 Mod 0"
 weapons/de_533mm_mk35_torpedo/short;Mk 35 Mod 0
-weapons/us_533mm_21in_mark35_torpedo;Torpedo, Mk 35 Mod 0
+weapons/us_533mm_21in_mark35_torpedo;"Torpedo, 21"", Mk 35 Mod 0"
 weapons/us_533mm_21in_mark35_torpedo/short;Mk 35 Mod 0
 
 //GERMANY TORPEDOES & DEPTH CHARGES
@@ -1980,6 +1995,30 @@ weapons/swd_m41_torpedo/short;45 cm torp m/41
 //ISRAEL TORPEDOES & DEPTH CHARGES
 
 //UNCATEGORIZED TORPEDOES & DEPTH CHARGES
+
+//USA MINES
+weapons/us_mine_mk10_mod3;Mine, Mk 10 Mod 3
+weapons/us_mine_mk10_mod3/short;Mk 10 Mod 3
+
+//GERMANY MINES
+
+//USSR MINES
+
+//UK MINES
+
+//JAPAN MINES
+
+//CHINA MINES
+
+//ITALY MINES
+
+//FRANCE MINES
+
+//SWEDEN MINES
+
+//ISRAEL MINES
+
+//UNCATEGORIZED MINES
 
 //USA FUEL TANKS
 weapons/us_100gal_drop_tank_1;Tank - 100 Gallon Droppable Fuel

@@ -213,6 +213,11 @@ modification/cn_ls_1000j/desc;"Loadout unlocked:
 • Pylon:
   • 1090 kg <color=@userlogColoredText>GB1000型1000公斤激光卫星制导炸弹</color> <color=#ff6f00>BMB-LG/GNSS</color>"
 
+modification/ch_gb6a;GB6A
+modification/ch_gb6a/desc;"Loadout unlocked:
+• <color=@userlogColoredText>GDJ-6型导弹武器挂架</color>, <color=@userlogColoredText>GDJ-49B</color>:
+  • {unlockWeapons}"
+
 //ROCKETS
 modification/j_7_hf5;S-5K
 modification/j_7_hf5/desc;"Loadout unlocked:
@@ -317,15 +322,21 @@ modification/cn_pl8/desc;"Loadout unlocked:
 modification/cn_pl8b;K/AKK8B
 modification/cn_pl8b/desc;"Loadout unlocked:
 • J10A, J10CE:
-  • <color=@userlogColoredText>PF95W空空导弹发射装置</color> missile launcher on <color=@userlogColoredText>GDJ-1</color> pylon:
+  • <color=@userlogColoredText>PF95W空空导弹发射装置</color> missile launcher on <color=@userlogColoredText>GDJ-1B型导弹武器挂架</color> pylon:
     • <color=@userlogColoredText>K/AKK8B空空导弹</color> <color=#ff6f00>AAM-IR</color>
-  • <color=@userlogColoredText>PF95W空空导弹发射装置</color> missile launcher on <color=@userlogColoredText>GDJ-6</color> pylon:
+  • <color=@userlogColoredText>PF95W空空导弹发射装置</color> missile launcher on <color=@userlogColoredText>GDJ-6型导弹武器挂架</color> pylon:
     • <color=@userlogColoredText>K/AKK8B空空导弹</color> <color=#ff6f00>AAM-IR</color>
 • J11B, ␗ 苏30MKK:
   • <color=@userlogColoredText>PF8KZ空空导弹发射装置</color> missile launcher:
     • <color=@userlogColoredText>K/AKK8B空空导弹</color> <color=#ff6f00>AAM-IR</color>
   • <color=@userlogColoredText>PF10X空空导弹发射装置</color> missile launcher:
     • <color=@userlogColoredText>K/AKK8B空空导弹</color> <color=#ff6f00>AAM-IR</color>"
+
+modification/cn_pl10;PL10E
+modification/cn_pl10/desc;"Loadout unlocked:
+• <color=@userlogColoredText>GDJ-1B型导弹武器挂架</color>, <color=@userlogColoredText>GDJ-6型导弹武器挂架</color>:
+  • <color=@userlogColoredText>PF8KZ空空导弹发射装置</color>, <color=@userlogColoredText>PF10X空空导弹发射装置</color>, <color=@userlogColoredText>PF95W空空导弹发射装置</color>:
+    • {unlockWeapons}"
 
 modification/cn_pl12;SD10A
 modification/cn_pl12/desc;"Loadout unlocked:

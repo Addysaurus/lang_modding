@@ -6,11 +6,13 @@ All dates are listed in DD-MM-YYYY format.
 
 ## 1.20.01 - UNRELEASED
 - Updated for the "Spectre 35" major update.
-- Updated for the "Dragon Tank" and "New Year Action Movie" events.
+- Updated for the "Dragon Tank", "New Year Action Movie", and "New Year Aerosledge" events.
 
 ### Vehicles:
 - All American **F/A-18**s have been adjusted to **FA-18** to match the mission design series (MDS) in accordance with AF 16-401 and DoD 4120.15-L. Yes this is absolutely gross, but this is technically official, manuals just follow a different standard. We have introduced a new package to return the F/A-18 names for those who want them.
 - Reworked the launchers for the NASAMS 3.
+- Reworked the Pakistani **T-80UD**.
+- Reworked the **Al-Khalid-I** (the official Pakistani standard appears to be to write everything in English).
 - Added the missing pennant number to **Le Hardi**.
 - Added the missing YuRom project name to the **J-22M1A**.
 - Corrected the **MiG-29KR** to the **MiG-29K**.
@@ -23,7 +25,8 @@ All dates are listed in DD-MM-YYYY format.
 - Corrected the spacing of the manufacturers of the **DB-LK**'s and **Ar-2**'s manufacturers to not go over the edge.
 - Adjusted the **61TK (C) (13 Sen-3)** to use the Japanese comma in the Japanese package.
 - Updated the formatting of the **B-52H-140-BW (1979)**'s statcard modification formatting.
-- Corrected **HMS MTB 460** to be HMCS because it is Canandian ([report]()).
+- Corrected **HMS MTB 460** to be HMCS because it is Canandian ([report](https://github.com/Addysaurus/lang_modding/issues/200)).
+- Corrected the Ob"yekt desigantion of the **T-55AD-1** to **Ob"yekt 155AMD-1**.
 
 ### Infantry:
 - Updated for the last infantry test (this is insanely late by over a month, but I did it, it adds a bunch of new guns anyway).

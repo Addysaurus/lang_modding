@@ -1,7 +1,45 @@
 <ID|readonly|noverify>;<English>
+//GUNS
+
+//AMMUNITION
+
+//BOMBS
+modification/ir_yasin;نیسای
+modification/ir_yasin/desc;"Loadout unlocked:
+•  <color=@userlogColoredText>BD3-57MT</color>:
+  •  {unlockWeapons}"
+
+//ROCKETS
+modification/ir_fadak_1;١-کدف
+modification/ir_fadak_1/desc;"Loadout unlocked:
+• <color=@userlogColoredText>BD3-57MT</color>:
+  • <color=@userlogColoredText>B-8M1</color>:
+    • {unlockWeapons}"
+
+modification/ir_shafagh;قفش
+modification/ir_shafagh/desc;"Loadout unlocked:
+• <color=@userlogColoredText>BD3-57MT</color>:
+  • <color=@userlogColoredText>APU-68UM</color>:
+    • {unlockWeapons}"
+
+//MISSILES
 modification/ir_sedjil/desc;Allows the installation of لیجس AIM-23C air-to-air missiles.
 modification/ir_sedjil;AIM-23C
+
 modification/ir_fakour_90/desc;Allows the installation of ۹۰ روکف AIM-23B air-to-air missiles.
 modification/ir_fakour_90;AIM-23B
+
 modification/ir_yasser/desc;Allows the installation of رسای guided missiles.
 modification/ir_yasser;رسای
+
+modification/ir_bina;انیب
+modification/ir_bina/desc;"Loadout unlocked:
+• <color=@userlogColoredText>BD3-57MT</color>, <color=@userlogColoredText>S-52-8812-300</color>:
+  • <color=@userlogColoredText>LAU-117/A(V)2/A</color>:
+    • {unlockWeapons}"
+
+//SENSORS
+modification/oghab_11;۱۱-باقع
+modification/oghab_11/desc;"Loadout unlocked:
+• <color=@userlogColoredText>BD3-57MT</color>:
+  • {unlockWeapons}"

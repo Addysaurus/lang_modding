@@ -121,6 +121,7 @@ locTable{
   file:t="%lang/Package_Farsi/WTHLM_sensors_farsi.csv"
   file:t="%lang/Package_Farsi/WTHLM_nations_farsi.csv"
   file:t="%lang/Package_Farsi+Russian/WTHLM_units_farsi+russian.csv"
+  file:t="%lang/Package_Farsi+Russian/WTHLM_units_modifications_farsi+russian.csv"
   file:t="%lang/Package_Arabic/WTHLM_units_arabic.csv"
   file:t="%lang/Package_Arabic/WTHLM_loading_screens_arabic.csv"
   file:t="%lang/Package_Arabic+Russian/WTHLM_units_arabic+russian.csv"
@@ -203,8 +204,8 @@ locTable{
   file:t="%lang/WTHLM_userlang.csv"
 
   // PROJECTS (DEV STUFF)
-  file:t="%lang/proj_it_ground/WTHLM_units_it_ground.csv"
   file:t="%lang/proj_it_air/WTHLM_units_it_air.csv"
+  file:t="%lang/proj_modifications/WTHLM_units_modifications_rework.csv"
 }
 
 locTableFull{

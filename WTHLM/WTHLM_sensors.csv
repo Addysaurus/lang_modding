@@ -135,14 +135,21 @@ sensors/su_n_001ve;"Sistyema upravlyeniâ vooružyeniyem SUV-VÈ
 sensors/su_n_001vep;RLPK-27VEŠ Myeč-M
 sensors/su_n_010m;"Radiolokaczionnyj priczyel'nyj komplyeks N010M ""Žuk-M"""
 sensors/su_n_010m_ols_ue;"Rad'iolokatsionnyj pritsyel'nyj komplyeks N010M ""Zhuk-M"""
+sensors/su_n_010me_ols_ue;"Rad'iolokatsionnyj pritsyel'nyj komplyeks N010ME ""Zhuk-ME"""
 sensors/su_n_010a;"Rad'iolokatsionnyj pritsyel'nyj komplyeks N010AE ""Zhuk-AE"""
 sensors/su_n_035e;"Radiolokaczionnaâ sistyema upravlyeniâ N035 ""Irbis"""
+sensors/su_n_035e_ols_35;"Radiolokaczionnaâ sistyema upravlyeniâ N035 ""Irbis"""
 sensors/su_v_004;V004
 sensors/su_vn_001;VN001
 sensors/su_9s18m3;"Radiolokaczionnaâ stancziâ 9S18M3 ""Kupol-M3"""
 sensors/su_viking;Radiolokaczionnaâ stancziâ 9S35M3
 sensors/su_1rs1_4;Stancziâ obnaružyeniâ czyelyej 1RS1-4
 sensors/su_1rs2_3;"Mnogofunkczional'naâ radiolokaczionnaâ stancziâ 1RS2-3 ""Šlyem"""
+sensors/uk_ferranti_blue_vixen;ARI 50019
+sensors/uk_marconi_s_400;S400
+sensors/uk_esd_ra_20_s_search;RA-20 S
+sensors/de_polux_track;TRS 3220 Pollux
+sensors/de_trs_3000_search;TRS 3030 Triton
 sensors/jp_awg_11;J/AWG-11
 sensors/jp_awg_12;J/AWG-12
 sensors/jp_j_apg_1;J/APG-1
@@ -168,11 +175,18 @@ sensors/cn_pgz_625_track;PGZ-625 TT
 sensors/su_wa316ld;WA316LD
 sensors/cn_hljp_345_ai;H/LJP349A Xíng Huo Kòng Léidá
 sensors/cn_hq_11_search;HQ-11 TA
+sensors/fr_thomson-csf_rdi;RDI
+sensors/fr_thomson-csf_rdm;RDM
+sensors/fr_thales_rdy;RDY
+sensors/fr_thales_rdy_2;RDY-2
 sensors/fr_thales_rbe2;RBE2-AA
 sensors/fr_arabel;Thales Arabel
 sensors/sw_es_05;RAVEN ES-05
 sensors/sw_giraffe_1x;Giraffe 1X
 sensors/sw_giraffe_amb;Giraffe Agile Multi Beam
+sensors/il_el_m_2001b;EL/M-2001B
+sensors/il_el_m_2032;EL/M-2032 Multimode Airborne Fire Control Radar
+sensors/il_el_m_2052;EL/M-2052 AESA Airborne Fire Control Radar
 sensors/il_spyder_search;Enhanced & Extended Multi-Mission Hemispheric Radar
 
 //RWRs
@@ -190,12 +204,14 @@ sensors/su_spo-150-30sm;Sistyema pryedupryeždyeniâ ob oblučyenii L-150-30SM P
 sensors/su_spo-150-30m1;"S'ist'ema pryedupryezhd'eniya op obluch'enii L-150-30M1 ""Past'el'"""
 sensors/su_spo-150m_02;"S'ist'ema pryedupryezhd'eniya op obluch'enii L-150M-02 ""Past'el'"""
 sensors/su_spo_150_esm;"S'ist'ema pryedupryezhd'eniya op obluch'enii L-150 ""Past'el'"""
-sensors/il_elisra_sps_3000;SPS-3000(V)
+sensors/su_spo-150-35;"S'ist'ema pryedupryezhd'eniya op obluch'enii L-150-35 ""Past'el'"""
 sensors/cn_type_930;930 Léidá Gàojing Shèbèi
 sensors/cn_type_930_4;930-4 Léidá Gàojing Shèbèi
 sensors/cn_kj_8602;BM/KJ8602 Léidá Gàojing Shèbèi
 sensors/cn_kj8602a;BM/KJ8602A Léidá Gàojing Shèbèi
 sensors/cn_helicopter_z_late_rwr;YH96 Jīzai Daodàn Bījìn Hóngwài Gàojing Shèbèi
+sensors/fr_spectra_rwr;SPECTRA
+sensors/il_elisra_sps_3000;SPS-3000(V)
 
 //TARGETING PODS
 weapons/an_aas_38;AN/AAS-38 NITE Hawk
@@ -272,17 +288,21 @@ weapons/countermeasure_split_launcher_am_23;<color=@userlogColoredText>23 mm</co
 weapons/countermeasure_split_launcher_am_23/short;Flares / Chaff
 
 //ACTIVE PROTECTION SYSTEMS
-aps/drozd;Komplyeks aktivnoj zaŝity 1030M-01 «Drozd»
-aps/arena_3;Komplyeks aktivnoj zaŝity T09-A6 «Aryena-È»
-aps/arena_m;Komplyeks aktivnoj zaŝity T09-A6-1 «Aryena-M»
+aps/drozd;"Komplyeks akt'ivnoj zash'ity 1030M-01 ""Drozt"""
+aps/arena;"Komplyeks akt'ivnoj zash'ity T09 ""Aryena"""
+aps/arena_3;"Komplyeks akt'ivnoj zash'ity T09-A6 ""Aryena-È"""
+aps/arena_m;"Komplyeks akt'ivnoj zash'ity T09-A6-1 ""Aryena-M"""
 aps/amap_ads;StrikeShield
 aps/iron_fist_ld;Iron Fist Light Decoupled
 
 //LWSs
 sensors/su_mig_35_lws;Stantsiya obnaruzhyeniya laz'ernogo obluch'eniya
 sensors/su_mig_35_mlws;Stantsiya obnaruzhyeniya atakuyush'ikh rak'et
+sensors/su_mig_29_m_2_mlws;Stantsiya obnaruzhyeniya atakuyush'ikh rak'et
 sensors/it_aw_249_lws;RALM01/V2
 sensors/fr_antares_lws;ANTARES
+sensors/fr_spectra_lws;SPECTRA
+sensors/fr_spectra_mlws;DDM-NG
 
 //UNCATEGORIZED
 sensors/su_yakor_m;Yakor-M
@@ -361,13 +381,11 @@ sensors/uk_ari_23333;ARI 23333/1
 sensors/uk_ari_18228;ARI 18228
 sensors/uk_ari_23284;ARI 23284
 sensors/uk_ari_23264_1;ARI 23264/1
-sensors/uk_marconi_ai_mk24w;GEC-Marconi Avionics AI.Mk 24 Foxhunter Type W
-sensors/uk_marconi_ai_mk24z;GEC-Marconi Avionics AI.Mk 24 Foxhunter Type Z
-sensors/uk_marconi_ai_mk24_stage_2g;GEC-Marconi Avionics AI.24 Foxhunter Stage 2G
-sensors/uk_marconi_ai_mk24_stage_3g;GEC-Marconi Avionics AI.24 Foxhunter Stage 3G
+sensors/uk_marconi_ai_mk24w;AI.Mk 24 Foxhunter Type W
+sensors/uk_marconi_ai_mk24z;AI.Mk 24 Foxhunter Type Z
+sensors/uk_marconi_ai_mk24_stage_2g;AI.24 Foxhunter Stage 2G
+sensors/uk_marconi_ai_mk24_stage_3g;AI.24 Foxhunter Stage 3G
 sensors/uk_ferranti_blue_fox;Ferranti Blue Fox
-sensors/fr_thales_rdy;Thales RDY
-sensors/fr_thomson-csf_rdm;Thomson-CSF RDM
 sensors/il_elisra_sps_200;SPS-200
 sensors/it_ralm-101;RALM-101
 sensors/su_l-140;L-140 Otklik

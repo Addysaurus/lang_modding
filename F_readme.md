@@ -34,6 +34,8 @@ Available packages:
 - Language packages:
   - Farsi:
     - This package puts Iranian vehicles and weapons into Farsi.
+  - Farsi + Russian:
+    - This is a combination package for crossover between Farsi and Russian text (needs base Farsi to work).
   - Hebrew:
     - This package puts Israeli vehicles and weapons into Hebrew.
   - Hebrew + Russian:

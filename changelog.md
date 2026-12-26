@@ -18,11 +18,11 @@ All dates are listed in DD-MM-YYYY format.
 - Corrected the **MiG-29KR** to the **MiG-29K**.
 - Corrected the **MiG-35S** to the **MiG-35**.
 - Specified more ahistorical modifications for vehicles.
+- Another round of large manufacturer updates.
 - Updated several manufacturers to no longer scroll on smaller screen sizes. We are working on a full, code-based fix for this, but in the mean time, we do have these fixes. Many of these were reported by Xenonfastfall from the IFN1 mod team.
 - Updated the class name of **Lyokh'k'ij** to also be **Lyokh'k'ij** instead of **V'ifor**.
 - Updated the manufacturer name of the **VBCI MK2 (MCT30)**
 - Updated the manufacturer and modifications of the **Typhoon F.G.R. Mk. 4 (ZK355)** to specify that BAE Systems MAI in Wharton modified it.
-- Another round of a lot of manufacturer updates.
 - Adjusted the **61TK (C) (13 Sen-3)** to use the Japanese comma in the Japanese package.
 - Updated the formatting of the **B-52H-140-BW (1979)**'s statcard modification formatting.
 - Corrected **HMS MTB 460** to be HMCS because it is Canandian ([report](https://github.com/Addysaurus/lang_modding/issues/200)).

@@ -23,7 +23,6 @@ All dates are listed in DD-MM-YYYY format.
 - Updated the manufacturer name of the **VBCI MK2 (MCT30)**
 - Updated the manufacturer and modifications of the **Typhoon F.G.R. Mk. 4 (ZK355)** to specify that BAE Systems MAI in Wharton modified it.
 - Another round of a lot of manufacturer updates.
-- Corrected the spacing of the manufacturers of the **DB-LK**'s and **Ar-2**'s manufacturers to not go over the edge.
 - Adjusted the **61TK (C) (13 Sen-3)** to use the Japanese comma in the Japanese package.
 - Updated the formatting of the **B-52H-140-BW (1979)**'s statcard modification formatting.
 - Corrected **HMS MTB 460** to be HMCS because it is Canandian ([report](https://github.com/Addysaurus/lang_modding/issues/200)).

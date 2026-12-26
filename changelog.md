@@ -2,27 +2,56 @@
 
 In this document you will find the changelog for this mod documenting every change made in every version. This changelog was started with version 1.08.58, but will be retroactively updated for older versions of the mod, starting with version 1.06.04 since 1.06.03 is the first version to be committed to GitHub and thus differences can only be documented from 1.06.04.
 
-In the case of a weapon name changing, that change will not be listed in the modifications section. Instead, it will be listed in the weapons section with a note saying the modification name was changed accordingly, unless there is a reason for the modification's name to be different, in which case a seperate entry will exist in the modifications section.
-
-In the case of a weapon being renamed in the same patch that its weight or caliber and weapon type tags are added, the list of tag changes will use the renamed version of the weapon.
-
-Some terminology for this changelog:
-- Short name: The name that appears for the vehicle card in the tech tree and lineup.
-- Statcad name/long name: The name that appears on the statcard or as the longer version of a weapon's name.
-- Mid distance name: The name that appears at medium distances from a vehicle.
-- Long distance name: The name that appears at long distances from a vehicle.
-- Caliber/mass tag: Yellow colored text in front of a weapon's long name denoting its caliber or mass, depending on what is appropriate for the weapon type.
-- Type tag: Orange colored text at the end of a weapon's long name denoting the type of weapon in abbreviations.
-- Report: A bug report for the mod on the GitHub that is responsible for the listed change.
-- Reported: A bug report for the mod that is responsible for the listed change, but is not on the GitHub and was reported through means such as a DM.
-
 All dates are listed in DD-MM-YYYY format.
+
+## 1.20.01 - UNRELEASED
+- Updated for the "Spectre 35" major update.
+- Updated for the "Dragon Tank", "New Year Action Movie", and "New Year Aerosledge" events.
+
+### Vehicles:
+- All American **F/A-18**s have been adjusted to **FA-18** to match the mission design series (MDS) in accordance with AF 16-401 and DoD 4120.15-L. Yes this is absolutely gross, but this is technically official, manuals just follow a different standard. We have introduced a new package to return the F/A-18 names for those who want them.
+- Reworked the launchers for the NASAMS 3.
+- Reworked the Pakistani **T-80UD**.
+- Reworked the **Al-Khalid-I** (the official Pakistani standard appears to be to write everything in English).
+- Added the missing pennant number to **Le Hardi**.
+- Added the missing YuRom project name to the **J-22M1A**.
+- Corrected the **MiG-29KR** to the **MiG-29K**.
+- Corrected the **MiG-35S** to the **MiG-35**.
+- Specified more ahistorical modifications for vehicles.
+- Another round of large manufacturer updates.
+- Updated a huge amount of manufacturers to no longer scroll on smaller screen sizes. We are working on a full, code-based fix for this, but in the mean time, we do have these fixes. Many of these were reported by Xenonfastfall from the IFN1 mod team, massive thanks to them.
+- Updated the class name of **Lyokh'k'ij** to also be **Lyokh'k'ij** instead of **V'ifor**.
+- Updated the manufacturer name of the **VBCI MK2 (MCT30)**
+- Updated the manufacturer and modifications of the **Typhoon F.G.R. Mk. 4 (ZK355)** to specify that BAE Systems MAI in Wharton modified it.
+- Adjusted the **61TK (C) (13 Sen-3)** to use the Japanese comma in the Japanese package.
+- Updated the formatting of the **B-52H-140-BW (1979)**'s statcard modification formatting.
+- Corrected **HMS MTB 460** to be HMCS because it is Canandian ([report](https://github.com/Addysaurus/lang_modding/issues/200)).
+- Corrected the Ob"yekt desigantion of the **T-55AD-1** to **Ob"yekt 155AMD-1**.
+- Fixed several small transliteration bugs.
+
+### Infantry:
+- Updated for the last infantry test (this is insanely late by over a month, but I did it, it adds a bunch of new guns anyway).
+- Reworked the formats of a bunch of earlier Russian guns to align with an older format used during their service.
+
+### Weaponry:
+- **KOŠAVA 3 TM** → **Košava 3 TM**.
+- Updated the transliteration of the **Yāsir** rocket to **Yāser**.
+- Updated the transliteration of the Russian **2A46** series guns.
+- Updated the transliteration of the Russian **UMPK** bombs.
+- Corrected the K/AKK5C accidentally being in Mandarin in the base mod.
+- Corrected the classifications of the **9M723** and **9M729** in the Full Ammunition Names package from ZURs to OTRs.
+
+### Engines:
+- Updated the **DB 605 AM** engine.
+
+### UI:
+- Corrected the incorrect display of Indonesia as Venezuela ([report](https://github.com/Addysaurus/lang_modding/issues/198)).
 
 ## 1.20.00 - 19-11-2026
 
 ### Vehicles:
 - Updated for the "Eagle's Shadow" major update and the "Dreams Come True: Mistel 2", "The Great War", and "Coastal Defender" events.
-- Implemented the Italiang ground tree rework. This reworks every ground vehicle in the Italian tech tree, both Italian and those from other nations.
+- Implemented the Italian ground tree rework. This reworks every ground vehicle in the Italian tech tree, both Italian and those from other nations.
 - Reworked the WWI planes (**D.VII** and **S. XIII**).
 - Updated a bunch more manufacturers.
 - Finally changed "Âk" back to "Yak". This is not a full implementation of our new Russian transliteration system, but just to finally get rid of "Âk" which was disgusting.

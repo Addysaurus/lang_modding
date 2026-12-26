@@ -1,7 +1,20 @@
 <ID|readonly|noverify>;<English>
 //GROUPS
-shop/group/re_2000_group;Re. 2000 I / GA III
+shop/group/re_2000_group;Re. 2000 I / G.A. III
 shop/group/cr_32_group;C.R. 32 / 32quarter
+shop/group/fiat_g50_italy_group;G. 50 II / A.S. VII
+shop/group/ba_65_group;Ba. 65 (K-14fc) (L) / ⛨ Ju 87 R-2
+shop/group/breda_group;Ba. 88 / P. 108 A.
+shop/group/br_20_dr_group;B.R. 20 / 20 M.
+shop/group/sm_79_italy_group;S.M. 79 I / VIII
+shop/group/sm_79_1941_group;S.M. 79 A.S. / bis T.M. / S. 79 B
+shop/group/sm_79_group;▀ S.M. 79 I / VIII / A.S. / bis T.M. / S. 79 B / IV / bis N.
+shop/group/re_2001_group;Re. 2001 I / C.B. I
+shop/group/mc_200_italy_group;C. 200 III / VII
+shop/group/mc_202_italy_group;C. 202 VII / 205 I
+shop/group/p_108_group;P. 108 B. I / II
+shop/group/z_1007_group;Z. 1007bis III / V
+shop/group/g_55_serie_group;G. 55 I / Re. 2005 0
 
 //AI UNITS
 
@@ -27,13 +40,13 @@ re_2000_int_2;Re. 2000
 
 re_2000_ga_shop;Re. 2000 G.A. III
 re_2000_ga_0;"<color=#81c3fc>Officine Meccaniche Italiane</color>
-Velivolo da caccia Re. 2000 versione grande autonomia serie III Falco I"
+Velivolo da caccia Re. 2000 grande autonomia serie III Falco I"
 re_2000_ga_1;Re. 2000 G.A.
 re_2000_ga_2;Re. 2000
 
 re_2000_ga_ep_shop;Re. 2000 G.A. III (377ª Sq.)
 re_2000_ga_ep_0;"<color=#81c3fc>Officine Meccaniche Italiane</color>
-Velivolo da caccia Re. 2000 versione grande autonomia serie III Falco I
+Velivolo da caccia Re. 2000 grande autonomia serie III Falco I
 <color=@currencyGoldColor>377ª Squadriglia</color>"
 re_2000_ga_ep_1;Re. 2000 G.A.
 re_2000_ga_ep_2;Re. 2000
@@ -64,7 +77,7 @@ fiat_cr42_italy_2;C.R. 42
 
 fiat_cr42_marcolin_italy_shop;Marcolin's C.R. 42 C.N.
 fiat_cr42_marcolin_italy_0;"<color=#81c3fc>Fiat Aviazione</color>
-Velivolo da caccia C.R. 42 versione caccia notturno Falco
+Velivolo da caccia C.R. 42 caccia notturno Falco
 <color=@currencyGoldColor>Luciano Marcolin's</color>"
 fiat_cr42_marcolin_italy_1;C.R. 42bis
 fiat_cr42_marcolin_italy_2;C.R. 42
@@ -77,10 +90,34 @@ fiat_cr42_2;▀ C.R. 42
 
 fiat_cr42_marcolin_shop;▀ Marcolin's C.R. 42 C.N.
 fiat_cr42_marcolin_0;"<color=#81c3fc>Fiat Aviazione</color>
-▀ Velivolo da caccia C.R. 42 versione caccia notturno Falco
+▀ Velivolo da caccia C.R. 42 caccia notturno Falco
 <color=@currencyGoldColor>Luciano Marcolin's</color>"
 fiat_cr42_marcolin_1;▀ C.R. 42bis
 fiat_cr42_marcolin_2;C.R. 42
+
+fiat_g50_seria2_italy_shop;G. 50 II
+fiat_g50_seria2_italy_0;"<color=#81c3fc>Costruzioni Meccaniche Aeronautiche</color>
+Velivolo da caccia G. 50 serie II Freccia"
+fiat_g50_seria2_italy_1;G. 50 II
+fiat_g50_seria2_italy_2;G. 50
+
+fiat_g50_seria7as_italy_shop;G. 50 A.S. VII
+fiat_g50_seria7as_italy_0;"<color=#81c3fc>Costruzioni Meccaniche Aeronautiche</color>
+Velivolo da caccia G. 50 Africa sahariana serie VII Freccia"
+fiat_g50_seria7as_italy_1;G. 50 A.S. VII
+fiat_g50_seria7as_italy_2;G. 50
+
+fiat_g50_seria2_shop;▀ G. 50 II
+fiat_g50_seria2_0;"<color=#81c3fc>Costruzioni Meccaniche Aeronautiche</color>
+▀ Velivolo da caccia G. 50 serie II Freccia"
+fiat_g50_seria2_1;▀ G. 50 II
+fiat_g50_seria2_2;▀ G. 50
+
+fiat_g50_seria7as_shop;▀ G. 50 AS VII
+fiat_g50_seria7as_0;"<color=#81c3fc>Costruzioni Meccaniche Aeronautiche</color>
+▀ Velivolo da caccia G. 50 Africa sahariana serie VII Freccia"
+fiat_g50_seria7as_1;▀ G. 50 AS VII
+fiat_g50_seria7as_2;▀ G. 50
 
 ba_65_k14_l_shop;Ba. 65 (K-14fc) (L)
 ba_65_k14_l_0;"<color=#81c3fc>Società Italiana Ernesto Breda</color>
@@ -96,9 +133,318 @@ Velivolo da combattimento Ba. 65 Nibbio
 ba_65_a80_1;Ba. 65
 ba_65_a80_2;Ba. 65
 
+ju-87r-2_italy_shop;⛨ Ju 87 R-2
+ju-87r-2_italy_0;"<color=#81c3fc>Junkers Flugzeug- und Motorenwerke</color>
+⛨ Velivolo da bombardamento Ju 87 R-2"
+ju-87r-2_italy_1;⛨ Ju 87 R
+ju-87r-2_italy_2;⛨ Ju 87
+
+ju-87d-3_italy_shop;⛨ Ju 87 D-3
+ju-87d-3_italy_0;"<color=#81c3fc>Junkers Flugzeug- und Motorenwerke</color>
+⛨ Velivolo da bombardamento Ju 87 D-3"
+ju-87d-3_italy_1;⛨ Ju 87 D
+ju-87d-3_italy_2;⛨ Ju 87
+
+breda_88_shop;Ba. 88
+breda_88_0;"<color=#81c3fc>Società Italiana Ernesto Breda</color>
+Velivolo da bombardamento Ba. 88 Lince"
+breda_88_1;Ba. 88
+breda_88_2;Ba. 88
+
+p_108a_serie2_shop;P. 108 A. II
+p_108a_serie2_0;"<color=#81c3fc>Piaggio & C.</color>
+Velivolo da bombardamento P. 108 artigliere serie II"
+p_108a_serie2_1;P. 108 A. II
+p_108a_serie2_2;P. 108
+
+p_108b_serie1_shop;P. 108 B. I
+p_108b_serie1_0;"<color=#81c3fc>Piaggio & C.</color>
+Velivolo da bombardamento P. 108 bombardiere serie I"
+p_108b_serie1_1;P. 108 B. I
+p_108b_serie1_2;P. 108
+
+p_108b_serie2_shop;P. 108 B. II
+p_108b_serie2_0;"<color=#81c3fc>Piaggio & C.</color>
+Velivolo da bombardamento P. 108 bombardiere serie II"
+p_108b_serie2_1;P. 108 B. II
+p_108b_serie2_2;P. 108
+
+fc_20_bis_shop;F.C. 20bis
+fc_20_bis_0;"<color=#81c3fc>Costruzioni Aeronautiche Novaresi</color>
+Velivolo da bombardamento F.C. 20bis"
+fc_20_bis_1;F.C. 20bis
+fc_20_bis_2;F.C. 20
+
+s_81_ar125_shop;S. 81
+s_81_ar125_0;"<color=#81c3fc>Costruzioni Meccaniche Aeronautiche</color>
+Velivolo da bombardamento S. 81 Pipistrello"
+s_81_ar125_1;S. 81
+s_81_ar125_2;S. 81
+
+br_20_dr_shop;B.R. 20
+br_20_dr_0;"<color=#81c3fc>Fiat Aviazione</color>
+Velivolo da bombardamento B.R. 20 Cicogna"
+br_20_dr_1;B.R. 20
+br_20_dr_2;B.R. 20
+
+br_20m_m1_shop;B.R. 20 M.
+br_20m_m1_0;"<color=#81c3fc>Fiat Aviazione</color>
+Velivolo da bombardamento B.R. 20 modificato Cicogna"
+br_20m_m1_1;B.R. 20 M.
+br_20m_m1_2;B.R. 20
+
+sm_79_1936_italy_shop;S.M. 79 I
+sm_79_1936_italy_0;"<color=#81c3fc>Società Italiana Aeroplani Idrovolanti ""Savoia-Marchetti"" serie I</color>
+Velivolo da bombardamento S.M. 79 serie I Sparviero
+<color=#ff546e>(additional mitragliatrice tipo Lewis calibro 7,7)</color>"
+sm_79_1936_italy_1;S.M. 79 I
+sm_79_1936_italy_2;S.M. 79
+
+sm_79_1937_italy_shop;S.M. 79 IV
+sm_79_1937_italy_0;"<color=#81c3fc>Società Italiana Aeroplani Idrovolanti ""Savoia-Marchetti"" serie II</color>
+Velivolo da bombardamento S.M. 79 serie IV Sparviero
+<color=#ff546e>(additional mitragliatrice tipo Lewis calibro 7,7)</color>"
+sm_79_1937_italy_1;S.M. 79 IV
+sm_79_1937_italy_2;S.M. 79
+
+sm_79_1939_italy_shop;S.M. 79 VIII
+sm_79_1939_italy_0;"<color=#81c3fc>Società Italiana Aeroplani Idrovolanti ""Savoia-Marchetti"" serie V</color>
+Velivolo da bombardamento S.M. 79 serie VIII Sparviero
+<color=#ff546e>(additional mitragliatrice tipo Lewis calibro 7,7)</color>"
+sm_79_1939_italy_1;S.M. 79 VIII
+sm_79_1939_italy_2;S.M. 79
+
+sm_79_1941_italy_shop;S.M. 79 A.S. XXXII
+sm_79_1941_italy_0;"<color=#81c3fc>Società Italiana Aeroplani Idrovolanti ""Savoia-Marchetti"" serie XV</color>
+Velivolo da bombardamento S.M. 79 aerosilurante serie XXXII Sparviero
+<color=#ff546e>(additional mitragliatrice tipo Lewis calibro 7,7)</color>"
+sm_79_1941_italy_1;S.M. 79 A.S. XXXII
+sm_79_1941_italy_2;S.M. 79
+
+sm_79_1942_italy_shop;S.M. 79bis N. XXXII
+sm_79_1942_italy_0;"<color=#81c3fc>Officine Meccaniche Italiane</color>
+Velivolo da bombardamento S.M. 79bis normale serie XXXII Sparviero
+<color=#ff546e>(additional mitragliatrice tipo Lewis calibro 7,7)</color>"
+sm_79_1942_italy_1;S.M. 79bis N. XXXII
+sm_79_1942_italy_2;S.M. 79
+
+sm_79_1943_italy_shop;S.M. 79bis T.M. XLIV
+sm_79_1943_italy_0;"<color=#81c3fc>Officine Meccaniche Italiane serie XX</color>
+Velivolo da bombardamento S.M. 79bis totalmente modificato serie XLIV
+Sparviero"
+sm_79_1943_italy_1;S.M. 79bis T.M. XLIV
+sm_79_1943_italy_2;S.M. 79
+
+sm_79_iar_italy_shop;S. 79 B
+sm_79_iar_italy_0;"<color=#81c3fc>Società Italiana Aeroplani Idrovolanti ""Savoia-Marchetti"" <color=@commonTextColor>/</color> Industria
+Aeronautică Română</color>
+Avionul S. 79 B
+<color=#ff546e>(additional mitragliatrice tipo Lewis calibro 7,7)</color>"
+sm_79_iar_italy_1;S. 79 B
+sm_79_iar_italy_2;S. 79
+
+sm_79_1936_shop;▀ S.M. 79 I
+sm_79_1936_0;"<color=#81c3fc>Società Italiana Aeroplani Idrovolanti ""Savoia-Marchetti"" serie I</color>
+▀ Velivolo da bombardamento S.M. 79 serie I Sparviero
+<color=#ff546e>(additional mitragliatrice tipo Lewis calibro 7,7)</color>"
+sm_79_1936_1;▀ S.M. 79 I
+sm_79_1936_2;▀ S.M. 79
+
+sm_79_1937_shop;▀ S.M. 79 IV
+sm_79_1937_0;"<color=#81c3fc>Società Italiana Aeroplani Idrovolanti ""Savoia-Marchetti"" serie II</color>
+▀ Velivolo da bombardamento S.M. 79 serie IV Sparviero
+<color=#ff546e>(additional mitragliatrice tipo Lewis calibro 7,7)</color>"
+sm_79_1937_1;▀ S.M. 79 IV
+sm_79_1937_2;▀ S.M. 79
+
+sm_79_1939_shop;▀ S.M. 79 VIII
+sm_79_1939_0;"<color=#81c3fc>Società Italiana Aeroplani Idrovolanti ""Savoia-Marchetti"" serie V</color>
+▀ Velivolo da bombardamento S.M. 79 serie VIII Sparviero
+<color=#ff546e>(additional mitragliatrice tipo Lewis calibro 7,7)</color>"
+sm_79_1939_1;▀ S.M. 79 VIII
+sm_79_1939_2;▀ S.M. 79
+
+sm_79_1941_shop;▀ S.M. 79 A.S. XXXII
+sm_79_1941_0;"<color=#81c3fc>Società Italiana Aeroplani Idrovolanti ""Savoia-Marchetti"" serie XV</color>
+▀ Velivolo da bombardamento S.M. 79 aerosilurante serie XXXII Sparviero
+<color=#ff546e>(additional mitragliatrice tipo Lewis calibro 7,7)</color>"
+sm_79_1941_1;▀ S.M. 79 A.S. XXXII
+sm_79_1941_2;▀ S.M. 79
+
+sm_79_1942_shop;▀ S.M. 79bis N. XXXII
+sm_79_1942_0;"<color=#81c3fc>Officine Meccaniche Italiane</color>
+▀ Velivolo da bombardamento S.M. 79bis normale serie XXXII Sparviero
+<color=#ff546e>(additional mitragliatrice tipo Lewis calibro 7,7)</color>"
+sm_79_1942_1;▀ S.M. 79bis N. XXXII
+sm_79_1942_2;▀ S.M. 79
+
+sm_79_1943_shop;▀ S.M. 79bis T.M. XLIV
+sm_79_1943_0;"<color=#81c3fc>Officine Meccaniche Italiane serie XX</color>
+▀ Velivolo da bombardamento S.M. 79bis totalmente modificato serie XLIV
+Sparviero"
+sm_79_1943_1;▀ S.M. 79bis T.M. XLIV
+sm_79_1943_2;▀ S.M. 79
+
+sm_79_iar_shop;▀ S. 79 B
+sm_79_iar_0;"<color=#81c3fc>Savoia-Marchetti <color=@commonTextColor>/</color> Industria
+Aeronautică Română</color>
+▀ Avionul S. 79 B
+<color=#ff546e>(additional mitragliatrice tipo Lewis calibro 7,7)</color>"
+sm_79_iar_1;▀ S. 79 B
+sm_79_iar_2;▀ S. 79
+
 //ITALY AIRCRAFT - VEHICLE/FAMILY START: RANK 2
+re_2002_early_shop;Re. 2002 I
+re_2002_early_0;"<color=#81c3fc>Officine Meccaniche Italiane</color>
+Velivolo da caccia Re. 2002 serie I Ariete II"
+re_2002_early_1;Re. 2002 I
+re_2002_early_2;Re. 2002
+
+re_2001_serie1_shop;Re. 2001 I
+re_2001_serie1_0;"<color=#81c3fc>Officine Meccaniche Italiane</color>
+Velivolo da caccia Re. 2001 serie I Falco II"
+re_2001_serie1_1;Re. 2001 I
+re_2001_serie1_2;Re. 2001
+
+re_2001_serie1_ep_shop;Re. 2001 I (22º Gr.)
+re_2001_serie1_ep_0;"<color=#81c3fc>Officine Meccaniche Italiane</color>
+Velivolo da caccia Re. 2001 serie I Falco II
+<color=@currencyGoldColor>22º Gruppo autonomo caccia terrestre</color>"
+re_2001_serie1_ep_1;Re. 2001 I
+re_2001_serie1_ep_2;Re. 2001
+
+re_2001_cb_shop;Re. 2001 C.B. I
+re_2001_cb_0;"<color=#81c3fc>Officine Meccaniche Italiane</color>
+Velivolo da caccia Re. 2001 caccia bombardiere serie I Falco II"
+re_2001_cb_1;Re. 2001 C.B. I
+re_2001_cb_2;Re. 2001
+
+re_2001_cn_shop;Re. 2001 C.N. III
+re_2001_cn_0;"<color=#81c3fc>Officine Meccaniche Italiane</color>
+Velivolo da caccia Re. 2001 caccia notturna serie III Falco II"
+re_2001_cn_1;Re. 2001 C.N. III
+re_2001_cn_2;Re. 2001
+
+mc200_serie3_italy_shop;C. 200 III
+mc200_serie3_italy_0;"<color=#81c3fc>Aeronautica Macchi</color>
+Velivolo da caccia C. 200 serie III Saetta"
+mc200_serie3_italy_1;C. 200 III
+mc200_serie3_italy_2;C. 200
+
+mc200_serie7_italy_shop;C. 200 VII
+mc200_serie7_italy_0;"<color=#81c3fc>Aeronautica Macchi</color>
+Velivolo da caccia C. 200 serie VII Saetta"
+mc200_serie7_italy_1;C. 200 VII
+mc200_serie7_italy_2;C. 200
+
+mc200_serie3_shop;▀ C. 200 III
+mc200_serie3_0;"<color=#81c3fc>Aeronautica Macchi</color>
+▀ Velivolo da caccia C. 200 serie III Saetta"
+mc200_serie3_1;▀ C. 200 III
+mc200_serie3_2;▀ C. 200
+
+mc200_serie7_shop;▀ C. 200 VII
+mc200_serie7_0;"<color=#81c3fc>Aeronautica Macchi</color>
+▀ Velivolo da caccia C. 200 serie VII Saetta"
+mc200_serie7_1;▀ C. 200 VII
+mc200_serie7_2;▀ C. 200
+
+mc-202_italy_shop;C. 202 VII
+mc-202_italy_0;"<color=#81c3fc>Aeronautica Macchi</color>
+Velivolo da caccia C. 202 serie VII Folgore"
+mc-202_italy_1;C. 202 VII
+mc-202_italy_2;C. 202
+
+mc-202_d_shop;C. 202 D. III
+mc-202_d_0;"<color=#81c3fc>Aeronautica Macchi</color>
+Velivolo da caccia C. 202 D. serie III Folgore"
+mc-202_d_1;C. 202 D. III
+mc-202_d_2;C. 202
+
+mc-202_ec_shop;C. 202 E.C. III
+mc-202_ec_0;"<color=#81c3fc>Aeronautica Macchi</color>
+Velivolo da caccia C. 202 esperimento cannoni serie III Folgore"
+mc-202_ec_1;C. 202 E.C. III
+mc-202_ec_2;C. 202
+
+mc-202_shop;▀ C. 202 VII
+mc-202_0;"<color=#81c3fc>Aeronautica Macchi</color>
+▀ Velivolo da caccia C. 202 serie VII Folgore"
+mc-202_1;▀ C. 202 VII
+mc-202_2;▀ C. 202
+
+mc-205_serie1_shop;C. 205 I
+mc-205_serie1_0;"<color=#81c3fc>Aeronautica Macchi</color>
+Velivolo da caccia C. 205 serie I Veltro"
+mc-205_serie1_1;C. 205 I
+mc-205_serie1_2;C. 205
+
+mc-205_n2_shop;C. 205 N. 2
+mc-205_n2_0;"<color=#81c3fc>Aeronautica Macchi</color>
+Velivolo da caccia C. 205 N. 2 Orione"
+mc-205_n2_1;C. 205 N.
+mc-205_n2_2;C. 205
+
+mc-205_serie3_shop;C. 205 III
+mc-205_serie3_0;"<color=#81c3fc>Aeronautica Macchi</color>
+Velivolo da caccia C. 205 serie III Veltro"
+mc-205_serie3_1;C. 205 III
+mc-205_serie3_2;C. 205
+
+sm_91_shop;S.M. 91
+sm_91_0;"<color=#81c3fc>Società Italiana Aeroplani Idrovolanti ""Savoia-Marchetti"" S.M. 91</color>"
+sm_91_1;S.M. 91
+sm_91_2;S.M. 91
+
+z_1007_bis_serie3_shop;Z. 1007bis III
+z_1007_bis_serie3_0;"<color=#81c3fc>Cantieri Riuniti dell'Adriatico</color>
+Velivolo trimotore da bombdardamento Z. 1007bis serie III Alcione"
+z_1007_bis_serie3_1;Z. 1007bis III
+z_1007_bis_serie3_2;Z. 1007
+
+z_1007_bis_serie5_shop;Z. 1007bis V
+z_1007_bis_serie5_0;"<color=#81c3fc>Cantieri Riuniti dell'Adriatico</color>
+Velivolo trimotore da bombdardamento Z. 1007bis serie V Alcione"
+z_1007_bis_serie5_1;Z. 1007bis V
+z_1007_bis_serie5_2;Z. 1007
+
+ro_57_quadriarma_shop;Ro. 57bis (M.M. 75315)
+ro_57_quadriarma_0;"<color=#81c3fc>Industrie Meccaniche e Aeronautiche Meridionali</color>
+Velivolo bimotore da bombardamento e tuffo Ro. 57bis
+<color=@currencyGoldColor>M.M. 75315</color>"
+ro_57_quadriarma_1;Ro. 57bis
+ro_57_quadriarma_2;Ro. 57
 
 //ITALY AIRCRAFT - VEHICLE/FAMILY START: RANK 3
+g_55_serie1_ss0_shop;G. 55 I 0
+g_55_serie1_ss0_0;"<color=#81c3fc>Aeronautica d'Italia</color>
+Velivolo da caccia G. 55 serie I sottoserie 0 Centauro"
+g_55_serie1_ss0_1;G. 55 I
+g_55_serie1_ss0_2;G. 55
+
+g_55_serie1_shop;G. 55 I
+g_55_serie1_0;"<color=#81c3fc>Aeronautica d'Italia</color>
+Velivolo da caccia G. 55 serie I Centauro"
+g_55_serie1_1;G. 55 I
+g_55_serie1_2;G. 55
+
+g_55s_shop;G. 55 S.
+g_55s_0;"<color=#81c3fc>Aeronautica d'Italia</color>
+Velivolo da caccia G. 55 silurante Centauro"
+g_55s_1;G. 55 S.
+g_55s_2;G. 55
+
+sm_92_shop;S.M. 92
+sm_92_0;"<color=#81c3fc>Società Italiana Aeroplani Idrovolanti ""Savoia-Marchetti"" S.M. 92</color>"
+sm_92_1;S.M. 92
+sm_92_2;S.M. 92
+
+p-47d_30_italy_shop;⛨ F-47D-30-RE
+p-47d_30_italy_0;"<color=#81c3fc>Republic Aviation Corporation AP-10</color>
+⛨ Velivolo F-47D-30-RE"
+p-47d_30_italy_1;⛨ F-47D
+p-47d_30_italy_2;⛨ F-47
+
 hs-129b-2_romania_italy_shop;╏ Hs 129 B-2
 hs-129b-2_romania_italy_0;"<color=#81c3fc>Henschel & Sohn</color>
 ╏ Avionul Hs 129 B-2"
@@ -113,13 +459,31 @@ spitfire_mk5b_italy_1;⛨ Spitfire F. Mk. V
 spitfire_mk5b_italy_2;⛨ Spitfire
 
 //ITALY AIRCRAFT - VEHICLE/FAMILY START: RANK 4
-re_2005_vdm_shop;Re. 2005 (12087A)
+re_2005_serie0_shop;Re. 2005 0
+re_2005_serie0_0;"<color=#81c3fc>Officine Meccaniche Italiane</color>
+Velivolo da caccia Re. 2005 serie 0 Sagittario"
+re_2005_serie0_1;Re. 2005 0
+re_2005_serie0_2;Re. 2005
+
+re_2005_vdm_shop;Re. 2005 I (M.M. 495)
 re_2005_vdm_0;"<color=#81c3fc>Officine Meccaniche Italiane</color>
-Velivolo da caccia e intercettore Re. 2005 Sagittario
-<color=#adadad>(Luftschrauben-Gerätnummer 9-12087A)</color>
-<color=@currencyGoldColor>MM.495</color>"
-re_2005_vdm_1;Re. 2005
+Velivolo da caccia Re. 2005 serie I Sagittario
+<color=#adadad>(DB 9-605 AM) (Luftschrauben-Gerätnummer 9-12087A)</color>
+<color=@currencyGoldColor>M.M. 495</color>"
+re_2005_vdm_1;Re. 2005 I
 re_2005_vdm_2;Re. 2005
+
+g_56_shop;G. 56
+g_56_0;"<color=#81c3fc>Aeronautica d'Italia</color>
+Velivolo da caccia G. 56"
+g_56_1;G. 56
+g_56_2;G. 56
+
+bf-109g-14as_shop;⛨ Bf 109 G-14/AS
+bf-109g-14as_0;"<color=#81c3fc>Messerschmitt</color>
+⛨ Velivolo da caccia Bf 109 G-14/AS"
+bf-109g-14as_1;⛨ Bf 109 G
+bf-109g-14as_2;⛨ Bf 109
 
 //ITALY AIRCRAFT - VEHICLE/FAMILY START: RANK 5
 vampire_fb52a_italy_shop;⛨ Vampire Mk. 52A
@@ -302,6 +666,14 @@ ef_2000a_aesa_0;"<color=#81c3fc>Eurofighter Jagdflugzeug EF2000 Typhoon (Tranche
 <color=#ff546e>(ECRS Mk2)</color>"
 ef_2000a_aesa_1;⛨ F-2000A
 ef_2000a_aesa_2;⛨ F-2000
+
+f_35a_italy_shop;⛨ F-35A-3F
+f_35a_italy_0;"<color=#81c3fc>Cameri Final Assembly and Check Out</color>
+<color=#ff8c80>Joint Strike Fighter</color>
+⛨ Velivolo F-35A-3F Lightning II
+<color=#adadad>(Lot 15) (TR-2)</color>"
+f_35a_italy_1;⛨ F-35A
+f_35a_italy_2;⛨ F-35
 
 //ITALY HELICOPTERS - VEHICLE/FAMILY START: RANK 5
 ab_205a_1_shop;UH-205A-1

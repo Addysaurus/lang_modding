@@ -1,5 +1,6 @@
 <ID|readonly|noverify>;<English>
 //GUNS
+weapons/7_62mm_dt_aero_user_machinegun;56-П-322 | 7,62-мм пулемет Дегтярева танковый
 weapons/gun_pk3l;6P6 | ПК
 weapons/gun_pk3/shortl;ПК
 weapons/cannon_am23_tu_95_turret;9-А-037 | 23-мм система оборонительного пушечного вооружения ПВ-23-Ту-95
@@ -18,6 +19,7 @@ weapons/76mm_F32_user_cannon;52-ПТ-354А1 | 76-мм танковая пушк�
 weapons/85mm_Type_56_user_cannon;52-ПТ-365 | ЗиС-С-53 обр. 1944 г.
 weapons/100mm_D10T_416_user_cannon;100-мм противотанковая пушка М-63
 weapons/100mm_2A70_BMP_autoloader_user_cannon;2А70
+weapons/125mm_2A46_M1_T_80BVMRM_user_cannon;125-мм танковая пушка 2А46М-4
 weapons/125mm_2A46_M5_t_90m_user_cannon;125-мм танковая пушка 2А46М-5
 weapons/125mm_2A46_M5_T_90A_user_cannon;125-мм танковая пушка 2А46М-5
 weapons/125mm_2A46_M5_user_cannon;125-мм танковая пушка 2А46М-5-01
@@ -31,6 +33,7 @@ weapons/406mm_50_b37_naval_user_cannon;406-мм/50 Б-37 обр. 1937 г.
 weapons/ato_41_flamethrower;Автоматический танко­вый огнемет АТО-41
 
 //GUN AMMUNITION
+7_62mm_DT_aero/name;7,62 Б-30 гл / 7,62 Б-32 гл
 30mm_UOF23;3УОФ23
 30mm_china_API;3УБР6
 76mm_obr1915_hetf;ОФ обр. 1915 г.
@@ -60,8 +63,12 @@ weapons/su_rbk_500_ao_2_5rtm;500-кг разовая бомбовая кассе
 weapons/su_rbk_500_ao_2_5rtm/short;РБК-500 (АО-2,5РТМ)
 weapons/su_rbk_500_ptab;500-кг разовая бомбовая кассета РБК-500 (1-кг противотанковая авиационная бомба ПТАБ-1М)
 weapons/su_rbk_500_ptab/short;РБК-500 (ПТАБ-1М)
+weapons/su_umpk_rbk_500_shoab;500-кг разовая бомбовая кассета РБК-500 (0,5-кг шариковая осколочная авиационная бомба ШОАБ-0,5) (Унифицированный модуль планирования и коррекции)
+weapons/su_umpk_rbk_500_shoab/short;РБК-500 (ШОАБ-0,5) (УМПК)
 weapons/su_kab_500lg_e;Корректируемая авиационная бомба КАБ-500ЛГ-Э
 weapons/su_kab_500lg_e/short;КАБ-500ЛГ-Э
+weapons/su_kab_500l_k;К03 | Корректируемая авиационная бомба КАБ-500Л-К
+weapons/su_kab_500l_k/short;КАБ-500Л-К
 weapons/su_upab_500b_e;К08БЭ | Управляемая планирующая авиационная бомба УПАБ-500Б-Э
 weapons/su_upab_500b_e/short;УПАБ-500Б-Э
 weapons/su_grom_2;9-А1-7759 | Планирующий управляемый боеприпас Х-36 «Гром-Э2»
@@ -90,6 +97,7 @@ weapons/su_rds4_30kt_nt;"☢ изд. 244Н | Тактическая атомна
 weapons/su_rds4_30kt_nt/short;☢ 8У69 (РДС-4Т) (30 kt)
 
 //ROCKETS
+weapons/82mm_m8_launcher_nkl_26_user_cannon;2-РУ-325У | Ракетное орудие РО-82
 weapons/57mm_s_5kp;9-А-608 | Неуправляемая авиационная ракета С-5КП
 weapons/57mm_s_5kp/short;С-5КП
 weapons/57mm_ub_16_user_cannon;Универсальный блок УБ-16-57УМП
@@ -107,6 +115,18 @@ weapons/su_r_40td;изд. 46ТД | Авиационная управляемая
 weapons/su_r_40td/short;Р-40ТД
 weapons/su_r_40td_default;изд. 46ТД | Авиационная управляемая ракета Р-40ТД
 weapons/su_r_40td_default/short;Р-40ТД
+weapons/su_r_74m;изд. 750 | Авиационная управляемая ракета Р-74М
+weapons/su_r_74m/short;Р-74М
+weapons/su_r_74m_default;изд. 750 | Авиационная управляемая ракета Р-74М
+weapons/su_r_74m_default/short;Р-74М
+weapons/su_r_74m2;изд. 760 | Авиационная управляемая ракета Р-74М2
+weapons/su_r_74m2/short;Р-74М2
+weapons/su_r_74m2_default;изд. 760 | Авиационная управляемая ракета Р-74М2
+weapons/su_r_74m2_default/short;Р-74М2
+weapons/su_rvv_md;Авиационная управляемая ракета РВВ-МД
+weapons/su_rvv_md/short;РВВ-МД
+weapons/su_rvv_md2;Авиационная управляемая ракета РВВ-МД2
+weapons/su_rvv_md2/short;РВВ-МД2
 weapons/su_rvv_sd;Авиационная управляемая ракета РВВ-СД
 weapons/su_rvv_sd/short;РВВ-СД
 weapons/su_rvv_sd_default;Авиационная управляемая ракета РВВ-СД
@@ -185,6 +205,14 @@ weapons/su_kh_59mk;изд. Д-9МК | Управляемая ракета Х-59�
 weapons/su_kh_59mk/short;Х-59МК
 weapons/su_kh_59mke;изд. Д-9МКЭ | Управляемая ракета Х-59МКЭ «Овод-МКЭ»
 weapons/su_kh_59mke/short;Х-59МКЭ
+weapons/su_kh_59mk2;изд. Д-9МК2 | Авиационная управляемая ракета Х-59МК2 «Овод-МК2»
+weapons/su_kh_59mk2/short;Х-59МК2
+weapons/su_kh_59mk2_cluster;изд. Д-9МК2 | Авиационная управляемая ракета Х-59МК2 «Овод-МК2» (4-кг шариковая осколочная авиационная бомба ШОАБ-4)
+weapons/su_kh_59mk2_cluster/short;Х-59МК2 (ШОАБ-4)
+weapons/su_kh_69;Авиационная управляемая ракета Х-69
+weapons/su_kh_69/short;Х-69
+weapons/su_kh_69_cluster;Авиационная управляемая ракета Х-69 (4-кг шариковая осколочная авиационная бомба ШОАБ-4)
+weapons/su_kh_69_cluster/short;Х-69 (ШОАБ-4)
 weapons/152mm_9M133_btr_82at_launcher_user_cannon;Пусковое устройство 9П163-1
 209mm_9m33;9М33М
 weapons/209mm_9M33A3_launcher_user_cannon;Пусковое устройство 9П35М2
@@ -219,6 +247,15 @@ weapons/cn_yj91_l_113;YJ91 | K/AKD91 Kòng Dì Daodàn (Пассивная ра�
 weapons/cn_yj91_l_113/short;K/AKD91 (ПРГС-6ВП)
 920mm_9m723;9М723
 500mm_9m729;9М729
+760mm_4k40;П-15М
+weapons/760mm_4k40_rubezh_rocket_launcher;Транспортно-пусковой контейнер КТ-161
+weapons/760mm_4k40_rubezh_rocket_launcher/short;КТ-161
+weapons/420mm_3m24;изд. 2-78 | 3М-24 | Противокорабельная управляемая ракета Х-35
+weapons/420mm_3m24/short;Х-35
+420mm_3m24;Х-35
+weapons/420mm_3k60_bal_rocket_launcher;Транспортно-пусковой контейнер 3С-34
+weapons/420mm_3k60_bal_rocket_launcher/short;3С-34
+880mm_8k14;Р-17
 
 //TORPEDOES
 weapons/su_45_54vt_1954_torpedo;Торпеда высотного торпедометания 45-54ВТ

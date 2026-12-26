@@ -1,57 +1,86 @@
 <ID|readonly|noverify>;<English>
-modification/il_spice/desc;Allows the installation of guided bombs: {unlockWeapons}
-modification/il_spice;SPICE
-modification/su_hod_pod/desc;Allows the installation of a Khod optical targeting pod.
-modification/su_hod_pod;Khod
-sensors/cn_hljp_345_ai;H/LJP-345
-sensors/us_an_apg_82_v_1;AN/APG-82(V)1
-sensors/it_aw_249_lws;LWS
-engine_model/4001;4001
-engine_model/merlin_30;Merlin-30
-engine_model/merlin-23;Merlin-23
-engine_model/hs_110;HS 110
-engine_model/hs_110_2;HS 110-2
-engine_model/hs_110_s2;HS 110-S2
-engine_model/mack_e9;MACK E9
-engine_model/l60_mk_4a;L60 Mk 4a
-engine_model/l60_mk_4b;L60 Mk 4b
-engine_model/l60_mk_7;L60 Mk 7
-engine_model/l60_mk_13a;L60 Mk 13a
-engine_model/sa_12200_vd;SA 12200 VD
-transmission_steer_type/side_final_drive;planetary steering mechanism
-transmission_steer_type/double_differential;double differential steering mechanism
-transmission_steer_type/twin_transmission;twin-gearbox steering mechanism
-transmission_steer_type/clutch_braking;clutch-brake steering mechanism
-transmission_steer_type/controlled_differential;controlled differential steering mechanism
-transmission_model/enc_200;ENC 200
-transmission_model/bv_5_sd_200_d;BV 5 SD
-transmission_model/xtg_411;XTG 411
-transmission_model/mt_75t;MT-75T
-transmission_model/tn_12;TN12
-transmission_model/tn_12_mk3;TN12 Mk3
-transmission_model/tn_37;TN37
-modification/cn_cm_502kg_mitl/desc;Allows the installation of CM-502KG (MITL) missiles.
-modification/cn_cm_502kg_mitl;CM-502KG (MITL)
-modification/jp_gcs_1/desc;Allows the installation of GCS-1 anti-ship bombs: {unlockWeapons}
-modification/jp_gcs_1;GCS-1
-modification/us_aim_26b/desc;Allows the installation of AIM-26B air-to-air missiles.
-modification/us_aim_26b;AIM-26B
-modification/MAW_system_heli_false_thermal_targets_large_dircm/desc;Missile approach warning system, allowing false heat target shoot off, and a directional infrared countermeasure system.
-modification/MAW_system_heli_false_thermal_targets_large_dircm;MAWS/DIRCM
-modification/atgm_spike_x4_mitl/desc;Allows the installation of additional Spike ER (MITL) missiles.
-modification/atgm_spike_x4_mitl;Spike ER /4 (MITL)
-modification/atgm_spike_nlos_mitl/desc;Allows the installation of Spike NLOS (MITL) missiles.
-modification/atgm_spike_nlos_mitl;Spike NLOS (MITL)
-modification/su_lmur_mitl/desc;Allows the installation of LMUR (MITL) missiles.
-modification/su_lmur_mitl;LMUR (MITL)
-modification/sws_flz_lwf_63_90/desc;Allows the installation of Flz Lwf 63/90 air-to-air missiles.
-modification/sws_flz_lwf_63_90;Flz Lwf 63/90
-counterMeasures/l_370v52;L-370V52
-counterMeasures/elt_577;ELT/577
-modification/su_r_98mr/desc;Allows the installation of R-98MR air-to-air missiles.
-modification/su_r_98mr;R-98MR
-modification/su_r_98mt/desc;Allows the installation of R-98MT air-to-air missiles.
-modification/su_r_98mt;R-98MT
-engine_model/CT7-8E;CT7-8E
-modification/ship_sonar;Sonar
-modification/ship_sonar/desc;Sonar allows to detect submarines
+modification/gps_atgm/desc;Allows the installation of GPS guided missiles: {unlockWeapons}
+modification/gps_atgm;GPS AGM
+modification/ir_atgm/desc;Allows the installation of IR guided missiles: {unlockWeapons}
+modification/ir_atgm;IR AGM
+modification/ch_gb6a/desc;Allows the installation of GB6A missile: {unlockWeapons}
+modification/ch_gb6a;GB6A
+modification/us_agm154c1_jsow/desc;Allows the installation of AGM-154C1 JSOW guided bombs.
+modification/us_agm154c1_jsow;AGM-154C1
+modification/rcs_change;%s to RCS
+sensors/su_spo-150-35;L-150-35
+sensors/su_n_035e_ols_35;N035E
+sensors/su_n_010me_ols_ue;N010ME Zhuk-ME
+sensors/su_mig_29_m_2_mlws;SOAR
+sensors/fr_thales_rdy_2;RDY-2
+sensors/fr_thales_rbe2;RBE2 AESA
+sensors/fr_spectra_rwr;SPECTRA DAR
+sensors/fr_spectra_lws;SPECTRA DAL
+sensors/fr_spectra_mlws;SPECTRA DDM-NG
+sensors/fr_thomson-csf_rdi;RDI
+sensors/uk_ferranti_blue_vixen;Blue Vixen
+sensors/uk_marconi_s_400;S-400
+sensors/uk_marconi_type_226;Type 226
+sensors/il_el_m_2001b;EL/M-2001B
+sensors/il_el_m_2032;EL/M-2032
+sensors/il_el_m_2052;EL/M-2052
+sensors/uk_esd_ra_20_s_search;RA-20 S
+sensors/de_polux_track;Pollux
+sensors/de_trs_3000_search;TRS 3030 Triton
+engine_model/10zf_22wt;10ZF 22WT
+engine_model/meteor_mk_1;Meteor 1
+engine_model/meteor_mk_3;Meteor 3
+engine_model/meteor_mk_4;Meteor 4
+engine_model/meteor_mk_4a;Meteor 4A
+engine_model/meteor_mk_4b;Meteor 4B
+engine_model/meteor_mk_5;Meteor V
+engine_model/gtd_1400;GTD-1250 Uprated
+engine_model/merlin-2;Merlin-II
+engine_model/spa_18_vt;18 VT
+transmission_model/type_41;Type H41
+transmission_model/type_z_51r;Type Z.51R
+transmission_model/type_h_51d;Type H51D
+transmission_model/type_z_5;Type Z5
+modification/swd_rb98/desc;Allows the installation of RB 98 air-to-air missiles.
+modification/swd_rb98;RB 98
+modification/ir_yasin;Yasin
+modification/ir_yasin/desc;Allows the installation of Yasin guided bombs.
+modification/ir_qadr;Qadr
+modification/ir_qadr/desc;Allows the installation of Qadr guided bombs.
+modification/ir_bina;Bina
+modification/ir_bina/desc;Allows the installation of Bina guided missiles.
+modification/ir_fadak_1;Fadak-1
+modification/ir_fadak_1/desc;Allows the installation of unguided Fadak-1 rockets.
+modification/ir_shafagh;Shafagh
+modification/ir_shafagh/desc;Allows the installation of unguided Shafagh rockets.
+modification/oghab_11;Oghab-11
+modification/oghab_11/desc;Allows the installation of the Oghab-11 targeting pod.
+modification/us_aim_9x_block_2/desc;Allows the installation of AIM-9X Block II air-to-air missiles.
+modification/us_aim_9x_block_2;AIM-9X-2
+modification/us_aim_9p5/desc;Allows the installation of AIM-9P-5 air-to-air missiles.
+modification/us_aim_9p5;AIM-9P-5
+modification/fr_mica_ir/desc;Allows the installation of MICA-IR air-to-air missiles.
+modification/fr_mica_ir;MICA-IR
+modification/su_r_74m/desc;Allows the installation of R-74M air-to-air missiles.
+modification/su_r_74m;R-74M
+modification/su_r_74m2/desc;Allows the installation of R-74M2 air-to-air missiles.
+modification/su_r_74m2;R-74M2
+modification/su_rvv_md/desc;Allows the installation of RVV-MD air-to-air missiles.
+modification/su_rvv_md;RVV-MD
+modification/su_rvv_md2/desc;Allows the installation of RVV-MD2 air-to-air missiles.
+modification/su_rvv_md2;RVV-MD2
+modification/de_aim2000/desc;Allows the installation of AIM-2000 IRIS-T air-to-air missiles.
+modification/de_aim2000;IRIS-T
+modification/uk_aim132/desc;Allows the installation of AIM-132 ASRAAM air-to-air missiles.
+modification/uk_aim132;ASRAAM
+modification/il_python_4/desc;Allows the installation of Python 4 air-to-air missiles.
+modification/il_python_4;Python 4
+modification/il_python_5/desc;Allows the installation of Python 5 air-to-air missiles.
+modification/il_python_5;Python 5
+modification/cn_pl10/desc;Allows the installation of PL-10 air-to-air missiles.
+modification/cn_pl10;PL-10
+modification/us_mine_mk10_mod3/desc;Allows the installation of mines.
+modification/us_mine_mk10_mod3;Mk 10 Mod 3
+aps/arena;Arena
+engine_model/f135_pw_100;F135-PW-100
+engine_model/ws_21;WS-21

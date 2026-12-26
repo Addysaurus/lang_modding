@@ -131,14 +131,15 @@ il_28_china_2;␗ 伊尔28
 
 //CHINA AIRCRAFT - VEHICLE/FAMILY START: RANK 6
 mig-19j_6a_shop;J6A
-mig-19j_6a_0;"<color=#81c3fc>Опытно-конструкторское бюро № 155 СМ-7/3 <color=@commonTextColor>/</color> 国营松陵机械厂</color>
+mig-19j_6a_0;"<color=#81c3fc>Опытно-конструкторское бюро № 155 СМ-7/3 <color=@commonTextColor>/</color>
+国营松陵机械厂</color>
 <color=#919191>东风103 <color=@commonTextColor>|</color> 59式甲歼击机 <color=@commonTextColor>|</color> J6甲型歼击机</color>
 J6A型飞机"
 mig-19j_6a_1;J6A
 mig-19j_6a_2;J6
 
 j_7_mk2_shop;J7II
-j_7_mk2_0;"<color=#81c3fc>Опытно-конструкторское бюро № 155 <color=@commonTextColor>/</color> 国营132厂</color>
+j_7_mk2_0;"<color=#81c3fc>Опытно-конструкторское бюро № 155 <color=@commonTextColor>/</color> 国营一三二厂</color>
 J7II型飞机"
 j_7_mk2_1;J7II
 j_7_mk2_2;J7
@@ -257,6 +258,14 @@ cn_type_58_0;"<color=#81c3fc>Уральский танковый завод № 
 <color=#adadad>(1960)</color>"
 cn_type_58_1;␗ 特34 (1960)
 cn_type_58_2;Medium Tank
+
+cn_t_34_85_tpo_50_shop;␗ 特34 (ТПО-50)
+cn_t_34_85_tpo_50_0;"<color=#81c3fc>Государственный союзный завод № 112 <color=@commonTextColor>+</color> Уральский танковый завод
+№ 183</color>
+␗ 特34中型坦克
+<color=#adadad>(May 1945) (Тяжелый пехотный огнемет ТПО-50)</color>"
+cn_t_34_85_tpo_50_1;␗ 特34 (ТПО-50)
+cn_t_34_85_tpo_50_2;Medium Tank
 
 cn_t_34_85_zis_53_no215_shop;␗ 特34 (1944) (战车第2师)
 cn_t_34_85_zis_53_no215_0;"<color=#81c3fc>Уральский танковый завод № 183</color>

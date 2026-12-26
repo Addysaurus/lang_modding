@@ -70,6 +70,11 @@ modification/fab_9000;ФАБ-9000
 modification/fab_9000/desc;"Loadout unlocked:
 • 9407 kg <color=@userlogColoredText>ФАБ-9000</color> <color=#ff6f00>BMB</color>"
 
+modification/ir_yasin;Yāsīn
+modification/ir_yasin/desc;"Loadout unlocked:
+•  <color=@userlogColoredText>БД3-57МТ</color>:
+  •  {unlockWeapons}"
+
 //ROCKETS
 modification/su_s25l;С-25ЛД
 modification/su_s25l/desc;"Loadout unlocked:
@@ -82,6 +87,18 @@ modification/br_vz_128_m15/desc;"Loadout unlocked:
 • <color=@userlogColoredText>Л128-04МД</color>:
   • {unlockWeapons}"
 
+modification/ir_fadak_1;Fadak-1
+modification/ir_fadak_1/desc;"Loadout unlocked:
+• <color=@userlogColoredText>БД3-57МТ</color>:
+  • <color=@userlogColoredText>Б-8М1</color>:
+    • {unlockWeapons}"
+
+modification/ir_shafagh;Shafagh
+modification/ir_shafagh/desc;"Loadout unlocked:
+• <color=@userlogColoredText>БД3-57МТ</color>:
+  • <color=@userlogColoredText>АПУ-68УМ</color>:
+    • {unlockWeapons}"
+
 //MISSILES
 modification/mig_25_r_40rd;Р-40РД
 modification/mig_25_r_40rd/desc;"Loadout unlocked:
@@ -91,6 +108,26 @@ modification/mig_25_r_40rd/desc;"Loadout unlocked:
 modification/mig_25_r_40td;Р-40ТД
 modification/mig_25_r_40td/desc;"Loadout unlocked:
 • <color=@userlogColoredText>АПУ-84-46</color>:
+  • {unlockWeapons}"
+
+modification/su_r_74m;Р-74М
+modification/su_r_74m/desc;"Loadout unlocked:
+• <color=@userlogColoredText>АПУ-73-1Д</color>:
+  • {unlockWeapons}"
+
+modification/su_r_74m2;Р-74М2
+modification/su_r_74m2/desc;"Loadout unlocked:
+• <color=@userlogColoredText>АПУ-73-1Д</color>:
+  • {unlockWeapons}"
+
+modification/su_rvv_md;РВВ-МД
+modification/su_rvv_md/desc;"Loadout unlocked:
+• <color=@userlogColoredText>АПУ-73-1Д</color>:
+  • {unlockWeapons}"
+
+modification/su_rvv_md2;РВВ-МД2
+modification/su_rvv_md2/desc;"Loadout unlocked:
+• <color=@userlogColoredText>АПУ-73-1Д</color>:
   • {unlockWeapons}"
 
 modification/su_r_98mr;Р-98МР
@@ -150,6 +187,16 @@ modification/su_arm/desc;"Loadout unlocked:
   • <color=@userlogColoredText>АКУ-58АЭ</color>, <color=@userlogColoredText>АПУ-68УМ</color>, <color=@userlogColoredText>DF-4</color>, <color=@userlogColoredText>PF12</color>, <color=@userlogColoredText>PF10X</color>, <color=@userlogColoredText>GDJ-49B</color>:
     • {unlockWeapons}"
 
+modification/ir_atgm;Х-38МТ / 59МК2 / 2 (ШОАБ-4)
+modification/ir_atgm/desc;"Loadout unlocked:
+• <color=@userlogColoredText>АКУ-58А</color>:
+  • {unlockWeapons}"
+
+modification/gps_atgm;Х-36 / 69 / 69 (ШОАБ-4)
+modification/gps_atgm/desc;"Loadout unlocked:
+• <color=@userlogColoredText>АКУ-58А</color>:
+  • {unlockWeapons}"
+
 modification/rs_e_24_a1;Е-24-А1
 modification/rs_e_24_a1/desc;"Loadout unlocked:
 • <color=@userlogColoredText>АПУ-68УМ2</color>:
@@ -178,6 +225,12 @@ modification/rs_vrvz_240;ВРВЗ-240
 modification/rs_vrvz_240/desc;"Loadout unlocked:
 • <color=@userlogColoredText>АПУ-68УМ2</color>:
   • {unlockWeapons}"
+
+modification/ir_bina;Bīnā
+modification/ir_bina/desc;"Loadout unlocked:
+• <color=@userlogColoredText>БД3-57МТ</color>, <color=@userlogColoredText>С-52-8812-300</color>:
+  • <color=@userlogColoredText>LAU-117/A(V)2/A</color>:
+    • {unlockWeapons}"
 
 //CHINA ROCKETS
 modification/j_7_hf5;С-5К
@@ -248,3 +301,8 @@ modification/tv_atgm/desc;"Loadout unlocked:
 modification/su_hod_pod;Ход
 modification/su_hod_pod/desc;"Loadout unlocked:
 • {unlockWeapons}"
+
+modification/oghab_11;'Aghāb-11
+modification/oghab_11/desc;"Loadout unlocked:
+• <color=@userlogColoredText>БД3-57МТ</color>:
+  • {unlockWeapons}"

@@ -939,27 +939,34 @@ f_16aj_1;▅ F-16AJ
 f_16aj_2;▅ F-16
 
 f_2a_shop;F-2A (C10)
-f_2a_0;"<color=#81c3fc>General Dynamics Corporation F-16 Agile Falcon <color=@commonTextColor>/</color> 三菱重工業</color>
+f_2a_0;"<color=#81c3fc>三菱重工業名古屋航空機製作所、小牧南工場</color>
 F-2A
 <color=#adadad>(C10ロット)</color>"
 f_2a_1;F-2A
 f_2a_2;F-2
 
 f_2a_adtw_shop;XF-2A (飛開実団)
-f_2a_adtw_0;"<color=#81c3fc>General Dynamics Corporation F-16 Agile Falcon <color=@commonTextColor>/</color> 三菱重工業</color>
+f_2a_adtw_0;"<color=#81c3fc>三菱重工業名古屋航空機製作所、小牧南工場</color>
 XF-2A
 <color=@currencyGoldColor>飛行開発実験団</color>"
 f_2a_adtw_1;XF-2A
 f_2a_adtw_2;XF-2
 
 f_2a_killstreak_shop;☢ F-2A (C10)
-f_2a_killstreak_0;"<color=#81c3fc>General Dynamics Corporation F-16 Agile Falcon <color=@commonTextColor>/</color> 三菱重工業</color>
+f_2a_killstreak_0;"<color=#81c3fc>三菱重工業名古屋航空機製作所、小牧南工場</color>
 ☢ F-2A
 <color=#adadad>(C10ロット)</color>"
 f_2a_killstreak_1;☢ F-2A
 f_2a_killstreak_2;☢ F-2
 
 //AIRCRAFT - VEHICLE/FAMILY START: RANK 9
+f_35a_japan_shop;▅ F-35A-3F
+f_35a_japan_0;"<color=#81c3fc>三菱重工業名古屋航空機製作所、小牧南工場</color>
+<color=#ff8c80>Joint Strike Fighter</color>
+▅ F-35A-3F
+<color=#adadad>(Lot 12) (TR-2)</color>"
+f_35a_japan_1;▅ F-35A
+f_35a_japan_2;▅ F-35
 
 //HELICOPTERS - VEHICLE/FAMILY START: RANK 5
 uh_1b_japan_shop;▅ UH-1B
@@ -1302,7 +1309,7 @@ jp_type_61_2;Medium Tank
 jp_type_61_mod_shop;61TK (C) (13戦-3)
 jp_type_61_mod_0;"<color=#81c3fc>三菱重工業</color>
 61式戦車C型
-<color=@currencyGoldColor>第13戦車大隊, 第3戦車中隊</color>"
+<color=@currencyGoldColor>第13戦車大隊、第3戦車中隊</color>"
 jp_type_61_mod_1;61TK (C)
 jp_type_61_mod_2;Medium Tank
 
@@ -1446,6 +1453,12 @@ jp_icv_ifv_prototype_0;"<color=#81c3fc>三菱重工業</color>
 24式装輪装甲戦闘車"
 jp_icv_ifv_prototype_1;24WAFV
 jp_icv_ifv_prototype_2;WIFV
+
+jp_mmpm_shop;MPM-MR
+jp_mmpm_0;"<color=#81c3fc>トヨタ自動車株式会社 BXD10 <color=@commonTextColor>/</color> 川崎重工業</color>
+中距離多目的誘導弾"
+jp_mmpm_1;MPM-MR
+jp_mmpm_2;ATMC
 
 jp_type_10_prototype_shop;新TK 3号 (transport)
 jp_type_10_prototype_0;"<color=#81c3fc>技術研究本部 <color=@commonTextColor>+</color> 三菱重工業</color>
@@ -2101,6 +2114,14 @@ jp_cruiser_agano_2;Light Cruiser
 jp_cruiser_agano_EC_0;二等巡洋艦 | 阿賀野型巡洋艦 (C-41-II) | 阿賀野 (1943)
 jp_cruiser_agano_EC_1;阿賀野
 jp_cruiser_agano_EC_2;Light Cruiser
+
+jp_destroyer_akizuki1959_shop;あきづき (DD-161)
+jp_destroyer_akizuki1959_0;"<color=#81c3fc>三菱重工業長崎造船所</color>
+<color=#5cae63>F-105</color>
+<color=#fffa62>甲型護衛艦 <color=@commonTextColor>|</color> あきづき型護衛艦</color>
+あきづき (DD-161)"
+jp_destroyer_akizuki1959_1;あきづき
+jp_destroyer_akizuki1959_2;Destroyer
 
 jp_cruiser_oyodo_shop;大淀
 jp_cruiser_oyodo_0;"<color=#81c3fc>呉海軍工廠 <color=@commonTextColor>/</color> 第百一海軍施設部</color>

@@ -32,6 +32,8 @@ weapons/25mm_zpt90_user_cannon;ZPT1990式25毫米坦克炮
 weapons/30mm_Bushmaster_2_Mk_44_cm34_user_cannon;MK44型30公厘機砲
 weapons/30mm_pgz_625_user_cannon;630型30毫米高射机关炮
 weapons/30mm_hpj11_naval_user_cannon;1130型11管30毫米舰炮 | H/PJ11型11管30毫米舰炮
+weapons/30mm_77_type730_naval_user_cannon;730型7管30毫米舰炮 | H/PJ12型7管30毫米舰炮
+weapons/30mm_77_type730_naval_user_cannon/short;H/PJ12
 weapons/cannonType30_1;30毫米1型航空机炮
 weapons/cannonType30_1/short;30-1型
 weapons/cannonType_30_4;30毫米4型航空机炮
@@ -140,6 +142,10 @@ weapons/cn_gp_500_4;500公斤4型航空爆破炸弹
 weapons/cn_gp_500_4/short;500-4型
 weapons/cn_ls_500j;K/YJG500型500公斤激光制导炸弹
 weapons/cn_ls_500j/short;K/YJG500
+weapons/ch_gb6a_cluster;GB500C型500公斤动力增程航空布撤武器 | GB6A型500公斤动力增程航空布撤武器
+weapons/ch_gb6a_cluster/short;GB6A
+weapons/ch_gb6a_penetration;GB500C型500公斤动力增程航空布撤武器 | GB6A型500公斤动力增程航空布撤武器 (penetrating warhead)
+weapons/ch_gb6a_penetration/short;GB6A (penetrating)
 weapons/cn_ls_1000j;GB1000型1000公斤激光卫星制导炸弹
 weapons/cn_ls_1000j/short;GB1000
 weapons/cn_gp_1500_2;1500公斤2型航空爆破炸弹
@@ -190,16 +196,30 @@ weapons/cn_pl8b;PL8B | K/AKK8B空空导弹
 weapons/cn_pl8b/short;K/AKK8B
 weapons/cn_pl8b_default;PL8B | K/AKK8B空空导弹
 weapons/cn_pl8b_default/short;K/AKK8B
+weapons/cn_pl10;PL10E空空导弹
+weapons/cn_pl10/short;PL10E
+weapons/cn_pl10_default;PL10E空空导弹
+weapons/cn_pl10_default/short;PL10E
 weapons/cn_pl11;PL11 | K/AKK11空空导弹
 weapons/cn_pl11/short;K/AKK11
 weapons/cn_pl12;SD10A空空导弹
 weapons/cn_pl12/short;SD10A
 weapons/cn_pl12_default;SD10A空空导弹
 weapons/cn_pl12_default/short;SD10A
+weapons/cn_pl12_ejection;SD10A空空导弹
+weapons/cn_pl12_ejection/short;SD10A
 weapons/cn_pl12a;PL12AE空空导弹
 weapons/cn_pl12a/short;PL12AE
 weapons/cn_pl12a_default;PL12AE空空导弹
 weapons/cn_pl12a_default/short;PL12AE
+weapons/cn_pl12a_ejection;PL12AE空空导弹
+weapons/cn_pl12a_ejection/short;PL12AE
+weapons/cn_pl12a_ejection_default;PL12AE空空导弹
+weapons/cn_pl12a_ejection_default/short;PL12AE
+weapons/cn_pl12a_foldable_ejection;PL12AE空空导弹
+weapons/cn_pl12a_foldable_ejection/short;PL12AE
+weapons/cn_pl12a_foldable_ejection_default;PL12AE空空导弹
+weapons/cn_pl12a_foldable_ejection_default/short;PL12AE
 weapons/cn_pl15;PL15 | K/AKK15空空导弹
 weapons/cn_pl15/short;K/AKK15
 weapons/cn_pl15_default;PL15 | K/AKK15空空导弹
@@ -230,6 +250,10 @@ weapons/cn_yj91as;YJ91A | H/AKJ91空舰导弹
 weapons/cn_yj91as/short;H/AKJ91
 weapons/cn_ld10;LD10轻型近程反辐射导弹
 weapons/cn_ld10/short;LD10
+weapons/cn_ld10_ejection;LD10轻型近程反辐射导弹
+weapons/cn_ld10_ejection/short;LD10
+weapons/cn_ld10_foldable_ejection;LD10轻型近程反辐射导弹
+weapons/cn_ld10_foldable_ejection/short;LD10
 weapons/cn_cm_102;CM102反辐射导弹武器系统
 weapons/cn_cm_102/short;CM102
 weapons/cn_ba_11;BA-11A型空地导弹
@@ -272,6 +296,8 @@ atgm_302;302
 weapons/atgm_302/short;302
 weapons/152mm_hj_9_launcher_user_cannon;HJ-9 | AFT09重型反坦克导弹发射车
 152mm_hj9;AFT09
+weapons/140mm_red_arrow_12_rocket_launchr_user_cannon;HJ-12型反坦克导弹发控装置
+weapons/140mm_red_arrow_12_rocket_launchr_user_cannon/short;HJ-12
 weapons/70mm_QN201DD_rocket_launcher;QN201经济型多用途导弹发射架
 weapons/70mm_QN201DD_rocket_launcher/short;QN201
 70mm_QN201DD;QN201

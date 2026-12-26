@@ -7,6 +7,8 @@ modification/ship_sonar;Sonar
 modification/ship_sonar/desc;Sonar uses sound waves to detect underwater signatures such as submarines.
 modification/MAW_system_heli_false_thermal_targets_large_dircm;MAWS / DIRCM
 modification/MAW_system_heli_false_thermal_targets_large_dircm/desc;Installs a missile approach warning system to automatically deploy countermeasures and a directional infrared countermeasure system.
+modification/ship_main_degaussing;Degaussing coils
+modification/ship_main_degaussing/desc;Installs degaussing coils that weaken the magnetic field of the hull, shortening the distance at which the magnetic fuses of torpedoes trigger.
 
 //USA GUNS
 modification/a_26_gunpod;Gunpod
@@ -160,6 +162,12 @@ modification/us_gbu_53/desc;"Loadout unlocked:
   • <color=@userlogColoredText>BRU-55A/A</color>, <color=@userlogColoredText>BRU-61/A</color>:
     • {unlockWeapons}"
 
+modification/us_agm154c1_jsow;AGM-154C-1
+modification/us_agm154c1_jsow/desc;"Loadout unlocked:
+• <color=@userlogColoredText>SUU-63A/A</color>, <color=@userlogColoredText>SUU-79A/A</color>, <color=@userlogColoredText>SUU-95/A</color>:
+  • <color=@userlogColoredText>BRU-36A/A</color>, <color=@userlogColoredText>BRU-55A/A</color>, <color=@userlogColoredText>BRU-68/A</color>:
+    • {unlockWeapons}"
+
 //GERMANY BOMBS
 modification/etc1600;P.C. 1600
 modification/etc1600/desc;"Loadout unlocked:
@@ -253,6 +261,15 @@ modification/fab_5000/desc;"Loadout unlocked:
 modification/fab_9000;FAB-9000
 modification/fab_9000/desc;"Loadout unlocked:
 • 9407 kg <color=@userlogColoredText>FAB-9000</color> <color=#ff6f00>BMB</color>"
+
+modification/ir_yasin;Yāsīn
+modification/ir_yasin/desc;"Loadout unlocked:
+•  <color=@userlogColoredText>BD3-57MT</color>:
+  •  {unlockWeapons}"
+
+modification/ir_qadr;GBU-67/9A
+modification/ir_qadr/desc;"Loadout unlocked:
+•  {unlockWeapons}"
 
 //UK BOMBS
 modification/uk_bomb_520lb;H.E., R.L., 520-lb, Mk. I/N
@@ -488,6 +505,11 @@ modification/cn_ls_laser/desc;"Loadout unlocked:
 • <color=@userlogColoredText>GDJ-6</color>, <color=@userlogColoredText>GDJ-49B</color>, <color=@userlogColoredText>GDJ-II18A</color>, <color=@userlogColoredText>GDJ-III25A</color>:
   • {unlockWeapons}"
 
+modification/ch_gb6a;GB6A
+modification/ch_gb6a/desc;"Loadout unlocked:
+• <color=@userlogColoredText>GDJ-6</color>, <color=@userlogColoredText>GDJ-49B</color>:
+  • {unlockWeapons}"
+
 //ITALY BOMBS
 modification/su_fab_250_us_mk82;FAB-250M-62 / Mk 82 Mod 0
 modification/su_fab_250_us_mk82/desc;"Loadout unlocked: 227 kg <color=@userlogColoredText>FAB-250M-62</color> bomb.
@@ -560,6 +582,12 @@ modification/br_vz_128_m15;BR-VZ-128 M80
 modification/br_vz_128_m15/desc;"Loadout unlocked:
 • <color=@userlogColoredText>L128-04MD</color>:
   • {unlockWeapons}"
+
+modification/ir_fadak_1;Fadak-1
+modification/ir_fadak_1/desc;"Loadout unlocked:
+• <color=@userlogColoredText>BD3-57MT</color>:
+  • <color=@userlogColoredText>B-8M1</color>:
+    • {unlockWeapons}"
 
 //UK ROCKETS
 modification/in_nasser_240;Naṣr 240
@@ -645,8 +673,22 @@ modification/us_aim_4g;AIM-4G
 modification/us_aim_4g/desc;"Loadout unlocked:
 • {unlockWeapons}"
 
+modification/us_aim_9p5;AIM-9P-5
+modification/us_aim_9p5/desc;"Loadout unlocked:
+• <color=@userlogColoredText>16S301-803</color>:
+  • <color=@userlogColoredText>16S210-503</color>:
+    • {unlockWeapons}"
+
 modification/us_aim_9n;AIM-9N
 modification/us_aim_9n/desc;Loadout unlocked: <color=@userlogColoredText>AIM-9N Sidewinder</color> infrared-guided air-to-air missile.
+
+modification/us_aim_9x_block_2;AIM-9X-2
+modification/us_aim_9x_block_2/desc;"Loadout unlocked:
+• <color=@userlogColoredText>SUU-59B/A</color>, <color=@userlogColoredText>SUU-79A/A</color>, <color=@userlogColoredText>SUU-80A/A</color>:
+  • <color=@userlogColoredText>BRU-32B/A</color>, <color=@userlogColoredText>ADU-552A/A</color>:
+    • <color=@userlogColoredText>LAU-115C/A</color>:
+      • <color=@userlogColoredText>LAU-128C/A</color>:
+        • {unlockWeapons}"
 
 modification/us_aim_26b;AIM-26B
 modification/us_aim_26b/desc;"Loadout unlocked:
@@ -720,7 +762,7 @@ modification/us_agm_179_ir/desc;Loadout unlocked: <color=@userlogColoredText>JAG
 
 modification/us_arm;ARM
 modification/us_arm/desc;"Loadout unlocked:
-• <color=@userlogColoredText>SUU-63A/A</color>, <color=@userlogColoredText>SUU-79A/A</color>, <color=@userlogColoredText>SUU-80/A</color>, <color=@userlogColoredText>LM-765</color>:
+• <color=@userlogColoredText>SUU-63A/A</color>, <color=@userlogColoredText>SUU-79A/A</color>, <color=@userlogColoredText>SUU-80/A</color>, <color=@userlogColoredText>LM 765</color>:
   • <color=@userlogColoredText>LAU-118/A</color>, <color=@userlogColoredText>MAU-12C/A</color>:
     • {unlockWeapons}"
 
@@ -743,6 +785,12 @@ modification/sws_flz_lwf_63_90/desc;"Loadout unlocked:
 
 modification/sws_flz_lwf_ll_64;Flz.Lwf. LL 64/79
 modification/sws_flz_lwf_ll_64/desc;"Loadout unlocked: <color=@userlogColoredText>Flz.Lwf. LL 64/79 ""FALCO""</color> semi-active radar-homing air-to-air missile."
+
+modification/de_aim2000;IRIS-T
+modification/de_aim2000/desc;"Loadout unlocked:
+• <color=@userlogColoredText>ITSPL</color>, <color=@userlogColoredText>TMC</color>:
+  • {unlockWeapons}"
+
 modification/flz_lwf_lb_66;Flz.Lwf. LB 66
 modification/flz_lwf_lb_66/desc;"Loadout unlocked: <color=@userlogColoredText>Flz.Lwf. LB 66 ""NORAS""</color> radio-guided air-to-ground missile."
 
@@ -755,6 +803,26 @@ modification/mig_25_r_40rd/desc;"Loadout unlocked:
 modification/mig_25_r_40td;R-40TD
 modification/mig_25_r_40td/desc;"Loadout unlocked:
 • <color=@userlogColoredText>APU-84-46</color> pylon:
+  • {unlockWeapons}"
+
+modification/su_r_74m;R-74M
+modification/su_r_74m/desc;"Loadout unlocked:
+• <color=@userlogColoredText>APU-73-1D</color>:
+  • {unlockWeapons}"
+
+modification/su_r_74m2;R-74M2
+modification/su_r_74m2/desc;"Loadout unlocked:
+• <color=@userlogColoredText>APU-73-1D</color>:
+  • {unlockWeapons}"
+
+modification/su_rvv_md;RVV-MD
+modification/su_rvv_md/desc;"Loadout unlocked:
+• <color=@userlogColoredText>APU-73-1D</color>:
+  • {unlockWeapons}"
+
+modification/su_rvv_md2;RVV-MD2
+modification/su_rvv_md2/desc;"Loadout unlocked:
+• <color=@userlogColoredText>APU-73-1D</color>:
   • {unlockWeapons}"
 
 modification/su_r_98mr;R-98MR
@@ -825,6 +893,16 @@ modification/rs_e_24_a1/desc;"Loadout unlocked:
 • <color=@userlogColoredText>APU-68UM2</color>:
   • {unlockWeapons}"
 
+modification/ir_atgm;Kh-38MT / 59MK2 / 2 (ShOAB-4)
+modification/ir_atgm/desc;"Loadout unlocked:
+• <color=@userlogColoredText>AKU-58A</color>:
+  • {unlockWeapons}"
+
+modification/gps_atgm;Kh-36 / 69 / 69 (ShOAB-4)
+modification/gps_atgm/desc;"Loadout unlocked:
+• <color=@userlogColoredText>AKU-58A</color>:
+  • {unlockWeapons}"
+
 modification/rs_grom;GROM
 modification/rs_grom/desc;"Loadout unlocked:
 • <color=@userlogColoredText>LAU-117/A</color>:
@@ -849,7 +927,24 @@ modification/rs_vrvz_240/desc;"Loadout unlocked:
 • <color=@userlogColoredText>APU-68UM2</color>:
   • {unlockWeapons}"
 
+modification/ir_bina;Bīnā
+modification/ir_bina/desc;"Loadout unlocked:
+• <color=@userlogColoredText>BD3-57MT</color>, <color=@userlogColoredText>S-52-8812-300</color>:
+  • <color=@userlogColoredText>LAU-117/A(V)2/A</color>:
+    • {unlockWeapons}"
+
+modification/ir_shafagh;Shafagh
+modification/ir_shafagh/desc;"Loadout unlocked:
+• <color=@userlogColoredText>BD3-57MT</color>:
+  • <color=@userlogColoredText>APU-68UM</color>:
+    • {unlockWeapons}"
+
 //UK MISSILES
+modification/uk_aim132;ASRAAM Block 2
+modification/uk_aim132/desc;"Loadout unlocked:
+• <color=@userlogColoredText>ITSPL</color>, <color=@userlogColoredText>TMC</color>:
+  • {unlockWeapons}"
+
 modification/uk_sea_eagle;Sea Eagle
 modification/uk_sea_eagle/desc;"Loadout unlocked:
 • Pylon:
@@ -941,6 +1036,12 @@ modification/cn_pl8b/desc;"Loadout unlocked:
     • <color=@userlogColoredText>K/AKK8B</color> <color=#ff6f00>AAM-IR</color>
   • <color=@userlogColoredText>PF10X</color> missile launcher:
     • <color=@userlogColoredText>K/AKK8B</color> <color=#ff6f00>AAM-IR</color>"
+
+modification/cn_pl10;PL10E
+modification/cn_pl10/desc;"Loadout unlocked:
+• <color=@userlogColoredText>GDJ-1B</color>, <color=@userlogColoredText>GDJ-6</color>:
+  • <color=@userlogColoredText>PF8KZ</color>, <color=@userlogColoredText>PF10X</color>, <color=@userlogColoredText>PF95W</color>:
+    • {unlockWeapons}"
 
 modification/cn_pl12;SD10A
 modification/cn_pl12/desc;"Loadout unlocked:
@@ -1065,6 +1166,16 @@ modification/tv_atgm/desc;"Loadout unlocked:
 //ITALY MISSILES
 
 //FRANCE MISSILES
+modification/fr_mica_ir;MICA IR
+modification/fr_mica_ir/desc;"Loadout unlocked:
+• <color=@userlogColoredText>LM 3266</color>:
+  • {unlockWeapons}"
+
+modification/fr_mica_em;MICA EM
+modification/fr_mica_em/desc;"Loadout unlocked:
+• <color=@userlogColoredText>LM 3266</color>:
+  • {unlockWeapons}"
+
 modification/fr_pgm_tv;PGM 500/2 / 2000/2
 modification/fr_pgm_tv/desc;"Loadout unlocked:
 • <color=@userlogColoredText>Pylon type 6075</color>, <color=@userlogColoredText>Pylon type 9012</color>:
@@ -1105,7 +1216,22 @@ modification/swd_rb74m/desc;"Loadout unlocked:
 • <color=@userlogColoredText>balk 1V</color>, <color=@userlogColoredText>balk 1H</color>, <color=@userlogColoredText>balk 2V</color>, <color=@userlogColoredText>balk 2H</color>, <color=@userlogColoredText>balk 3V</color>, <color=@userlogColoredText>balk 3H</color> pylons:
   • <color=@userlogColoredText>rb 74 (REMO)</color> <color=#ff6f00>AAM-IR</color>"
 
+modification/swd_rb98;rb 98
+modification/swd_rb98/desc;"Loadout unlocked:
+• <color=@userlogColoredText>balk 1V</color>, <color=@userlogColoredText>balk 1H</color>, <color=@userlogColoredText>balk 2V</color>, <color=@userlogColoredText>balk 2H</color>, <color=@userlogColoredText>balk 3V</color>, <color=@userlogColoredText>balk 3H</color>:
+  • {unlockWeapons}"
+
 //ISRAEL MISSILES
+modification/il_python_4;Piton 4
+modification/il_python_4/desc;"Loadout unlocked:
+• <color=@userlogColoredText>16S301-803</color>:
+  • <color=@userlogColoredText>16S210-503</color>:
+    • {unlockWeapons}"
+
+modification/il_python_5;Piton 5
+modification/il_python_5/desc;"Loadout unlocked:
+• {unlockWeapons}"
+
 modification/is_delilah;Delilah (EO)
 modification/is_delilah/desc;"Loadout unlocked:
 • <color=@userlogColoredText>WWP</color>
@@ -1158,9 +1284,72 @@ modification/anti_radiation_missile_type_c/desc;"Loadout unlocked:
 
 modification/asm;AShM
 modification/asm/desc;"Loadout unlocked:
-• <color=@userlogColoredText>GDJ-6</color>:
+• <color=@userlogColoredText>GDJ-6</color>, <color=@userlogColoredText>balk 2V</color>, <color=@userlogColoredText>balk 2H</color>, <color=@userlogColoredText>balk 3V</color>, <color=@userlogColoredText>balk 3H</color>:
   • <color=@userlogColoredText>AKU-58AÈ</color>, <color=@userlogColoredText>DF-4</color>, <color=@userlogColoredText>GDJ-49B</color>:
     • {unlockWeapons}"
+
+//USA TORPEDOES
+
+//GERMANY TORPEDOES
+
+//USSR TORPEDOES
+
+//UK TORPEDOES
+
+//JAPAN TORPEDOES
+
+//CHINA TORPEDOES
+
+//ITALY TORPEDOES
+
+//FRANCE TORPEDOES
+
+//SWEDEN TORPEDOES
+
+//ISRAEL TORPEDOES
+
+//USA DEPTH CHARGES
+
+//GERMANY DEPTH CHARGES
+
+//USSR DEPTH CHARGES
+
+//UK DEPTH CHARGES
+
+//JAPAN DEPTH CHARGES
+
+//CHINA DEPTH CHARGES
+
+//ITALY DEPTH CHARGES
+
+//FRANCE DEPTH CHARGES
+
+//SWEDEN DEPTH CHARGES
+
+//ISRAEL DEPTH CHARGES
+
+//USA MINES
+modification/us_mine_mk10_mod3;Mk 10 Mod 3
+modification/us_mine_mk10_mod3/desc;"Loadout unlocked:
+• {unlockWeapons}"
+
+//GERMANY MINES
+
+//USSR MINES
+
+//UK MINES
+
+//JAPAN MINES
+
+//CHINA MINES
+
+//ITALY MINES
+
+//FRANCE MINES
+
+//SWEDEN MINES
+
+//ISRAEL MINES
 
 //USA SENSORS
 modification/us_an_aas_38b_pod;AN/AAS-38B
@@ -1187,6 +1376,11 @@ modification/laser_rangefinder_lws_sep/desc;"System unlocked:
 modification/su_hod_pod;Khot
 modification/su_hod_pod/desc;"Loadout unlocked:
 • {unlockWeapons}"
+
+modification/oghab_11;'Aghāb-11
+modification/oghab_11/desc;"Loadout unlocked:
+• <color=@userlogColoredText>BD3-57MT</color>:
+  • {unlockWeapons}"
 
 //UK SENSORS
 
@@ -3456,8 +3650,8 @@ modification/ir_sedjil/desc;Allows the installation of AIM-23C Sajīl air-to-air
 modification/ir_sedjil;AIM-23C
 modification/ir_fakour_90/desc;Allows the installation of AIM-23B Fakūr-90 air-to-air missiles.
 modification/ir_fakour_90;AIM-23B
-modification/ir_yasser/desc;Allows the installation of Yāsir guided missiles.
-modification/ir_yasser;Yāsir
+modification/ir_yasser/desc;Allows the installation of Yāser guided missiles.
+modification/ir_yasser;Yāser
 modification/uk_skyflash/desc;Allows installation of Skyflash air-to-air missiles.
 modification/uk_skyflash;Skyflash
 modification/uk_skyflash_temp/desc;Allows installation of Skyflash SuperTEMP air-to-air missiles.
@@ -3500,8 +3694,6 @@ modification/fr_matra_r_550_magic_1/desc;Allows installation of Matra R550 Magic
 modification/fr_matra_r_550_magic_1;Matra R550 Magic 1
 modification/fr_matra_r_550_magic_2/desc;Allows installation of Matra R550 Magic 2 air-to-air missiles.
 modification/fr_matra_r_550_magic_2;Matra R550 Magic 2
-modification/fr_mica_em/desc;Allows the installation of MICA EM air-to-air missiles.
-modification/fr_mica_em;MICA EM
 modification/uk_fireflash/desc;Allows installation of Fireflash air-to-air missiles.
 modification/uk_fireflash;Fireflash
 modification/uk_aim_sraam/desc;Allows installation of SRAAM air-to-air missiles.

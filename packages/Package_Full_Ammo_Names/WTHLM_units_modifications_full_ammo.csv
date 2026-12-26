@@ -71,6 +71,12 @@ modification/us_2000lb_mk84_gbu31_gbu64_jdam/desc;"Loadout unlocked: 893.6 kg <c
 Loadout unlocked: 893.6 kg <color=@userlogColoredText>Bomb, Guided, GBU-31(V)1/B Joint Direct Attack Munition</color> GNSS-guided bomb.
 Loadout unlocked: 987 kg <color=@userlogColoredText>Bomb, Guided, GBU-64(V)1/B Joint Direct Attack Munition Extended Range</color> GNSS-guided bomb."
 
+modification/us_agm154c1_jsow;AGM-154C-1
+modification/us_agm154c1_jsow/desc;"Loadout unlocked:
+• <color=@userlogColoredText>Pylon, Aircraft, SUU-63A/A</color>, <color=@userlogColoredText>Pylon, Aircraft, SUU-79A/A</color>, <color=@userlogColoredText>Pylon, Aircraft, SUU-95/A</color>:
+  • <color=@userlogColoredText>Rack, Bomb Ejector, Aircraft, BRU-36A/A</color>, <color=@userlogColoredText>Rack, Bomb Ejector, Aircraft, BRU-55A/A</color>, <color=@userlogColoredText>Rack, Bomb Ejector, Aircraft, BRU-68/A</color>:
+    • {unlockWeapons}"
+
 //GERMANY BOMBS
 modification/etc1600;P.C. 1600
 modification/etc1600/desc;"Loadout unlocked:
@@ -123,6 +129,11 @@ modification/fab_5000/desc;"Loadout unlocked:
 modification/fab_9000;FAB-9000
 modification/fab_9000/desc;"Loadout unlocked:
 • 9407 kg <color=@userlogColoredText>9000-kg aviabomba FAB-9000</color> <color=#ff6f00>BMB</color>"
+
+//mod name entry missing on purpose
+modification/ir_yasin/desc;"Loadout unlocked:
+•  <color=@userlogColoredText>Balochnyj d'erzhat'el' BD3-57MT</color>:
+  •  {unlockWeapons}"
 
 //UK BOMBS
 
@@ -445,8 +456,24 @@ modification/us_aim_4f;AIM-4F
 modification/us_aim_4f/desc;Loadout unlocked: <color=@userlogColoredText>Air-Launched, Intercept-Aerial, Guided Missile, AIM-4F Super Falcon</color> semi-active radar-homing air-to-air missile.
 modification/us_aim_4g;AIM-4G
 modification/us_aim_4g/desc;Loadout unlocked: <color=@userlogColoredText>Air-Launched, Intercept-Aerial, Guided Missile, AIM-4G Super Falcon</color> infrared-guided air-to-air missile.
+
+modification/us_aim_9p5;AIM-9P-5
+modification/us_aim_9p5/desc;"Loadout unlocked:
+• <color=@userlogColoredText>Adapter, Missile Launcher, 16S301-803</color>:
+  • <color=@userlogColoredText>Launcher, Guided Missile, Aircraft, 16S210-503</color>:
+    • {unlockWeapons}"
+
 modification/us_aim_9n;AIM-9N
 modification/us_aim_9n/desc;Loadout unlocked: <color=@userlogColoredText>Air-Launched, Intercept-Aerial, Guided Missile, AIM-9N Sidewinder</color> infrared-guided air-to-air missile.
+
+modification/us_aim_9x_block_2;AIM-9X-2
+modification/us_aim_9x_block_2/desc;"Loadout unlocked:
+• <color=@userlogColoredText>Pylon, Aircraft, SUU-59B/A</color>, <color=@userlogColoredText>Pylon, Aircraft, SUU-79A/A</color>, <color=@userlogColoredText>Pylon, Aircraft, SUU-80A/A</color>:
+  • <color=@userlogColoredText>Rack, Bomb Ejector, Aircraft, BRU-32B/A</color>, <color=@userlogColoredText>Adapter, Missile Launcher, ADU-552A/A</color>:
+    • <color=@userlogColoredText>Launcher, Guided Missile, Aircraft, LAU-115C/A</color>:
+      • <color=@userlogColoredText>Launcher, Guided Missile, Aircraft, LAU-128C/A</color>:
+        • {unlockWeapons}"
+
 modification/us_aim_120c;AIM-120C-5
 modification/us_aim_120c/desc;Allows the installation of <color=@userlogColoredText>Air-Launched, Intercept-Aerial, Guided Missile, AIM-120C-5 AMRAAM</color> active radar homing air-to-air missile.
 
@@ -488,6 +515,12 @@ modification/sws_flz_lwf_63_75;Flz Lwf 63/75
 modification/sws_flz_lwf_63_75/desc;"Loadout unlocked: <color=@userlogColoredText>Flugzeug Lenkwaffe Luft-Luft 63/75 ""SIWA""</color> infrared-guided air-to-air missile."
 modification/sws_flz_lwf_ll_64;Flz Lwf LL 64/79
 modification/sws_flz_lwf_ll_64/desc;"Loadout unlocked: <color=@userlogColoredText>Flugzeug Lenkwaffe Luft-Luft 64/79 ""FALCO""</color> semi-active radar homing air-to-air missile."
+
+modification/de_aim2000;IRIS-T
+modification/de_aim2000/desc;"Loadout unlocked:
+• <color=@userlogColoredText>Integrated Tip Stub Pylon Launcher</color>, <color=@userlogColoredText>Twin Missile Carrier</color>:
+  • {unlockWeapons}"
+
 modification/flz_lwf_lb_66;Flz Lwf LB 66
 modification/flz_lwf_lb_66/desc;"Loadout unlocked: <color=@userlogColoredText>Flugzeug Lenkwaffe Luft-Boden 66 ""NORAS""</color> radio-guided air-to-ground missile."
 
@@ -500,6 +533,26 @@ modification/mig_25_r_40rd/desc;"Loadout unlocked:
 modification/mig_25_r_40td;R-40TD
 modification/mig_25_r_40td/desc;"Loadout unlocked:
 • <color=@userlogColoredText>Av'iatsionnoye puskovoye ustrojzdvo APU-84-46</color>:
+  • {unlockWeapons}"
+
+modification/su_r_74m;R-74M
+modification/su_r_74m/desc;"Loadout unlocked:
+• <color=@userlogColoredText>Av'iatsionnoye puskovoye ustrojzdvo APU-73-1D</color>:
+  • {unlockWeapons}"
+
+modification/su_r_74m2;R-74M2
+modification/su_r_74m2/desc;"Loadout unlocked:
+• <color=@userlogColoredText>Av'iatsionnoye puskovoye ustrojzdvo APU-73-1D</color>:
+  • {unlockWeapons}"
+
+modification/su_rvv_md;RVV-MD
+modification/su_rvv_md/desc;"Loadout unlocked:
+• <color=@userlogColoredText>Av'iatsionnoye puskovoye ustrojzdvo APU-73-1D</color>:
+  • {unlockWeapons}"
+
+modification/su_rvv_md2;RVV-MD2
+modification/su_rvv_md2/desc;"Loadout unlocked:
+• <color=@userlogColoredText>Av'iatsionnoye puskovoye ustrojzdvo APU-73-1D</color>:
   • {unlockWeapons}"
 
 modification/su_r_98mr;R-98MR
@@ -560,6 +613,16 @@ modification/asm/desc;"Loadout unlocked:
   • <color=@userlogColoredText>Aviaczionnoye katapul'tnoye ustrojstvo AKU-58AÈ</color>, <color=@userlogColoredText>DF-4</color>, <color=@userlogColoredText>GDJ-49B</color>:
     • {unlockWeapons}"
 
+modification/ir_atgm;Kh-38MT / 59MK2 / 2 (ShOAB-4)
+modification/ir_atgm/desc;"Loadout unlocked:
+• <color=@userlogColoredText>Av'iatsionnoye katapul'tnoye ustrojzdvo AKU-58A</color>:
+  • {unlockWeapons}"
+
+modification/gps_atgm;Kh-36 / 69 / 69 (ShOAB-4)
+modification/gps_atgm/desc;"Loadout unlocked:
+• <color=@userlogColoredText>Av'iatsionnoye katapul'tnoye ustrojzdvo AKU-58A</color>:
+  • {unlockWeapons}"
+
 modification/rs_e_24_a1;E-24-A1
 modification/rs_e_24_a1/desc;"Loadout unlocked:
 • <color=@userlogColoredText>Aviaczionnoye puskovoye ustrojstvo APU-68UM2</color>:
@@ -570,7 +633,29 @@ modification/rs_vrvz_240/desc;"Loadout unlocked:
 • <color=@userlogColoredText>Aviaczionnoye puskovoye ustrojstvo APU-68UM2</color>:
   • {unlockWeapons}"
 
+//mod name entry missing on purpose
+modification/ir_bina/desc;"Loadout unlocked:
+• <color=@userlogColoredText>Balochnyj d'erzhat'el' BD3-57MT</color>, <color=@userlogColoredText>S-52-8812-300</color>:
+  • <color=@userlogColoredText>Launcher, Guided Missile, Aircraft, LAU-117/A(V)2/A</color>:
+    • {unlockWeapons}"
+
+//mod name entry missing on purpose
+modification/ir_fadak_1/desc;"Loadout unlocked:
+• <color=@userlogColoredText>Balochnyj d'erzhat'el' BD3-57MT</color>:
+  • <color=@userlogColoredText>Blok B-8M1</color>:
+    • {unlockWeapons}"
+
+//mod name entry missing on purpose
+modification/ir_shafagh/desc;"Loadout unlocked:
+• <color=@userlogColoredText>Balochnyj d'erzhat'el' BD3-57MT</color>:
+  • <color=@userlogColoredText>Av'iatsionnoye puskovoye ustrojzdvo APU-68UM</color>:
+    • {unlockWeapons}"
+
 //UK MISSILES
+modification/uk_aim132;ASRAAM Block 2
+modification/uk_aim132/desc;"Loadout unlocked:
+• <color=@userlogColoredText>Integrated Tip Stub Pylon Launcher</color>, <color=@userlogColoredText>Twin Missile Carrier</color>:
+  • {unlockWeapons}"
 
 //JAPAN MISSILES
 
@@ -640,6 +725,12 @@ modification/cn_pl8b/desc;"Loadout unlocked:
     • <color=@userlogColoredText>K/AKK8B Kōng Kōng Daodàn</color> <color=#ff6f00>AAM-IR</color>
   • <color=@userlogColoredText>PF10X Kōngkōng Daodàn Fāshè Zhuāngzhì</color> missile launcher:
     • <color=@userlogColoredText>K/AKK8B Kōng Kōng Daodàn</color> <color=#ff6f00>AAM-IR</color>"
+
+modification/cn_pl10;PL10E
+modification/cn_pl10/desc;"Loadout unlocked:
+• <color=@userlogColoredText>GDJ-1B Xíng Daodàn Wuqì Guà Jià</color>, <color=@userlogColoredText>GDJ-6 Xíng Daodàn Wuqì Guà Jià</color>:
+  • <color=@userlogColoredText>PF8KZ Kōngkōng Daodàn Fāshè Zhuāngzhì</color>, <color=@userlogColoredText>PF10X Kōngkōng Daodàn Fāshè Zhuāngzhì</color>, <color=@userlogColoredText>PF95W Kōngkōng Daodàn Fāshè Zhuāngzhì</color>:
+    • {unlockWeapons}"
 
 modification/cn_pl12;SD10A
 modification/cn_pl12/desc;"Loadout unlocked:
@@ -774,7 +865,13 @@ modification/swe_rb28/desc;"Loadout unlocked:
   • {unlockWeapons}"
 
 //ISRAEL MISSILES
-//the Delilahs don't have a short name here to avoid making a Full Ammo Hebrew package unnecessarily
+//mod name entry missing on purpose
+modification/il_python_4/desc;"Loadout unlocked:
+• <color=@userlogColoredText>Adapter, Missile Launcher, 16S301-803</color>:
+  • <color=@userlogColoredText>Launcher, Guided Missile, Aircraft, 16S210-503</color>:
+    • {unlockWeapons}"
+
+//mod name entry missing on purpose
 modification/is_delilah/desc;"Loadout unlocked:
 • <color=@userlogColoredText>Wing Weapon Pylon</color>
   • <color=@userlogColoredText>MAU-12C/A</color>
@@ -794,6 +891,10 @@ modification/laser_rangefinder_lws_sep/desc;"System unlocked:
 //GERMANY SENSORS
 
 //USSR SENSORS
+//mod name entry missing on purpose
+modification/oghab_11/desc;"Loadout unlocked:
+• <color=@userlogColoredText>Balochnyj d'erzhat'el' BD3-57MT</color>:
+  • {unlockWeapons}"
 
 //UK SENSORS
 

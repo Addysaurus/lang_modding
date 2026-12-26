@@ -89,10 +89,6 @@ locTable{
   file:t="%lang/WTHLM_decorations.csv"
   file:t="%lang/Package_Original_Country_Names/WTHLM_nations_original.csv"
   file:t="%lang/Package_Full_Original_Country_Names/WTHLM_nations_full_original.csv"
-  file:t="%lang/Package_Farsi/WTHLM_units_farsi.csv"
-  file:t="%lang/Package_Farsi/WTHLM_units_weaponry_farsi.csv"
-  file:t="%lang/Package_Farsi/WTHLM_units_modifications_farsi.csv"
-  file:t="%lang/Package_Farsi/WTHLM_nations_farsi.csv"
   file:t="%lang/Package_Thai/WTHLM_units_thai.csv"
   file:t="%lang/Package_Thai/WTHLM_nations_thai.csv"
   file:t="%lang/Package_Thai/WTHLM_loading_screens_thai.csv"
@@ -106,7 +102,6 @@ locTable{
   file:t="%lang/Package_Japanese/WTHLM_loading_screens_japanese.csv"
   file:t="%lang/Package_Japanese/WTHLM_skins_japanese.csv"
   file:t="%lang/Package_Japanese/WTHLM_encyclopedia_tips_japanese.csv"
-  file:t="%lang/proj_sv_ground/WTHLM_units_sv_ground.csv"
   file:t="%lang/Package_Russian/WTHLM_units_russian.csv"
   file:t="%lang/Package_Russian/WTHLM_units_weaponry_russian.csv"
   file:t="%lang/Package_Russian/WTHLM_infantry_russian.csv"
@@ -119,6 +114,13 @@ locTable{
   file:t="%lang/Package_Russian/WTHLM_loading_screens_russian.csv"
   file:t="%lang/Package_Russian/WTHLM_skins_russian.csv"
   file:t="%lang/Package_Russian/WTHLM_encyclopedia_tips_russian.csv"
+  file:t="%lang/Package_Farsi/WTHLM_units_farsi.csv"
+  file:t="%lang/Package_Farsi/WTHLM_units_weaponry_farsi.csv"
+  file:t="%lang/Package_Farsi/WTHLM_units_modifications_farsi.csv"
+  file:t="%lang/Package_Farsi/WTHLM_sensors_farsi.csv"
+  file:t="%lang/Package_Farsi/WTHLM_nations_farsi.csv"
+  file:t="%lang/Package_Farsi+Russian/WTHLM_units_farsi+russian.csv"
+  file:t="%lang/Package_Farsi+Russian/WTHLM_units_modifications_farsi+russian.csv"
   file:t="%lang/Package_Arabic/WTHLM_units_arabic.csv"
   file:t="%lang/Package_Arabic/WTHLM_loading_screens_arabic.csv"
   file:t="%lang/Package_Arabic+Russian/WTHLM_units_arabic+russian.csv"
@@ -156,6 +158,7 @@ locTable{
   file:t="%lang/Package_Hebrew/WTHLM_encyclopedia_tips_hebrew.csv"
   file:t="%lang/Package_Hebrew+Russian/WTHLM_units_hebrew+russian.csv"
   file:t="%lang/Package_Finnish_Ps_Designator/WTHLM_units_finnish_ps.csv"
+  file:t="%lang/Package_Finnish_Alternate_FA_18_Names/WTHLM_units_fa18.csv.csv"
   file:t="%lang/Package_Ukrainian/WTHLM_units_ukrainian.csv"
   file:t="%lang/Package_Ukrainian/WTHLM_units_weaponry_ukrainian.csv"
   file:t="%lang/Package_Ukrainian/WTHLM_engines_ukrainian.csv"
@@ -165,6 +168,7 @@ locTable{
   file:t="%lang/Package_Serbian/WTHLM_units_serbian.csv"
   file:t="%lang/Package_Serbian/WTHLM_units_weaponry_serbian.csv"
   file:t="%lang/Package_Serbian/WTHLM_units_modifications_serbian.csv"
+  file:t="%lang/Package_Serbian/WTHLM_sensors_serbian.csv"
   file:t="%lang/Package_Serbian/WTHLM_nations_serbian.csv"
   file:t="%lang/Package_Korean/WTHLM_units_korean.csv"
   file:t="%lang/Package_Korean/WTHLM_units_weaponry_korean.csv"
@@ -199,8 +203,8 @@ locTable{
   file:t="%lang/WTHLM_userlang.csv"
 
   // PROJECTS (DEV STUFF)
-  file:t="%lang/proj_it_ground/WTHLM_units_it_ground.csv"
   file:t="%lang/proj_it_air/WTHLM_units_it_air.csv"
+  file:t="%lang/proj_modifications/WTHLM_units_modifications_rework.csv"
 }
 
 locTableFull{

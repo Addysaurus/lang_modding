@@ -1,79 +1,77 @@
 <ID|readonly|noverify>;<English>
-m16_shop;M16
-us_m16_ar_shop;M16
-us_m16_ar_0;M16
-us_m16_ar_1;M16
-us_m16_ar_2;Assault rifle
-us_m1921_28_thompson_shop;M1921/28
-us_m1921_28_thompson_0;M1921/28
-us_m1921_28_thompson_1;M1921/28
-us_m1921_28_thompson_2;SMG
-m1921_28_thompson_shop;M1921/28
-modification/magazine_mod_thompson_50_round_drum;Drum magazine 50
-modification/magazine_mod_thompson_50_round_drum/desc;Installs a 50-round drum magazine on the main weapon.
-m21_sws_shop;M21 SWS
-us_m21_dmr_shop;M21 SWS
-us_m21_dmr_0;M21 SWS
-us_m21_dmr_1;M21 SWS
-us_m21_dmr_2;DMR
-modification/scope_art_variable;Scope 3-9x
-modification/scope_art_variable/desc;Installs a variable zoom scope on the main weapon.
-xm177e1_shop;XM177E1
-us_xm177e1_shop;XM177E1
-us_xm177e1_0;XM177E1
-us_xm177e1_1;XM177E1
-us_xm177e1_2;Assault rifle
-ak_47_shop;AK
-ussr_ak_47_shop;AK
-ussr_ak_47_0;AK
-ussr_ak_47_1;AK
-ussr_ak_47_2;Assault rifle
-ussr_akm_shop;AKM
-ussr_akm_0;AKM
-ussr_akm_1;AK
-ussr_akm_2;Assault rifle
-as_44_shop;AS-44
-ussr_as_44_shop;AS-44
-ussr_as_44_0;AS-44
-ussr_as_44_1;AS-44
-ussr_as_44_2;Assault rifle
-avs_36_shop;AVS-36
-ussr_avs_36_sniper_shop;AVS-36
-ussr_avs_36_sniper_0;AVS-36
-ussr_avs_36_sniper_1;AVS-36
-ussr_avs_36_sniper_2;SR
-modification/scope_pe_avs_36;Scope 3.5x
-modification/scope_pe_avs_36/desc;Installs an optical sight on the main weapon.
-ussr_ppsh_41_shop;PPSh-41
-ussr_ppsh_41_0;PPSh-41
-ussr_ppsh_41_1;PPSh-41
-ussr_ppsh_41_2;SMG
-rpk_shop;RPK
-ussr_rpk_shop;RPK
-ussr_rpk_0;RPK
-ussr_rpk_1;RPK
-ussr_rpk_2;LMG
-us_m16a2_ar_shop;M16A2
-us_m16a2_ar_0;M16A2
-us_m16a2_ar_1;M16
-us_m16a2_ar_2;Assault rifle
-m16a2_shop;M16A2
-us_m1919a6_browning_mg_shop;M1919A6
-us_m1919a6_browning_mg_0;M1919A6
-us_m1919a6_browning_mg_1;M1919A6
-us_m1919a6_browning_mg_2;LMG
-us_m24_dmr_shop;M24 SWS
-us_m24_dmr_0;M24 SWS
-us_m24_dmr_1;M24
-us_m24_dmr_2;SR
-ussr_sv_98_shop;SV-98
-ussr_sv_98_0;SV-98
-ussr_sv_98_1;SV-98
-ussr_sv_98_2;SR
-modification/scope_leupold_mark_4_variable;Scope 4.5-14x
-modification/scope_leupold_mark_4_variable/desc;Installs a variable zoom scope on the main weapon.
-akm_47_shop;AKM
-ppsh_41_shop;PPSh-41
-modification/magazine_mod_ppsh_71_round_drum;Drum magazine 71
-modification/magazine_mod_ppsh_71_round_drum/desc;Installs a 71-round drum magazine on the main weapon.
-browning_m1919a6_shop;M1919A6
+controls/hold_button_for_hold_breath;Hold for holding breath
+controls/hold_button_for_use_medkit;Hold for medkit use
+controls/hold_button_for_lean;Hold for leaning
+exp_reasons/passengers_delivery;Passenger delivered
+exp_reasons/resupply_box_placement;Resupply box placed
+exp_reasons/resupply_box_use;Ally resupplied from your box
+exp_reasons/garrison_kill;Garrison soldier neutralized
+multiplayer/passengers_deliveries;Passengers Delivered
+multiplayer/resupply_box_placements;Resupply Boxes Placed
+multiplayer/resupply_box_uses;Allies Resupplied
+multiplayer/garrison_kills;Garrison Soldiers Killed
+expEventScore/passengersDelivery;Delivery of passengers
+expEventScore/resupplyBoxPlacement;Placement of resupply boxes
+expEventScore/resupplyBoxUse;Resupply of allies
+expEventScore/garrisonKill;Neutralization of garrison soldiers
+hint/supplyBuyTransportOnSpawn;Buy a vehicle at the terminal {terminalIcon} to cover long distances
+hint/vehicle/lockUse;Vehicle is locked
+hint/vehicle/lockUseWithOwner;This vehicle belongs to {ownerName}, an ally. Access is restricted
+supply/transport/apc;APC (mobile spawn point)
+hq_strike/launch;Call in an artillery strike on the enemy HQ
+hq_strike/timer_ally;Calling in an artillery strike on the enemy HQ from {zone}: {time}
+hq_strike/timer_enemy;The enemy is calling in an artillery strike on our HQ from {zone}: {time}. Recapture a sector there!
+hint/hqStrikeLaunchedAlly;Calling in an artillery strike on the enemy HQ
+hint/hqStrikeLaunchedEnemy;The enemy is calling in an artillery strike on our HQ from {zone}! Recapture one of its sectors to stop it
+hint/hqStrikeCancelled;Artillery strike on the HQ cancelled
+hint/hqStrikeUnderAttack;Cannot call in a strike: the enemy is capturing a sector
+hint/sectorCannotCapture;Cannot capture: hold an adjacent sector first
+hint/sectorCannotCaptureStrongpoint;Cannot capture: hold an adjacent sector or the strongpoint first
+hint/strongpointCannotCapture;Strongpoint cannot be captured: no link to allied strongpoints or settlements
+supply/map/mainBase;Main base
+supply/map/hqLink;HQ link
+supply/map/hqLinkLost;HQ link lost
+supply/map/underAttack;{zone} is under attack
+supply/map/stock;In depot: {points} / {max}
+supply/map/perMinute;+{count}/min
+supply/map/respawnAvailable;Respawn: Available
+supply/map/respawnUnavailable;Respawn: Not available
+supply/map/spawnCost;Supplies per spawn
+supply/map/spawnFree;Free
+supply/map/activeDepot;Active depot
+supply/map/depotStock;{points} / {max}
+supply/map/depotNoLimit;no limit
+supply/map/respawnNotForUnit;No respawn point for the selected unit
+supply/map/respawnEnemyInside;Enemy in the zone
+supply/map/mobileSpawnsLeft;Respawns: {count}/{limit}
+supply/map/deliveryReward;The reward for a supply delivery depends on the distance between the loading and unloading points
+hud/squad_member_self;YOU
+hints/repair_vehicle_hold;hold to start repairing the vehicle
+hints/resupply/paid_explosive_box_refill;Refill explosives ({price} SP)
+hints/resupply/paid_ammo_box_refill;Refill ammo ({price} SP)
+hints/garrison/clear_garrison;Clear the enemy strongpoint to capture
+hints/garrison/garrison_cleared;Strongpoint cleared
+garrison_soldier;Garrison soldier
+garrison_soldier_0;Garrison soldier
+garrison_soldier_1;Garrison soldier
+garrison_soldier_2;Garrison soldier
+location/hvg_eastern_europe;European Valley
+hk_mp5n_shop;MP5N
+us_mp5n_standard_shop;MP5N Standard
+us_mp5n_standard_0;MP5N Standard
+us_mp5n_standard_1;MP5N Standard
+us_mp5n_standard_2;SMG
+ppk_20_shop;PPK-20
+ussr_ppk_20_standard_shop;PPK-20 Standard
+ussr_ppk_20_standard_0;PPK-20 Standard
+ussr_ppk_20_standard_1;PPK-20 Standard
+ussr_ppk_20_standard_2;SMG
+ussr_ural_4320_shop;Supply truck
+ussr_ural_4320_0;Supply truck
+ussr_ural_4320_1;Supply truck
+ussr_ural_4320_2;Supply truck
+ussr_pkm_shop;PKM
+ussr_pkm_0;PKM
+ussr_pkm_1;PK
+ussr_pkm_2;LMG
+pkm_shop;PKM

@@ -396,14 +396,15 @@ f-104g_china_1;☀ F-104G
 f-104g_china_2;☀ F-104
 
 mig-19j_6a_shop;J6A
-mig-19j_6a_0;"<color=#81c3fc>Opytno-konstruktorskoye bûro № 155 SM-7/3 <color=@commonTextColor>/</color> 国营松陵机械厂</color>
+mig-19j_6a_0;"<color=#81c3fc>Opytno-konstruktorskoye bûro № 155 SM-7/3 <color=@commonTextColor>/</color>
+国营松陵机械厂</color>
 <color=#919191>东风103 <color=@commonTextColor>|</color> 59式甲歼击机 <color=@commonTextColor>|</color> J6甲型歼击机</color>
 J6A型飞机"
 mig-19j_6a_1;J6A
 mig-19j_6a_2;J6
 
 j_7_mk2_shop;J7II
-j_7_mk2_0;"<color=#81c3fc>Opytno-konstruktorskoye bûro № 155 <color=@commonTextColor>/</color> 国营132厂</color>
+j_7_mk2_0;"<color=#81c3fc>Opytno-konstruktorskoye bûro № 155 <color=@commonTextColor>/</color> 国营一三二厂</color>
 J7II型飞机"
 j_7_mk2_1;J7II
 j_7_mk2_2;J7
@@ -591,6 +592,18 @@ su_30mkk_0;"<color=#81c3fc>Komsomol'sk'ij-na-Amurye av'iatsionnyj zavot imyeni Y
 su_30mkk_1;␗ 苏30MKK
 su_30mkk_2;␗ 苏30
 
+j_15_shop;J15
+j_15_0;"<color=#81c3fc>沈阳飞机工业 (集团)</color>
+J15型飞机 ""飞鲨"""
+j_15_1;J15
+j_15_2;J15
+
+j_15t_shop;J15T
+j_15t_0;"<color=#81c3fc>沈阳飞机工业 (集团)</color>
+J15T型飞机 ""飞鲨"""
+j_15t_1;J15T
+j_15t_2;J15
+
 //CHINA AIRCRAFT - VEHICLE/FAMILY START: RANK 9
 j_16_shop;J16
 j_16_0;"<color=#81c3fc>沈阳飞机工业 (集团)</color>
@@ -598,11 +611,11 @@ J16型飞机 ""潜龙"""
 j_16_1;J16
 j_16_2;J16
 
-j_15t_shop;J15T
-j_15t_0;"<color=#81c3fc>沈阳飞机工业 (集团)</color>
-J15T型飞机 ""飞鲨"""
-j_15t_1;J15T
-j_15t_2;J15
+j_35_shop;J35
+j_35_0;"<color=#81c3fc>沈阳飞机工业 (集团)</color>
+J35型飞机 ""蓝鲨"""
+j_35_1;J35
+j_35_2;J35
 
 //CHINA HELICOPTERS - VEHICLE/FAMILY START: RANK 5
 z_11wa_shop;Z11WA
@@ -801,7 +814,8 @@ us_lvt_4_zis_2_1;▃␗ LVT
 us_lvt_4_zis_2_2;SPG
 
 cn_m10_shop;☀ M10
-cn_m10_0;"<color=#81c3fc>General Motors Corporation, Fisher Body Division, Grand Blanc Tank Plant</color>
+cn_m10_0;"<color=#81c3fc>General Motors Corporation, Fisher Body Division, Grand Blanc Tank
+Plant</color>
 ☀ M10驅逐砲車"
 cn_m10_1;☀ M10
 cn_m10_2;Tank Destroyer
@@ -836,6 +850,13 @@ cn_type_58_0;"<color=#81c3fc>Ural'sk'ij tankovyj zavot № 183 <color=@commonTex
 <color=#adadad>(1960)</color>"
 cn_type_58_1;␗ 特34 (1960)
 cn_type_58_2;Medium Tank
+
+cn_t_34_85_tpo_50_shop;␗ 特34 (TPO-50)
+cn_t_34_85_tpo_50_0;"<color=#81c3fc>Gosudarzdv'ennyj soyuznyj zavot № 112 <color=@commonTextColor>+</color> Ural'sk'ij tankovyj zavot № 183</color>
+␗ 特34中型坦克
+<color=#adadad>(May 1945) (T'azhyelyj p'ekhotnyj ognyemyet TPO-50)</color>"
+cn_t_34_85_tpo_50_1;␗ 特34 (TPO-50)
+cn_t_34_85_tpo_50_2;Medium Tank
 
 cn_t_34_85_zis_53_no215_shop;␗ 特34 (1944) (战车第2师)
 cn_t_34_85_zis_53_no215_0;"<color=#81c3fc>Ural'sk'ij tankovyj zavot № 183</color>
@@ -1286,6 +1307,13 @@ ZLT2011式轮式装甲突击车"
 cn_ztl_11_1;ZLT11
 cn_ztl_11_2;Light Tank
 
+
+cn_vn_20_shop;VN20
+cn_vn_20_0;"<color=#81c3fc>中国兵器工业集团有限公司</color>
+VN20重型步兵战车"
+cn_vn_20_1;VN20
+cn_vn_20_2;IFV
+
 cn_qn506_shop;QN506
 cn_qn506_0;"<color=#81c3fc>武汉高德红外</color>
 QN506多武器战斗车辆"
@@ -1297,12 +1325,6 @@ cn_vt_5_0;"<color=#81c3fc>中国兵器工业集团有限公司</color>
 ╷ Sājōyā Bhiṭi-5 Lāiṭa Ōyēṭa Mēin Bāṭēl Ṭānk"
 cn_vt_5_1;╷ Bhiṭi-5
 cn_vt_5_2;Light MBT
-
-cn_al_khalid_1_shop;al-Khālid I
-cn_al_khalid_1_0;"<color=#81c3fc>中国北方工业公司 <color=@commonTextColor>/</color> Hēvī Inḍasṭrīz Ṭaksalā</color>
-al-Khālid I Ṭaink"
-cn_al_khalid_1_1;al-Khālid I
-cn_al_khalid_1_2;MBT
 
 //CHINA GROUND VEHICLES - VEHICLE/FAMILY START: RANK 8
 cn_wz_1001_shop;WZ123A(Y)

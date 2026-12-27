@@ -4,7 +4,12 @@ In this document you will find the changelog for this mod documenting every chan
 
 All dates are listed in DD-MM-YYYY format.
 
-## 1.20.01 - UNRELEASED
+## 1.21.01 - UNRELEASED
+
+### Vehicles:
+- Corrected "אדיר" accidentally being backwards in the Israeli **F-35I**.
+
+## 1.21.00 - 26-12-2026
 - Updated for the "Spectre 35" major update.
 - Updated for the "Dragon Tank", "New Year Action Movie", and "New Year Aerosledge" events.
 

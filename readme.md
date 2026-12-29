@@ -40,6 +40,8 @@ debug{
 
 7. This step is optional. One of the files you added is called `userlang.csv`. This file exists for you to add anything you add or change anything you want about the mod. Want to rename a vehicle? Go for it. An engine? You can do that too. A weapon or a menu text? Sure! It's all doable. This file exists at the end of the load order, so even if a text entry for what you are changing already exists in a different file, your change will apply. It is recommended that you find the text you are trying to change in either the WTHLM files or the base files, copy that line into `userlang.csv`, and then make your change.
 
+**We do not support AI mod managers and installers for this mod. If you use a mod manager to install this mod that has been programmed with AI, we provide no guarentee that it will work, either for the base mod or especially for the addon packages. We urge you to install the mod through the official method provided here, especially if you experience any issues with the installation through a manager.**
+
 ## Installing packages
 
 This mod has additional packages you can install to modify vehicle names and put vehicles and weapons in their original languages for non-Latin scripts. To install these packages, do the following:

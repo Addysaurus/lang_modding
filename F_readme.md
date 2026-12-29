@@ -1,5 +1,7 @@
 ## Installation instructions
 
+Note: We do not support AI mod managers and installers for this mod. If you use a mod manager to install this mod that has been programmed with AI, we provide no guarentee that it will work, either for the base mod or especially for the addon packages. We urge you to install the mod through the official method provided here, especially if you experience any issues with the installation through a manager.
+
 1. Go to your War Thunder folder and open the file called config.blk.
 
 2. Find the section titled "debug" within config.blk.

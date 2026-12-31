@@ -9,7 +9,7 @@ All dates are listed in DD-MM-YYYY format.
 ### Vehicles:
 - Updated the Pakistani **BM Oplot-M** to an **Oplot-T**.
 - Updated the manufacturer of the **Th.Lak 57**.
-- Specified the variants of the Soviet **P-12** and **RSN-75** radars for Nuclear Ecalation.
+- Specified the variants of the Soviet **P-12** and **SNR-75** radars for Nuclear Ecalation.
 - Corrected "אדיר" accidentally being backwards in the Israeli **F-35I**.
 - Corrected the German **F-35A** to Lot 18.
 

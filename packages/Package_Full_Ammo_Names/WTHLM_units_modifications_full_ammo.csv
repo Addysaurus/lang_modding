@@ -604,7 +604,7 @@ modification/su_kh_59/desc;"Loadout unlocked:
 modification/su_arm;ARM
 modification/su_arm/desc;"Loadout unlocked:
 • <color=@userlogColoredText>GDJ-6</color>, <color=@userlogColoredText>GDJ-68通用组合挂架</color>:
-  • <color=@userlogColoredText>Aviaczionnoye katapul'tnoye ustrojstvo AKU-58AÈ</color>, <color=@userlogColoredText>Aviaczionnoye puskovoye ustrojstvo APU-68UM</color>, <color=@userlogColoredText>DF-4</color>, <color=@userlogColoredText>PF12 Kōngkōng Daodàn Fāshè Zhuāngzhì</color>, <color=@userlogColoredText>PF10X Kōngkōng Daodàn Fāshè Zhuāngzhì</color>, <color=@userlogColoredText>GDJ-49B</color>:
+  • <color=@userlogColoredText>Aviaczionnoye katapul'tnoye ustrojstvo AKU-58AÈ</color>, <color=@userlogColoredText>Aviaczionnoye puskovoye ustrojstvo APU-68UM</color>, <color=@userlogColoredText>DF-4</color>, <color=@userlogColoredText>PF12 Kōngkōng Daodàn Fāshè Zhuāngzhì</color>, <color=@userlogColoredText>PF10X Kōngkōng Daodàn Fāshè Zhuāngzhì</color>, <color=@userlogColoredText>PFT15W Kōngkōng Daodàn Fāshè Zhuāngzhì</color>, <color=@userlogColoredText>GDJ-49B</color>:
     • {unlockWeapons}"
 
 modification/asm;AShM
@@ -762,13 +762,18 @@ modification/cn_pl12a/desc;"Loadout unlocked:
 • J10CE:
   • <color=@userlogColoredText>PFT125 Kōngkōng Daodàn Fāshè Zhuāngzhì</color> missile launcher on <color=@userlogColoredText>GDJ-6</color> pylon:
     • <color=@userlogColoredText>PL12AE Kōng Kōng Daodàn</color> <color=#ff6f00>AAM-IR</color>
-  • <color=@userlogColoredText>PFT15W</color> missile launcher on <color=@userlogColoredText>ZL4W</color> pylon x2 on dual rack:
+  • <color=@userlogColoredText>PFT15W Kōngkōng Daodàn Fāshè Zhuāngzhì</color> missile launcher on <color=@userlogColoredText>ZL4W</color> pylon x2 on dual rack:
     • <color=@userlogColoredText>PL12AE Kōng Kōng Daodàn</color> <color=#ff6f00>AAM-ARH</color>
 • J15T:
   • <color=@userlogColoredText>PFT125 Kōngkōng Daodàn Fāshè Zhuāngzhì</color> missile launcher:
     • <color=@userlogColoredText>PL12AE Kōng Kōng Daodàn</color> <color=#ff6f00>AAM-ARH</color>
   • <color=@userlogColoredText>PFT125 Kōngkōng Daodàn Fāshè Zhuāngzhì</color> missile launcher on <color=@userlogColoredText>GDL-III7Z</color> pylon:
     • <color=@userlogColoredText>PL12AE Kōng Kōng Daodàn</color> <color=#ff6f00>AAM-ARH</color>"
+
+modification/cn_pl15;K/AKK15
+modification/cn_pl15/desc;"Loadout unlocked:
+• <color=@userlogColoredText>PFT15W Kōngkōng Daodàn Fāshè Zhuāngzhì</color>:
+  • {unlockWeapons}"
 
 modification/cn_ty_90;AKK90
 modification/cn_ty_90/desc;"Loadout unlocked:

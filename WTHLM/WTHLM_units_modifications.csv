@@ -885,7 +885,7 @@ modification/su_s25l/desc;"Loadout unlocked:
 modification/su_arm;ARM
 modification/su_arm/desc;"Loadout unlocked:
 • <color=@userlogColoredText>GDJ-6</color>, <color=@userlogColoredText>GDJ-68</color>:
-  • <color=@userlogColoredText>AKU-58AÈ</color>, <color=@userlogColoredText>APU-68UM</color>, <color=@userlogColoredText>DF-4</color>, <color=@userlogColoredText>PF12</color>, <color=@userlogColoredText>PF10X</color>, <color=@userlogColoredText>GDJ-49B</color>:
+  • <color=@userlogColoredText>AKU-58AÈ</color>, <color=@userlogColoredText>APU-68UM</color>, <color=@userlogColoredText>DF-4</color>, <color=@userlogColoredText>PF12</color>, <color=@userlogColoredText>PF10X</color>, <color=@userlogColoredText>PFT15W</color>, <color=@userlogColoredText>GDJ-49B</color>:
     • {unlockWeapons}"
 
 modification/rs_e_24_a1;E-24-A1
@@ -1080,6 +1080,11 @@ modification/cn_pl12a/desc;"Loadout unlocked:
     • <color=@userlogColoredText>PL12AE</color> <color=#ff6f00>AAM-ARH</color>
   • <color=@userlogColoredText>PFT125</color> missile launcher on <color=@userlogColoredText>GDL-III7Z</color> pylon:
     • <color=@userlogColoredText>PL12AE</color> <color=#ff6f00>AAM-ARH</color>"
+
+modification/cn_pl15;K/AKK15
+modification/cn_pl15/desc;"Loadout unlocked:
+• <color=@userlogColoredText>PFT15W</color>:
+  • {unlockWeapons}"
 
 modification/cn_ty_90;AKK90
 modification/cn_ty_90/desc;"Loadout unlocked:
